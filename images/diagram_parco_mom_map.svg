@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560">
+  <defs>
+    <style>
+      .title { font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; font-weight: 700; fill: #2C4356; }
+      .sub { font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; font-weight: 500; fill: #6A625B; }
+      .zone { font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; font-weight: 700; font-size: 14px; }
+      .shop { font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; font-weight: 700; font-size: 13px; fill: #2F2A26; }
+      .note { font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; font-size: 11.5px; fill: #57534E; }
+      .badge { font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; font-weight: 700; font-size: 11px; fill: #FFFFFF; }
+    </style>
+  </defs>
+
+  <!-- Warm Stationery Background -->
+  <rect width="920" height="560" rx="20" fill="#FAF6F0" stroke="#E6DDD0" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="32" y="42" class="title" font-size="22">SAN-A 浦添西海岸 PARCO CITY｜媽媽保母級 1F～3F 分區採買地圖</text>
+  <text x="32" y="66" class="sub" font-size="13">館內橫向分三大區：橘區（Orange）➔ 綠區（Green 中央服務＆退稅）➔ 藍區（Blue）｜西側整排面東海無敵海景</text>
+
+  <!-- Ocean Strip (Left/Top Indicator) -->
+  <rect x="32" y="82" width="856" height="28" rx="14" fill="#E6F0F5" stroke="#BFD5E2" stroke-width="1"/>
+  <text x="460" y="101" text-anchor="middle" class="title" font-size="12.5" fill="#2C4356">🌊 西側東海無敵海景（12 月中旬日落約 17:40・2F 觀海露台 16:30–17:30 拍夕陽最美）🌊</text>
+
+  <!-- Column Headers (Zones) -->
+  <rect x="115" y="122" width="248" height="30" rx="8" fill="#F7E5D5" stroke="#DFB995"/>
+  <text x="239" y="142" text-anchor="middle" class="zone" fill="#9A531C">🟠 Orange Zone（橘區）</text>
+
+  <rect x="377" y="122" width="256" height="30" rx="8" fill="#E3EFE6" stroke="#A6C8B0"/>
+  <text x="505" y="142" text-anchor="middle" class="zone" fill="#365D43">🟢 Green Zone（綠區・中央）</text>
+
+  <rect x="647" y="122" width="241" height="30" rx="8" fill="#E4EDF4" stroke="#A8C1D6"/>
+  <text x="767" y="142" text-anchor="middle" class="zone" fill="#2C4356">🔵 Blue Zone（藍區）</text>
+
+  <!-- 3F Row -->
+  <rect x="32" y="164" width="72" height="112" rx="12" fill="#2C4356"/>
+  <text x="68" y="212" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="22">3F</text>
+  <text x="68" y="234" text-anchor="middle" fill="#E6DDD0" font-family="sans-serif" font-size="11">國民服飾</text>
+  <text x="68" y="250" text-anchor="middle" fill="#E6DDD0" font-family="sans-serif" font-size="11">動漫親子</text>
+
+  <rect x="115" y="164" width="248" height="112" rx="12" fill="#FFFEFC" stroke="#DFB995" stroke-width="1.5"/>
+  <text x="130" y="188" class="shop">👕 UNIQLO 大型店（沖繩限定T）</text>
+  <text x="130" y="210" class="shop">🧸 任天堂專區 / 樂高 / 橡子共和國</text>
+  <text x="130" y="232" class="note">👨‍👦 爸爸帶群祐＆唯唯先攻 3F 放電</text>
+  <text x="130" y="252" class="note">🔒 洗手間旁有 Coin Lockers 寄物櫃</text>
+
+  <rect x="377" y="164" width="256" height="112" rx="12" fill="#FFFEFC" stroke="#A6C8B0" stroke-width="1.5"/>
+  <text x="392" y="188" class="shop">🏠 MUJI 無印良品（大坪數超齊）</text>
+  <text x="392" y="210" class="shop">✨ Standard Products / DAISO</text>
+  <text x="392" y="232" class="shop">🦁 吉伊卡哇「獅薩」沖繩限定店</text>
+  <text x="392" y="252" class="note">💡 媽媽必逛簡約居家雜貨＋風獅爺娃</text>
+
+  <rect x="647" y="164" width="241" height="112" rx="12" fill="#FFFEFC" stroke="#A8C1D6" stroke-width="1.5"/>
+  <text x="662" y="188" class="shop">🍣 三浦三崎港迴轉壽司</text>
+  <text x="662" y="210" class="shop">🥩 敘敘苑海景燒肉＆主題餐廳</text>
+  <text x="662" y="232" class="note">👗 petit main 童裝＆遊戲遊樂區</text>
+  <text x="662" y="252" class="note">☕ 逛累可隨時找座位歇腳</text>
+
+  <!-- 2F Row -->
+  <rect x="32" y="288" width="72" height="112" rx="12" fill="#8A6A4B"/>
+  <text x="68" y="336" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="22">2F</text>
+  <text x="68" y="358" text-anchor="middle" fill="#F5EFE6" font-family="sans-serif" font-size="11">日系女裝</text>
+  <text x="68" y="374" text-anchor="middle" fill="#F5EFE6" font-family="sans-serif" font-size="11">海景美食</text>
+
+  <rect x="115" y="288" width="248" height="112" rx="12" fill="#FFFEFC" stroke="#DFB995" stroke-width="1.5"/>
+  <text x="130" y="312" class="shop">👗 niko and... / GLOBAL WORK</text>
+  <text x="130" y="334" class="shop">🧥 H&amp;M / 日系選品服飾＆鞋包</text>
+  <text x="130" y="356" class="note">👶 Akachan Honpo 阿卡將本舖</text>
+  <text x="130" y="376" class="note">✨ 媽媽無壓力挑冬裝＆質感配件</text>
+
+  <rect x="377" y="288" width="256" height="112" rx="12" fill="#FFFEFC" stroke="#A6C8B0" stroke-width="1.5"/>
+  <text x="392" y="312" class="shop">🎄 挑高中庭巨型聖誕樹全家福</text>
+  <text x="392" y="334" class="shop">🍔 Food Hall 無敵海景美食街</text>
+  <text x="392" y="356" class="note">🥩 極味屋漢堡排 / 鳥玉親子丼</text>
+  <text x="392" y="376" class="note">🍦 戶外觀海露台 Blue Seal 冰</text>
+
+  <rect x="647" y="288" width="241" height="112" rx="12" fill="#FFFEFC" stroke="#A8C1D6" stroke-width="1.5"/>
+  <text x="662" y="312" class="shop">👟 ABC-MART / 戶外運動品牌</text>
+  <text x="662" y="334" class="shop">☕ 海景咖啡廳＆輕食甜點</text>
+  <text x="662" y="356" class="note">👨‍👩‍👧‍👦 16:30 全家會合看夕陽最順路</text>
+  <text x="662" y="376" class="note">🔒 出入口洗手間旁備有寄物櫃</text>
+
+  <!-- 1F Row -->
+  <rect x="32" y="412" width="72" height="122" rx="12" fill="#B85A45"/>
+  <text x="68" y="464" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="22">1F</text>
+  <text x="68" y="486" text-anchor="middle" fill="#F9EFEA" font-family="sans-serif" font-size="11">超市藥妝</text>
+  <text x="68" y="502" text-anchor="middle" fill="#F9EFEA" font-family="sans-serif" font-size="11">集中退稅</text>
+
+  <rect x="115" y="412" width="248" height="122" rx="12" fill="#FFFEFC" stroke="#DFB995" stroke-width="1.5"/>
+  <text x="130" y="436" class="shop">🛒 SAN-A 食品館（超好買大超市）</text>
+  <text x="130" y="458" class="note">在地價買雪鹽餅乾/黑糖/辣油/草莓</text>
+  <text x="130" y="480" class="shop">💊 松本清藥妝（大型店好補貨）</text>
+  <text x="130" y="502" class="note">🔒 買完大袋直接先放旁邊寄物櫃！</text>
+
+  <rect x="377" y="412" width="256" height="122" rx="12" fill="#F9EFEA" stroke="#B85A45" stroke-width="2.5"/>
+  <rect x="392" y="422" width="142" height="22" rx="11" fill="#B85A45"/>
+  <text x="463" y="437" text-anchor="middle" class="badge">★ 必記退稅核心區 ★</text>
+  <text x="392" y="464" class="shop" fill="#B85A45">🧾 1F 免稅櫃檯（10:00–22:00）</text>
+  <text x="392" y="484" class="note">緊鄰綜合服務台｜當日收據＋護照＋</text>
+  <text x="392" y="500" class="note">同持卡人信用卡集中辦 2026/11 退稅</text>
+  <text x="392" y="520" class="shop">✨ 3COINS+plus（日系 300 円美學）</text>
+
+  <rect x="647" y="412" width="241" height="122" rx="12" fill="#FFFEFC" stroke="#A8C1D6" stroke-width="1.5"/>
+  <text x="662" y="436" class="shop">🎁 HANDS 東急手創館（質感選物）</text>
+  <text x="662" y="458" class="shop">🔌 Edion 愛電王（吹風機/美容儀）</text>
+  <text x="662" y="480" class="note">🚕 1F 正門外即為計程車排班乘車處</text>
+  <text x="662" y="502" class="note">退稅完直接上車 20 分鐘回那霸飯店！</text>
+</svg>
