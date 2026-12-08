@@ -1572,6 +1572,7 @@
 
             <div class="quick-jump-bar hide-scrollbar" aria-label="頁內快速跳轉">
         <button onclick="jumpToSection('jump-d1-stop1')" class="quick-jump-pill">🛫 小港起飛</button>
+        <button onclick="jumpToSection('jump-d1-taxi')" class="quick-jump-pill">🚕 機場叫車比價</button>
         <button onclick="jumpToSection('jump-d1-stop2')" class="quick-jump-pill">🛬 那霸通關</button>
         <button onclick="jumpToSection('jump-d1-stop3')" class="quick-jump-pill">🚝 單軌旭橋</button>
         <button onclick="jumpToSection('jump-d1-stop4')" class="quick-jump-pill">🏨 入住＆超市</button>
@@ -1668,23 +1669,85 @@
           </div>
         </div>
 
-        <!-- Kaohsiung Taxi Practical Note (台灣出發溫馨提醒) -->
-        <div class="bg-[#F5EFE6] border border-[#E6DDD0] rounded-xl p-4 space-y-2 mt-3">
-          <div class="flex items-center justify-between border-b border-dashed border-[#D8CEC0] pb-2">
-            <span class="font-handwriting font-bold text-[#2C4356] text-sm flex items-center gap-1.5">
+        <!-- Kaohsiung Fengshan <-> KHH Airport Ride Comparison Guide (2026) -->
+        <div id="jump-d1-taxi" class="jump-target"></div>
+        <div class="bg-[#FAF6F0] border-2 border-[#D9B8A6] rounded-2xl p-4 sm:p-5 space-y-4 mt-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-[#DFD5C5] pb-2.5">
+            <div class="font-handwriting font-bold text-[#2C4356] text-base sm:text-lg flex items-center gap-2">
               <i class="fa-solid fa-car-side text-[#B85A45]"></i>
-              <span>台灣出發搭車貼心提醒（鳳山 ➔ 小港機場）</span>
-            </span>
-            <span class="text-[11px] bg-[#FFFEFC] text-[#8A6A4B] px-2.5 py-0.5 rounded-full border border-[#E6DDD0]">車程約 25 分鐘</span>
+              <span>🚕 鳳山家裡 ⇄ 小港機場｜2026 叫車攻略＆全方位比價（4人＋4大箱）</span>
+            </div>
+            <span class="text-[11px] bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] font-bold px-2.5 py-0.5 rounded-full">車程約 20～30 分鐘（9～11 km）</span>
           </div>
-          <p class="text-xs sm:text-sm text-[#4A433D] leading-relaxed">
-            叫車時記得備註或請司機確認「<strong>4 人＋ 4 件大型行李箱</strong>」（需選休旅車／Wish／七人座車款，一般小轎車放不下四箱）。上車後只需告訴司機大哥：「<strong>麻煩到小港機場國際線三樓出境大廳，謝謝！</strong>」
-          </p>
+
+          <div class="bg-[#F9EFEA] border border-[#EAD4CA] rounded-xl p-3 text-xs text-[#7C3A2B] leading-relaxed">
+            <strong>⚠️ 4 件大行李致命防呆：</strong>一般 4 人座轎車後車廂頂多放 1 大 2 小，<strong>2 大 2 小＋4 件大行李箱千萬別只叫 1 台普通轎車</strong>（現場極易塞不下被拒載）！請從下方 4 種實測方案挑選最適合的叫法：
+          </div>
+
+          <!-- 4 Ride Options Comparison Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
+            <div class="bg-[#FFFEFC] p-3.5 rounded-xl border-2 border-[#55715E] space-y-1.5">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-bold text-[#2C4356] text-sm">🏆 方案 A｜App 叫「2 台普通車」分乘</span>
+                <span class="bg-[#EFF4F0] text-[#46604E] font-bold px-2 py-0.5 rounded-full text-[10px]">CP值最高・省破2千</span>
+              </div>
+              <div class="font-bold text-[#B85A45]">單趟總價：約 NT$ 500～700（每台約 NT$ 250～350）</div>
+              <p class="text-[#4A433D] leading-relaxed">每台坐「1大1小＋2箱」，<strong>Uber / 55688 / LINE GO / yoxi</strong> 即時叫車秒派車、零拒載風險！比預約九人座包車單趟現省約 NT$ 1,000，來回省超過 NT$ 2,000！</p>
+            </div>
+
+            <div class="bg-[#FFFEFC] p-3.5 rounded-xl border border-[#D8CEC0] space-y-1.5">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-bold text-[#2C4356] text-sm">🥈 方案 B｜App 叫「六人座／大車」一車同行</span>
+                <span class="bg-[#F5EFE6] text-[#8A6A4B] font-bold px-2 py-0.5 rounded-full text-[10px]">單車最划算</span>
+              </div>
+              <div class="font-bold text-[#2C4356]">單趟預估：約 NT$ 380～550（視尖峰倍率）</div>
+              <p class="text-[#4A433D] leading-relaxed">選 <strong>Uber XL（六人座）</strong>、<strong>55688 休旅/商務大車</strong> 或 <strong>yoxi 四人休旅</strong>，放倒第三排即可吞 4 箱！<strong>務必於備註寫明「4人＋4大箱」</strong>（避免派到小休旅塞不下）。</p>
+            </div>
+
+            <div class="bg-[#FFFEFC] p-3.5 rounded-xl border border-[#D8CEC0] space-y-1.5">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-bold text-[#2C4356] text-sm">🥉 方案 C｜預約機場專車／九人座包車</span>
+                <span class="bg-[#F5EFE6] text-[#6A625B] font-bold px-2 py-0.5 rounded-full text-[10px]">最省心・100%派車</span>
+              </div>
+              <div class="font-bold text-[#2C4356]">專車約 NT$ 1,100～1,500 ｜ 九人座約 NT$ 1,500～1,800</div>
+              <p class="text-[#4A433D] leading-relaxed"><strong>LINE GO / 55688 預約機場專車</strong>（固定價不跳表、LINE GO 支援追航班延誤順延），或預約<strong>福斯 T6 / 賓士九人座</strong>，6 件 29 吋大箱也輕鬆吞。</p>
+            </div>
+
+            <div class="bg-[#FFFEFC] p-3.5 rounded-xl border border-[#D9B8A6] space-y-1.5">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-bold text-[#B85A45] text-sm">💎 方案 D｜先查「信用卡免費／優惠接送」</span>
+                <span class="bg-[#F9EFEA] text-[#B85A45] font-bold px-2 py-0.5 rounded-full text-[10px]">出發前必查彩蛋</span>
+              </div>
+              <div class="font-bold text-[#B85A45]">費用：NT$ 0（免費）或 NT$ 388～588 優惠價</div>
+              <p class="text-[#4A433D] leading-relaxed">出發前 3～7 天先確認爸爸、媽媽刷機票或手邊信用卡是否附贈「小港機場接送」權益（部分卡別需指定大車加價約 NT$ 200～300，依然超划算！）。</p>
+            </div>
+          </div>
+
+          <!-- 2026 Kaohsiung Meter Formula & KHH Return Pickup Rule -->
+          <div class="bg-[#FFFEFC] p-3.5 rounded-xl border border-[#E6DDD0] space-y-2 text-xs text-[#4A433D]">
+            <div class="font-bold text-[#2C4356] flex items-center gap-1.5">
+              <i class="fa-solid fa-calculator text-[#8A6A4B]"></i>
+              <span>2026 高雄計程車費率透明表 ＆ 回程小港機場「省 50 元」新制</span>
+            </div>
+            <p>• <strong>高雄跳表公式：</strong>起跳 <strong>85 元</strong>（1.25 km）➔ 每 200m <strong>+5 元</strong> ➔ 塞車延滯每 100 秒 <strong>+5 元</strong> ➔ 23:00–06:00 夜間 <strong>+20%</strong>（我們去程 14:30 ＆ 回程 21:20 <strong>皆非夜間加成時段</strong>！）。</p>
+            <p>• <strong>回程小港機場新制（2026/06 起實施）：</strong>航廈外「排班小黃」每台會加收 <strong>50 元機場停留服務費</strong>；若改用 <strong>Uber / LINE GO / yoxi / 55688</strong> 叫車，走到<strong>「捷運 2 號出口旁・網約計程車等候區」</strong>（人等車模式）上車，<strong>免收 50 元停留費</strong>！</p>
+          </div>
+
+          <!-- One-Click Copy Note for Ride App -->
+          <div class="bg-[#F5EFE6] p-3 rounded-xl border border-[#D8CEC0] flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="min-w-0">
+              <div class="font-bold text-[#2C4356]">📋 叫車 App 備註欄一鍵複製（直接貼給司機看）</div>
+              <div class="text-[#4A433D] mt-0.5">「2大2小＋4件大行李箱，需大後車廂（休旅/七人座），往小港機場國際線3樓出境大廳，謝謝！」</div>
+            </div>
+            <button type="button" onclick="copyDirectText(this)" data-copy="2大2小＋4件大行李箱，需大後車廂（休旅/七人座），往小港機場國際線3樓出境大廳，謝謝！" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-3 py-1.5 rounded-lg shrink-0 transition">
+              <i class="fa-solid fa-copy mr-1"></i>一鍵複製備註
+            </button>
+          </div>
         </div>
 
         <div class="bg-[#FAF6F0] p-4 rounded-xl border border-[#E6DDD0] text-xs sm:text-sm text-[#57534E] space-y-1">
           <p><strong>💡【攻略與小秘訣】：</strong>虎航機上無免費餐飲且禁帶外食上機吃，建議過安檢後在候機室先讓兩個小孩吃個麵包或飯糰墊肚子。</p>
-          <p><strong>💴【費用試算】：</strong>鳳山至小港機場計程車資約 <strong>NT$ 250～300</strong>（折合約 1,400 円）。</p>
+          <p><strong>⏰【出發時間建議】：</strong>IT728 為 17:30 起飛，建議 <strong>14:30 前從鳳山出發</strong>，約 15:00 抵達小港機場國際線 3F 出境大廳，從容報到不趕場。</p>
         </div>
       </div>
 
@@ -4857,7 +4920,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">5</span>
-            <p><strong>第 5 步・19:00 登機門候機 ➔ 19:40 準時起飛：</strong>帶孩子前往指定登機門長椅休息，19:00 地勤廣播開始登機，全家出示登機證與護照登機。飛機於 19:40 準時起飛，台灣時間 20:30 平安抵達高雄小港機場，領取行李順利返家！</p>
+            <p><strong>第 5 步・19:00 登機門候機 ➔ 19:40 準時起飛：</strong>帶孩子前往指定登機門長椅休息，19:00 地勤廣播開始登機，全家出示登機證與護照登機。飛機於 19:40 準時起飛，台灣時間 20:30 平安抵達高雄小港機場！<strong>【返家叫車省 50 元撇步】</strong>約 21:20 領完 4 件大行李出關後（非夜間加成時段），若用 Uber / LINE GO / yoxi / 55688 叫 2 台一般車或 1 台六人座大車，請走至<strong>「捷運 2 號出口旁・網約計程車等候區」</strong>上車即可<strong>免收 50 元機場停留服務費</strong>！ <button type="button" onclick="switchPage('d1'); setTimeout(() => jumpToSection('jump-d1-taxi'), 120);" class="inline-flex items-center gap-1 bg-[#2C4356] text-white font-bold px-2.5 py-0.5 rounded-full ml-1 mt-1 active:scale-95 transition">🚕 看鳳山叫車比價表</button></p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
             <strong>⚠️旅人小叮嚀｜</strong>日本管制區免稅店購買的生巧克力與液體酒類，店員會用透明免稅袋密封，在飛行途中切勿拆封；登機門附近冷氣較強，登機前先幫唯唯披上薄防風外套。
