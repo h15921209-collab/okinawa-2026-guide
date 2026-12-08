@@ -375,7 +375,7 @@
           </p>
           <div class="pt-3 border-t border-dashed border-[#E6DDD0] flex flex-wrap items-center justify-between gap-3 text-xs text-[#6A625B]">
             <div class="space-y-1">
-              <div><strong class="text-[#2F2A26]">地址：</strong>沖縄県那覇市西 1-6-1 ｜ <strong class="text-[#2F2A26]">電話：</strong>098-868-1118 ｜ <strong class="text-[#2F2A26]">房費：</strong>3 晚 33,572 円（已全額預付）</div>
+              <div><strong class="text-[#2F2A26]">地址：</strong>〒900-0036 沖縄県那覇市西 1-6-1 ｜ <strong class="text-[#2F2A26]">電話：</strong>098-869-8015 ｜ <strong class="text-[#2F2A26]">房費：</strong>3 晚 33,572 円（已全額預付）</div>
               <div><strong class="text-[#2F2A26]">動線：</strong>單軌電車「旭橋站」西口步行 5～7 分鐘，沿途平坦無階梯，推大行李箱也很輕鬆</div>
             </div>
             <a href="https://www.google.com/maps/search/?api=1&query=THE+NEST+NAHA+%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%A5%BF1-6-1" target="_blank" rel="noopener" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 transition text-white px-4 py-2 rounded-xl text-xs font-medium flex items-center gap-2 shadow-xs">
@@ -1664,7 +1664,7 @@
             <p><strong>第 4 步・安檢隨身行李與人臉辨識快速通關：</strong>隨身背包內若有保溫瓶需先倒空水分；行動電源與相機鋰電池<strong>一律隨身攜帶、嚴禁托運</strong>！筆電取出放塑膠盒通過安檢後，全家使用 e-Gate 自動查驗通關閘門，感應護照並看鏡頭人臉辨識，10 秒快速出境。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong>虎航手提行李每人限 1 件手提＋1 件隨身小包（合計 10kg 以內）；出發前一天請務必上網填寫日本官方<strong>「Visit Japan Web (VJW)」</strong>完成入境審查與海關申報，截圖儲存「QR Code」在手機相簿，通關速度快三倍！
+            <strong>⚠️旅人小叮嚀｜</strong>虎航手提行李每人限 1 件手提＋1 件隨身小包（合計 10kg 以內）；出發前 2～3 天請務必上網填寫日本官方<strong>「Visit Japan Web (VJW)」</strong>完成全家 4 人二合一 QR Code 登錄，通關速度快三倍！ <button type="button" onclick="switchPage('prep'); setTimeout(() => jumpToSection('jump-prep-vjw'), 120);" class="inline-flex items-center gap-1 bg-[#B85A45] text-white font-bold px-2.5 py-0.5 rounded-full ml-1 mt-1 active:scale-95 transition">📱 看保母級填寫教學＆一鍵複製欄位</button>
           </div>
         </div>
 
@@ -4932,13 +4932,14 @@
             「從來沒出國過也不用害怕！這頁替全家把最容易卡關的小細節——手機網路怎麼切、親子海關 QR 怎麼綁、日本計程車門會自己開、單軌怎麼嗶卡，全都先畫好記號寫在這裡。」
           </p>
           <div class="pt-3 border-t border-dashed border-[#E6DDD0] text-xs text-[#6A625B]">
-            <strong class="text-[#2F2A26]">本頁收錄：</strong>新手三個定心丸 ｜ 冬季限定彩燈與賞鯨 ｜ 旅途隨身日語小紙條 ｜ 匯率與退稅計算機 ｜ 2026 新制退稅圖解 ｜ 檢查清單 ｜ 緊急電話
+            <strong class="text-[#2F2A26]">本頁收錄：</strong>新手三個定心丸 ｜ Visit Japan Web 填寫教學＆一鍵複製 ｜ 冬季限定彩燈與賞鯨 ｜ 旅途隨身日語小紙條 ｜ 匯率與退稅計算機 ｜ 2026 新制退稅圖解 ｜ 檢查清單 ｜ 緊急電話
           </div>
         </div>
       </div>
 
             <div class="quick-jump-bar hide-scrollbar" aria-label="頁內快速跳轉">
         <button onclick="jumpToSection('jump-prep-calm')" class="quick-jump-pill">🫶 三大定心丸</button>
+        <button onclick="jumpToSection('jump-prep-vjw')" class="quick-jump-pill">📱 VJW填寫教學</button>
         <button onclick="jumpToSection('jump-prep-events')" class="quick-jump-pill">✨ 冬季限定燈飾</button>
         <button onclick="jumpToSection('jump-prep-cues')" class="quick-jump-pill">🗣️ 日文手指卡</button>
         <button onclick="jumpToSection('jump-prep-calc')" class="quick-jump-pill">💴 匯率退稅機</button>
@@ -5003,7 +5004,121 @@
 
 
       
-    <!-- Tool 0: 2026 Winter Special Events & Illuminations Showcase -->
+          <!-- Tool 0A: Visit Japan Web (VJW) Step-by-Step Guide & 1-Click Copy Sheet -->
+      <div id="jump-prep-vjw" class="jump-target"></div>
+      <div class="bg-[#FFFEFC] rounded-3xl p-5 sm:p-7 editorial-card border-2 border-[#D9B8A6] space-y-5">
+        <div class="border-b border-dashed border-[#E6DDD0] pb-4 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span class="font-handwriting text-xs text-[#B85A45] bg-[#F9EFEA] px-2.5 py-0.5 rounded-full border border-[#EAD4CA]">一家四口只開 1 個帳號・出發前必填</span>
+            <h3 class="font-handwriting text-xl sm:text-2xl font-bold text-[#2C4356] mt-1.5">
+              📱 Visit Japan Web（VJW）保母級填寫教學 ＆ 一鍵複製懶人包
+            </h3>
+            <p class="text-xs sm:text-sm text-[#6A625B] mt-1">
+              2026 年入境審查與海關申報已整合為<strong>「每人 1 組二合一 QR Code」</strong>。直接點下方官方免費入口，邊對照一鍵複製表，10 分鐘完成全家 4 人登錄！
+            </p>
+          </div>
+          <a href="https://services.digital.go.jp/zh-cmn-hant/visit-japan-web/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-[#B85A45] hover:bg-[#9D4937] active:scale-95 transition text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <span>開啟 VJW 官方免費網站（繁中）</span>
+          </a>
+        </div>
+
+        <!-- 1-Click Copy Cheat Sheet -->
+        <div class="bg-[#FAF6F0] border border-[#D8CEC0] rounded-2xl p-4 sm:p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-[#DFD5C5] pb-2">
+            <div class="font-handwriting font-bold text-[#2C4356] text-base flex items-center gap-2">
+              <i class="fa-solid fa-copy text-[#B85A45]"></i>
+              <span>勝穩一家四口專屬「對照抄寫＆一鍵複製欄位」</span>
+            </div>
+            <span class="text-[11px] bg-[#EFF4F0] text-[#46604E] border border-[#C6D5CA] font-bold px-2.5 py-0.5 rounded-full">已核對 THE NEST NAHA 官網電話</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+            <div class="bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] flex items-center justify-between gap-2">
+              <div>
+                <div class="text-[11px] text-[#6A625B]">✈️ 航空公司代碼（台灣虎航）</div>
+                <div class="font-bold text-sm text-[#2C4356]">IT <span class="text-xs font-normal text-[#6A625B]">（Tigerair Taiwan）</span></div>
+              </div>
+              <button type="button" onclick="copyDirectText(this)" data-copy="IT" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg shrink-0 transition"><i class="fa-solid fa-copy mr-1"></i>複製</button>
+            </div>
+            <div class="bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] flex items-center justify-between gap-2">
+              <div>
+                <div class="text-[11px] text-[#6A625B]">🔢 航班號碼（只填數字，別打 IT）</div>
+                <div class="font-bold text-sm text-[#B85A45]">728 <span class="text-xs font-normal text-[#6A625B]">（抵達日 2026/12/17・停 4 天）</span></div>
+              </div>
+              <button type="button" onclick="copyDirectText(this)" data-copy="728" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg shrink-0 transition"><i class="fa-solid fa-copy mr-1"></i>複製</button>
+            </div>
+            <div class="bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] flex items-center justify-between gap-2">
+              <div>
+                <div class="text-[11px] text-[#6A625B]">📮 飯店郵遞區號（輸入後點自動帶出）</div>
+                <div class="font-bold text-sm text-[#2C4356]">9000036 <span class="text-xs font-normal text-[#6A625B]">（自動帶出沖縄県那覇市西）</span></div>
+              </div>
+              <button type="button" onclick="copyDirectText(this)" data-copy="9000036" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg shrink-0 transition"><i class="fa-solid fa-copy mr-1"></i>複製</button>
+            </div>
+            <div class="bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] flex items-center justify-between gap-2">
+              <div>
+                <div class="text-[11px] text-[#6A625B]">🏠 後續地址（番地，接在那覇市西後）</div>
+                <div class="font-bold text-sm text-[#2C4356]">1-6-1</div>
+              </div>
+              <button type="button" onclick="copyDirectText(this)" data-copy="1-6-1" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg shrink-0 transition"><i class="fa-solid fa-copy mr-1"></i>複製</button>
+            </div>
+            <div class="bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] flex items-center justify-between gap-2">
+              <div>
+                <div class="text-[11px] text-[#6A625B]">🏨 建築物／飯店名稱（英文大寫）</div>
+                <div class="font-bold text-sm text-[#2C4356]">THE NEST NAHA</div>
+              </div>
+              <button type="button" onclick="copyDirectText(this)" data-copy="THE NEST NAHA" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg shrink-0 transition"><i class="fa-solid fa-copy mr-1"></i>複製</button>
+            </div>
+            <div class="bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] flex items-center justify-between gap-2">
+              <div>
+                <div class="text-[11px] text-[#6A625B]">📞 在日本聯絡電話（免填橫線）</div>
+                <div class="font-bold text-sm text-[#B85A45]">0988698015</div>
+              </div>
+              <button type="button" onclick="copyDirectText(this)" data-copy="0988698015" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg shrink-0 transition"><i class="fa-solid fa-copy mr-1"></i>複製</button>
+            </div>
+            <div class="bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] flex items-center justify-between gap-2 sm:col-span-2">
+              <div>
+                <div class="text-[11px] text-[#6A625B]">🌍 居住地（城市名／台灣高雄）</div>
+                <div class="font-bold text-sm text-[#2C4356]">KAOHSIUNG <span class="text-xs font-normal text-[#6A625B]">（國家選 TAIWAN）</span></div>
+              </div>
+              <button type="button" onclick="copyDirectText(this)" data-copy="KAOHSIUNG" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg shrink-0 transition"><i class="fa-solid fa-copy mr-1"></i>複製</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-Step Walkthrough -->
+        <div class="space-y-3 text-xs sm:text-sm text-[#2F2A26]">
+          <div class="font-handwriting font-bold text-[#2C4356] text-base flex items-center gap-2">
+            <i class="fa-solid fa-list-ol text-[#8A6A4B]"></i>
+            <span>5 步驟保母級填寫流程（出發前 2～3 天在家填最安心）</span>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="step-badge">1</span>
+            <p><strong>第 1 步・開 1 個主帳號（切繁體中文）：</strong>點上方官方按鈕進網站 ➔ 確認右上角為「繁體中文」➔ 點「建立新帳號」輸入 Email 與密碼（需含大小寫英文＋數字＋符號），到信箱收 6 碼驗證碼即可登入。</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="step-badge">2</span>
+            <p><strong>第 2 步・掃護照建「本人」＋「3 位同行家人」資料：</strong>進「本人資料」（日本護照選<strong>否</strong>、再入國選<strong>否</strong>、使用免稅 QR 選<strong>是</strong>），用手機相機掃描護照下方兩行英文數字碼並人工核對有無掃錯 <code>0/O</code>；接著點「<strong>同行家人資料</strong>」依序掃描媽媽、群祐、唯唯護照（不需另外開帳號！）。</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="step-badge">3</span>
+            <p><strong>第 3 步・新增 12/17 行程（🔥最關鍵防呆：勾選 3 位家人！）：</strong>首頁點「新增登錄入境・回國預定」➔ 選「不引用」➔ 貼上上方 <code>IT</code> / <code>728</code> / <code>9000036</code>（按自動輸入） / <code>1-6-1</code> / <code>THE NEST NAHA</code> / <code>0988698015</code>。<strong>下一頁出現「選擇同行家人」清單時，務必把媽媽、群祐、唯唯全部打勾！</strong></p>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="step-badge">4</span>
+            <p><strong>第 4 步・完成 4 人「入境審查及海關申報」問卷：</strong>點進建好的行程 ➔ 點「入境審查及海關申報」，依序幫 4 人填寫（入境目的選「觀光」、停留 4 天、居住地 <code>TAIWAN / KAOHSIUNG</code>、無違禁品／肉品／超額現金全部選「否」），直到 4 人狀態都顯示「已登錄」。</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="step-badge">5</span>
+            <p><strong>第 5 步・機場「二合一 QR Code」切換 ＆ 入境後再產「免稅 QR」：</strong>抵達那霸機場打開 VJW「顯示 QR 碼」，用畫面上方<strong>下拉式選單</strong>依序切換 4 人的二合一 QR Code 通關（建議保持登入，並可截圖備查順序）。通過入境拿到護照內<strong>「上陸許可證」貼紙</strong>後，再進 VJW 掃貼紙建立「免稅 QR 碼」（<strong>免稅 QR 嚴禁截圖</strong>，逛街仍須帶護照正本）。</p>
+          </div>
+          <div class="bg-[#F9EFEA] border-l-4 border-[#B85A45] p-3.5 rounded-r-xl text-xs text-[#7C3A2B] leading-relaxed">
+            <strong>🚨 防詐騙＆防踩雷提醒｜</strong>Visit Japan Web 是日本政府<strong>完全免費</strong>的官方網頁（網址結尾為 <code>.digital.go.jp</code>），沒有官方付費 APP，也絕不會要求輸入信用卡付手續費；最慢請於 12/17 班機抵達前 6 小時完成！
+          </div>
+        </div>
+      </div>
+
+      <!-- Tool 0: 2026 Winter Special Events & Illuminations Showcase -->
       <div id="jump-prep-events" class="jump-target"></div>
       <details class="stationery-accordion">
         <summary>
