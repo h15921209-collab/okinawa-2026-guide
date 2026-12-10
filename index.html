@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>2026 冬日沖繩・一家四口的手寫旅行手札｜THE NEST NAHA</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -312,6 +315,11 @@
           <span class="w-1.5 h-1.5 rounded-full bg-[#55715E] animate-pulse"></span>
           <span id="countdown-badge"><i class="fa-regular fa-clock"></i> 虎航 IT728 倒數中...</span>
         </div>
+        <button type="button" onclick="forceReloadLatest()" title="強制抓取最新行程版本（自動維持原網址）" class="text-[11px] text-[#B85A45] bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 px-2.5 py-1 rounded-full font-bold border border-[#EAD4CA] flex items-center gap-1 transition">
+          <span>v12.10</span>
+          <i class="fa-solid fa-rotate"></i>
+          <span class="hidden sm:inline">抓新版</span>
+        </button>
         <div class="flex items-center bg-[#FFFEFC] p-0.5 rounded-lg border border-[#E6DDD0] gap-0.5">
           <button id="fbtn-md" onclick="setFontScale('md')" class="px-2 py-0.5 text-xs rounded text-[#6A625B] font-medium hover:text-[#2F2A26] transition">標準</button>
           <button id="fbtn-lg" onclick="setFontScale('lg')" class="px-2 py-0.5 text-xs rounded font-btn-active transition">放大</button>
@@ -5793,8 +5801,14 @@
         }
       });
 
-      history.replaceState(null, null, '#' + pageId);
+      history.replaceState(null, null, window.location.pathname + '#' + pageId);
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // 1b. Force Reload Latest (preserves original clean URL on load)
+    function forceReloadLatest() {
+      const hash = window.location.hash || '#hotel';
+      window.location.replace(window.location.pathname + '?t=' + Date.now() + hash);
     }
 
     // 2. Image Lightbox
