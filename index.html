@@ -316,7 +316,7 @@
           <span id="countdown-badge"><i class="fa-regular fa-clock"></i> 虎航 IT728 倒數中...</span>
         </div>
         <button type="button" onclick="forceReloadLatest()" title="強制抓取最新行程版本（自動維持原網址）" class="text-[11px] text-[#B85A45] bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 px-2.5 py-1 rounded-full font-bold border border-[#EAD4CA] flex items-center gap-1 transition">
-          <span>v12.12</span>
+          <span>v12.13</span>
           <i class="fa-solid fa-rotate"></i>
           <span class="hidden sm:inline">抓新版</span>
         </button>
@@ -535,6 +535,24 @@
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
             <strong>⚠️旅人小叮嚀｜</strong>日本飯店退房時間為上午 11:00。磁條房卡切勿與手機 MagSafe 磁吸配件或磁扣錢包貼在一起以免消磁；若不慎消磁，隨時拿至 1F 櫃檯出示護照即可 10 秒免費重設。
           </div>
+        </div>
+
+        <!-- Late Arrival Notice Template (21:00-21:30 Check-in + Luggage Storage) -->
+        <div class="bg-[#FAF6F0] border border-[#D8CEC0] rounded-2xl p-4 space-y-2.5 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-[#DFD5C5] pb-2">
+            <div class="font-handwriting font-bold text-[#2C4356] text-sm flex items-center gap-1.5">
+              <i class="fa-solid fa-envelope-open-text text-[#B85A45]"></i>
+              <span>📩 飯店晚到通知日文範本（12/17 約 21:00–21:30 抵達，出發前傳給訂房平台）</span>
+            </div>
+            <button type="button" onclick="copyDirectText(this)" data-copy="件名：12月17日 チェックインが21時頃になるご連絡&#10;&#10;お世話になっております。12月17日から3泊、4名で予約しております（予約名：＿＿＿、予約番号：＿＿＿）。&#10;当日は那覇空港に19時55分到着予定のため、ホテル到着は21時〜21時30分頃になる見込みです。遅い到着となりますが、チェックインをお願いできますでしょうか。&#10;また、12月20日のチェックアウト後、夕方まで荷物を預けることは可能でしょうか。&#10;よろしくお願いいたします。" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">
+              <i class="fa-solid fa-copy mr-1"></i>一鍵複製範本
+            </button>
+          </div>
+          <p class="text-[#4A433D] leading-relaxed bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] font-mono text-[11px] whitespace-pre-line">件名：12月17日 チェックインが21時頃になるご連絡
+お世話になっております。12月17日から3泊、4名で予約しております（予約名：＿＿＿、予約番号：＿＿＿）。
+当日は那覇空港に19時55分到着予定のため、ホテル到着は21時〜21時30分頃になる見込みです。遅い到着となりますが、チェックインをお願いできますでしょうか。
+また、12月20日のチェックアウト後、夕方まで荷物を預けることは可能でしょうか。よろしくお願いいたします。</p>
+          <p class="text-[11px] text-[#B85A45] font-bold">🧲 房卡小提醒：進電梯須先感應房卡再按樓層；房卡千萬別跟手機磁吸殼（MagSafe）放一起，容易消磁！</p>
         </div>
 
         <!-- Communication Cue Card -->
@@ -5337,6 +5355,31 @@
       </div>
 
       
+            <!-- Credit Card Relay Order (uniopen -> Richart) -->
+      <div class="bg-[#FFFEFC] rounded-3xl p-5 sm:p-6 editorial-card border border-[#D8CEC0] space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-[#E6DDD0] pb-2.5">
+          <div class="font-handwriting text-lg sm:text-xl font-bold text-[#2C4356] flex items-center gap-2">
+            <i class="fa-solid fa-credit-card text-[#B85A45]"></i>
+            <span>💳 沖繩刷卡接力順序（結帳一律選「日圓 JPY」計價！）</span>
+          </div>
+          <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] text-[11px] font-bold px-2.5 py-0.5 rounded-full">切勿選台幣 DCC 結帳</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+          <div class="bg-[#FAF6F0] p-3.5 rounded-xl border-2 border-[#B85A45]/40 space-y-1">
+            <div class="font-bold text-[#B85A45]">1️⃣ 中信 uniopen 聯名卡先刷</div>
+            <p class="text-[#4A433D] leading-relaxed">國外實體商店最高 11% 回饋，前約 <strong>NT$ 6,250</strong> 刷滿即達回饋上限（建議前兩天藥妝／餐飲先刷這張！）。</p>
+          </div>
+          <div class="bg-[#FAF6F0] p-3.5 rounded-xl border border-[#D8CEC0] space-y-1">
+            <div class="font-bold text-[#2C4356]">2️⃣ 刷滿後改刷 台新 Richart</div>
+            <p class="text-[#4A433D] leading-relaxed">切換「<strong>玩旅刷</strong>」權益，海外消費 <strong>3.3%</strong> 回饋無腦接力（PARCO CITY／唐吉大宗採買用這張）。</p>
+          </div>
+          <div class="bg-[#FAF6F0] p-3.5 rounded-xl border border-[#E6DDD0] space-y-1">
+            <div class="font-bold text-[#55715E]">3️⃣ 日圓現金備妥 6～8 萬円</div>
+            <p class="text-[#4A433D] leading-relaxed">傑克牛排（僅收現金）、泊港魚市場攤位、投幣洗衣機與拉麵食券機使用，千円鈔與 100 円硬幣分開放。</p>
+          </div>
+        </div>
+      </div>
+
       <!-- Tool 2.5: 2026 Latest Japan Tax-Free Refund Master Guide -->
       <div id="jump-prep-tax" class="jump-target"></div>
       <div class="bg-white rounded-3xl p-6 sm:p-7 card-shadow editorial-card border border-[#E8E4DC] space-y-6">
@@ -5829,6 +5872,7 @@
       '所有行動電源、鋰電池務必放在隨身背包（嚴禁放進大行李箱托運！）',
       '超過 100ml 的液體、防曬乳、化妝水放進大行李托運；隨身小保溫瓶安檢前先倒空',
       '12 月冬日必備：全家防風輕外套、護唇膏與保濕乳液（對抗沖繩海風與飯店暖氣乾燥；冬天太冷不游泳免帶泳衣！）',
+      '🌧️ 雨天三寶＆隨身備用衣：折疊傘/輕便雨衣、防水袋，以及「孩子備用乾衣一套」放隨身背包（勿托運！）',
       '準備零錢包（裝 100 円硬幣，投飲料機、轉蛋機、投幣洗衣機很好用）'
     ];
 
