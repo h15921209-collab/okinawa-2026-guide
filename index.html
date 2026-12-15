@@ -316,7 +316,7 @@
           <span id="countdown-badge"><i class="fa-regular fa-clock"></i> 虎航 IT728 倒數中...</span>
         </div>
         <button type="button" onclick="forceReloadLatest()" title="強制抓取最新行程版本（自動維持原網址）" class="text-[11px] text-[#B85A45] bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 px-2.5 py-1 rounded-full font-bold border border-[#EAD4CA] flex items-center gap-1 transition">
-          <span>v12.13</span>
+          <span>v12.15</span>
           <i class="fa-solid fa-rotate"></i>
           <span class="hidden sm:inline">抓新版</span>
         </button>
@@ -379,7 +379,7 @@
             在沖繩的家｜THE NEST NAHA 住宿與周邊散步指南
           </h2>
           <p class="handwritten-quote text-xs sm:text-sm">
-            「早晨推開窗，那霸西町的陽光正溫柔；房間裡放著四張各自獨立的席夢思好床，不用擠在一起睡，是這趟旅行最安心的小幸福。」
+            「早晨推開窗，西町的陽光照進房間。今天先一起吃早餐，再出門看海。」
           </p>
           <div class="pt-3 border-t border-dashed border-[#E6DDD0] flex flex-wrap items-center justify-between gap-3 text-xs text-[#6A625B]">
             <div class="space-y-1">
@@ -424,13 +424,13 @@
           </div>
           <div class="p-2 bg-white text-[#242120] font-bold text-xs truncate">NEST NAHA 14層外觀</div>
         </div>
-        <div onclick="openImgModal('images/nest_hotel_room.jpg?v=9', '尊爵客房實景（26㎡）：配備 2 張席夢思名床 ＋ 2 張舒適獨立沙發床，全家一人一張專屬床鋪')" class="rounded-2xl overflow-hidden border border-[#E8E4DC] bg-white shadow-sm hover:shadow-md cursor-pointer active:scale-98 transition">
+        <div onclick="openImgModal('images/nest_hotel_room.jpg?v=9', '尊爵客房實景（26㎡）：床型與沙發床依訂房內容及現場安排')" class="rounded-2xl overflow-hidden border border-[#E8E4DC] bg-white shadow-sm hover:shadow-md cursor-pointer active:scale-98 transition">
           <div class="relative">
-            <img loading="lazy" decoding="async" src="images/nest_hotel_room.jpg?v=9" alt="尊爵四人獨立床實景" class="w-full h-36 sm:h-44 object-cover">
-            <span class="absolute top-2 left-2 bg-slate-900/80 backdrop-blur-md text-[#8A6A4B] text-xs font-bold px-2 py-0.5 rounded shadow">🛏️ 一人一張獨立床</span>
+            <img loading="lazy" decoding="async" src="images/nest_hotel_room.jpg?v=9" alt="尊爵客房示意" class="w-full h-36 sm:h-44 object-cover">
+            <span class="absolute top-2 left-2 bg-slate-900/80 backdrop-blur-md text-[#8A6A4B] text-xs font-bold px-2 py-0.5 rounded shadow">🛏️ 床型依訂單確認</span>
             <span class="absolute bottom-2 right-2 bg-black/75 text-white text-[11px] font-bold px-2 py-0.5 rounded"><i class="fa-solid fa-magnifying-glass-plus mr-1"></i>放大</span>
           </div>
-          <div class="p-2 bg-white text-[#242120] font-bold text-xs truncate">尊爵客房 4 人獨立床位</div>
+          <div class="p-2 bg-white text-[#242120] font-bold text-xs truncate">四人房床型參考</div>
         </div>
         <div onclick="openImgModal('images/nest_hotel_pool.jpg', '14F 頂樓溫水無邊際泳池：冬季恆溫開放，俯瞰那霸港海景與落日餘暉（唯唯最愛）')" class="rounded-2xl overflow-hidden border border-[#E8E4DC] bg-white shadow-sm hover:shadow-md cursor-pointer active:scale-98 transition">
           <div class="relative">
@@ -452,13 +452,15 @@
 
       <!-- Hotel Architectural Diagrams Showcase -->
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-2">
-        <div onclick="openImgModal('images/diagram_nest_facilities.svg', 'THE NEST NAHA 飯店設施與家庭四大升級亮點：14F 恆溫泳池、4 張獨立席夢思床、智慧電視、自助洗脫烘')" class="rounded-2xl overflow-hidden border-2 border-sky-400/50 cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm hover:shadow-md">
+        <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">床型、洗衣及池畔優惠請於入住時確認<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+        <div onclick="openImgModal('images/diagram_nest_facilities.svg', '舊圖資料已過期｜床型、洗衣及池畔優惠請於入住時確認')" class="rounded-2xl overflow-hidden border-2 border-sky-400/50 cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm hover:shadow-md">
           <img loading="lazy" decoding="async" src="images/diagram_nest_facilities.svg" alt="巢飯店設施圖解" class="w-full h-44 object-contain mx-auto">
           <div class="p-2.5 bg-slate-900 text-[#8A6A4B] font-bold text-xs truncate flex items-center justify-between">
             <span>✨ 飯店設施與四大升級亮點圖解</span>
             <span class="text-[11px] text-white/80 bg-sky-700/80 px-2 py-0.5 rounded font-normal"><i class="fa-solid fa-magnifying-glass-plus mr-1"></i>放大看細節</span>
           </div>
         </div>
+        </details>
         <div onclick="openImgModal('images/diagram_nest_map.svg', 'THE NEST NAHA 旭橋生活圈 5 分鐘步行地圖：單軌、西町超市、傑克牛排、波上宮方位圖解')" class="rounded-2xl overflow-hidden border-2 border-sky-400/50 cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm hover:shadow-md">
           <img loading="lazy" decoding="async" src="images/diagram_nest_map.svg" alt="巢飯店周邊步行地圖" class="w-full h-44 object-contain mx-auto">
           <div class="p-2.5 bg-slate-900 text-[#8A6A4B] font-bold text-xs truncate flex items-center justify-between">
@@ -469,7 +471,7 @@
       </div>
 
             <div class="quick-jump-bar hide-scrollbar" aria-label="頁內快速跳轉">
-        <button onclick="jumpToSection('jump-hotel-stop1')" class="quick-jump-pill">🛏️ 入住4床</button>
+        <button onclick="jumpToSection('jump-hotel-stop1')" class="quick-jump-pill">🛏️ 入住確認</button>
         <button onclick="jumpToSection('jump-hotel-stop2')" class="quick-jump-pill">🌅 14F夕陽</button>
         <button onclick="jumpToSection('jump-hotel-stop3')" class="quick-jump-pill">🥐 早餐洗衣</button>
         <button onclick="jumpToSection('jump-hotel-nearby')" class="quick-jump-pill">🍜 周邊機能＆美食</button>
@@ -488,7 +490,7 @@
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 1 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 宿泊・チェックイン 〕</span>
           </div>
-          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">抵達 NEST NAHA 辦理入住 ＆ 尊爵客房 4 人獨立床位分配</h3>
+          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">抵達 NEST NAHA 辦理入住 ＆ 確認四人房床型</h3>
 <div class="pt-2">
   <a href="https://www.google.com/maps/search/?api=1&query=THE+NEST+NAHA+%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%A5%BF1-6-1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#1E3A5F] hover:bg-[#142842] active:scale-95 transition text-white border border-[#142842] text-xs font-bold px-3 py-1.5 rounded-xl shadow-sm">
     <i class="fa-solid fa-map-location-dot text-[#8A6A4B]"></i>
@@ -505,9 +507,9 @@
             <img loading="lazy" decoding="async" src="images/nest_hotel_entrance.jpg?v=9" alt="NEST NAHA 正門入口" class="w-full h-44 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🏨 THE NEST NAHA 正門迎賓大門實景</div>
           </div>
-          <div onclick="openImgModal('images/nest_hotel_room.jpg?v=9', '尊爵客房實景（26㎡）：配備 2 張席夢思名床 ＋ 2 張舒適獨立沙發床，全家一人一張專屬床鋪')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
-            <img loading="lazy" decoding="async" src="images/nest_hotel_room.jpg?v=9" alt="尊爵四人獨立床實景" class="w-full h-44 object-cover">
-            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🛏️ 尊爵客房一人一床實景</div>
+          <div onclick="openImgModal('images/nest_hotel_room.jpg?v=9', '尊爵客房實景（26㎡）：床型與沙發床依訂房內容及現場安排')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
+            <img loading="lazy" decoding="async" src="images/nest_hotel_room.jpg?v=9" alt="尊爵客房示意" class="w-full h-44 object-cover">
+            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🛏️ 尊爵客房參考</div>
           </div>
         </div>
 
@@ -530,7 +532,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
-            <p><strong>第 4 步・4 張獨立床位安頓與行李開箱：</strong>尊爵客房（26㎡）配備 2 張席夢思名床 ＋ 2 張已預先鋪妥的舒適獨立沙發床，全家一人一張專屬床鋪！將 1 個大行李箱攤開於走道與玄關置物架，拿出隨身充電器插上床頭 USB 孔為手機充電。</p>
+            <p><strong>第 4 步・確認床位與安頓行李：</strong>依訂單向櫃檯確認四人床型及沙發床是否已鋪好。行李箱放在不擋走道的位置。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
             <strong>⚠️旅人小叮嚀｜</strong>日本飯店退房時間為上午 11:00。磁條房卡切勿與手機 MagSafe 磁吸配件或磁扣錢包貼在一起以免消磁；若不慎消磁，隨時拿至 1F 櫃檯出示護照即可 10 秒免費重設。
@@ -542,16 +544,16 @@
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-[#DFD5C5] pb-2">
             <div class="font-handwriting font-bold text-[#2C4356] text-sm flex items-center gap-1.5">
               <i class="fa-solid fa-envelope-open-text text-[#B85A45]"></i>
-              <span>📩 飯店晚到通知日文範本（12/17 約 21:00–21:30 抵達，出發前傳給訂房平台）</span>
+              <span>📩 飯店晚到通知日文範本（12/17 約 21:30–22:00 抵達，出發前傳給訂房平台）</span>
             </div>
-            <button type="button" onclick="copyDirectText(this)" data-copy="件名：12月17日 チェックインが21時頃になるご連絡&#10;&#10;お世話になっております。12月17日から3泊、4名で予約しております（予約名：＿＿＿、予約番号：＿＿＿）。&#10;当日は那覇空港に19時55分到着予定のため、ホテル到着は21時〜21時30分頃になる見込みです。遅い到着となりますが、チェックインをお願いできますでしょうか。&#10;また、12月20日のチェックアウト後、夕方まで荷物を預けることは可能でしょうか。&#10;よろしくお願いいたします。" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">
+            <button type="button" onclick="copyDirectText(this)" data-copy="件名：12月17日 チェックインが21時30分以降になるご連絡&#10;&#10;お世話になっております。12月17日から3泊、4名で予約しております（予約名：＿＿＿、予約番号：＿＿＿）。&#10;当日は那覇空港に19時55分到着予定のため、ホテル到着は21時30分〜22時頃になる見込みです。遅い到着となりますが、チェックインをお願いできますでしょうか。&#10;また、12月20日のチェックアウト後、15時35分まで荷物を預けることは可能でしょうか。&#10;よろしくお願いいたします。" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">
               <i class="fa-solid fa-copy mr-1"></i>一鍵複製範本
             </button>
           </div>
-          <p class="text-[#4A433D] leading-relaxed bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] font-mono text-[11px] whitespace-pre-line">件名：12月17日 チェックインが21時頃になるご連絡
+          <p class="text-[#4A433D] leading-relaxed bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] font-mono text-[11px] whitespace-pre-line">件名：12月17日 チェックインが21時30分以降になるご連絡
 お世話になっております。12月17日から3泊、4名で予約しております（予約名：＿＿＿、予約番号：＿＿＿）。
-当日は那覇空港に19時55分到着予定のため、ホテル到着は21時〜21時30分頃になる見込みです。遅い到着となりますが、チェックインをお願いできますでしょうか。
-また、12月20日のチェックアウト後、夕方まで荷物を預けることは可能でしょうか。よろしくお願いいたします。</p>
+当日は那覇空港に19時55分到着予定のため、ホテル到着は21時30分〜22時頃になる見込みです。遅い到着となりますが、チェックインをお願いできますでしょうか。
+また、12月20日のチェックアウト後、15時35分まで荷物を預けることは可能でしょうか。よろしくお願いいたします。</p>
           <p class="text-[11px] text-[#B85A45] font-bold">🧲 房卡小提醒：進電梯須先感應房卡再按樓層；房卡千萬別跟手機磁吸殼（MagSafe）放一起，容易消磁！</p>
         </div>
 
@@ -587,7 +589,7 @@
         </div>
 
         <div class="bg-[#F5EFE6]/80 p-4 rounded-xl border border-[#E8E4DC] text-xs sm:text-sm text-[#2C4356] space-y-1">
-          <p><strong>👨 勝穩爸爸指揮提醒：</strong>房卡為感應電梯專用，出門每人可隨身帶一張；房內冷暖空調可獨立手動微調至 24 度，通風安靜無雜音。</p>
+          <p><strong>👨 勝穩爸爸指揮提醒：</strong>房卡為感應電梯專用，兩張房卡由父母各保管一張；房內冷暖空調可獨立手動微調至 24 度，通風安靜無雜音。</p>
         </div>
       
         <div class="action-duo">
@@ -625,7 +627,7 @@
         </div>
 
         <div class="my-2">
-          <div onclick="openImgModal('images/nest_hotel_pool.jpg', '14F 頂樓無邊際海景水池：冬日不下水也能免費入場拍夕陽倒影全家福與享用 Happy Hour')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm max-w-lg mx-auto">
+          <div onclick="openImgModal('images/nest_hotel_pool.jpg', '14F 頂樓無邊際海景水池：冬日拍照備案，入場與優惠依現場公告')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm max-w-lg mx-auto">
             <img loading="lazy" decoding="async" src="images/nest_hotel_pool.jpg" alt="14F 頂樓無邊際海景水池" class="w-full h-48 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🌅 14F 頂樓無邊際海景水池打卡實景</div>
           </div>
@@ -646,10 +648,10 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・池畔吧台 Happy Hour 免費領飲品看晚霞：</strong>傍晚 17:00 起向吧台出示房卡，大人免費領取 Orion 生啤或特調，群祐與唯唯喝沖繩香檸果汁配小點心，悠閒坐在沙發區看港口華燈初上。</p>
+            <p><strong>第 3 步・有空再上 14F：</strong>先確認天氣及開放狀態。Happy Hour 時段、適用房客和飲品費用請向吧台確認。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong>頂樓 14F 開放時間為 09:00–22:00（約 21:00 最後入場，住客免費）；海風偏強，拍完夕陽即可移步室內沙發區喝飲品，零濕身、零吹頭髮煩惱，直接神清氣爽出門吃晚餐！
+            <strong>旅人小叮嚀｜</strong>14F 僅作空檔備案。開放時間、入場費與飲品優惠依當日公告，天候不佳就留在室內。
           </div>
         </div>
 
@@ -661,26 +663,26 @@
               <span>旅途隨身小紙條（拿給對方看就好）</span>
               <span class="text-xs bg-[#F5EFE6] text-[#8A6A4B] border border-[#DFD5C5] font-medium px-2 py-0.5 rounded-full">出示手機即可</span>
             </div>
-            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="プールサイドで写真を撮ってもいいですか？ハッピーアワーのオリオン生ビールを2杯と、子供用のジュースを2杯お願いします。" data-zh="請問可以在池畔拍合照嗎？另外請給我們 Happy Hour 的 Orion 生啤酒 2 杯與兒童果汁 2 杯，謝謝。" data-ctx="14F 頂樓水池打卡拍照 ＆ 領取 Happy Hour 免費飲料" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="プールサイドで写真を撮ってもいいですか？ハッピーアワーのオリオン生ビールを2杯と、子供用のジュースを2杯お願いします。" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
+            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="プールサイドで写真を撮ってもいいですか？ハッピーアワーの時間と対象者、ドリンクの料金を教えていただけますか？" data-zh="請問可以在池畔拍合照嗎？另外請問 Happy Hour 時段、適用對象與飲料價格？" data-ctx="14F 頂樓水池打卡拍照 ＆ 詢問 Happy Hour 飲品" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="プールサイドで写真を撮ってもいいですか？ハッピーアワーの時間と対象者、ドリンクの料金を教えていただけますか？" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
               <i class="fa-solid fa-copy"></i>
               <span>一鍵複製日文</span>
             </button></div>
           </div>
           <div class="text-xs font-bold text-[#57534E] flex items-center gap-1.5">
             <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] px-2 py-0.5 rounded-full text-[11px] font-medium">情境</span>
-            <span>14F 頂樓水池打卡拍照 ＆ 領取 Happy Hour 免費飲料</span>
+            <span>14F 頂樓水池打卡拍照 ＆ 詢問 Happy Hour 飲品</span>
           </div>
-          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="プールサイドで写真を撮ってもいいですか？ハッピーアワーのオリオン生ビールを2杯と、子供用のジュースを2杯お願いします。" data-zh="請問可以在池畔拍合照嗎？另外請給我們 Happy Hour 的 Orion 生啤酒 2 杯與兒童果汁 2 杯，謝謝。" data-ctx="14F 頂樓水池打卡拍照 ＆ 領取 Happy Hour 免費飲料" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
+          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="プールサイドで写真を撮ってもいいですか？ハッピーアワーの時間と対象者、ドリンクの料金を教えていただけますか？" data-zh="請問可以在池畔拍合照嗎？另外請問 Happy Hour 時段、適用對象與飲料價格？" data-ctx="14F 頂樓水池打卡拍照 ＆ 詢問 Happy Hour 飲品" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
             <div class="flex items-center justify-between gap-2">
               <span class="inline-flex items-center gap-1 bg-[#B85A45] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-xs">
                 <i class="fa-solid fa-magnifying-glass-plus"></i><span>👆 點字卡放大給店員看</span>
               </span>
               <i class="fa-solid fa-expand text-[#B85A45] text-sm"></i>
             </div>
-            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「プールサイドで写真を撮ってもいいですか？ハッピーアワーのオリオン生ビールを2杯と、子供用のジュースを2杯お願いします。」</p>
+            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「プールサイドで写真を撮ってもいいですか？ハッピーアワーの時間と対象者、ドリンクの料金を教えていただけますか？」</p>
           </div>
           <p class="text-xs text-[#78716C] font-medium leading-relaxed">
-            <strong class="text-[#242120]">💡 中文含義：</strong>請問可以在池畔拍合照嗎？另外請給我們 Happy Hour 的 Orion 生啤酒 2 杯與兒童果汁 2 杯，謝謝。
+            <strong class="text-[#242120]">💡 中文含義：</strong>請問可以在池畔拍合照嗎？另外請問 Happy Hour 時段、適用對象與飲料價格？
           </p>
         </div>
 
@@ -689,7 +691,7 @@
             <i class="fa-solid fa-location-arrow"></i>
             <span>一鍵 Google Maps 導航</span>
           </a>
-          <button type="button" onclick="openCueModal(this)" data-jp="プールサイドで写真を撮ってもいいですか？ハッピーアワーのオリオン生ビールを2杯と、子供用のジュースを2杯お願いします。" data-zh="請問可以在池畔拍合照嗎？另外請給我們 Happy Hour 的 Orion 生啤酒 2 杯與兒童果汁 2 杯，謝謝。" data-ctx="14F 頂樓水池打卡拍照 ＆ 領取 Happy Hour 免費飲料" class="action-btn-cue">
+          <button type="button" onclick="openCueModal(this)" data-jp="プールサイドで写真を撮ってもいいですか？ハッピーアワーの時間と対象者、ドリンクの料金を教えていただけますか？" data-zh="請問可以在池畔拍合照嗎？另外請問 Happy Hour 時段、適用對象與飲料價格？" data-ctx="14F 頂樓水池打卡拍照 ＆ 詢問 Happy Hour 飲品" class="action-btn-cue">
             <i class="fa-solid fa-comment-dots"></i>
             <span>給店員看・特大日文卡</span>
           </button>
@@ -705,7 +707,7 @@
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 3 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 設施體驗・洗滌 〕</span>
           </div>
-          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">2F 晨光森林景觀餐廳 ＆ 1F 自動洗烘衣機（免買洗衣精）</h3>
+          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">2F 早餐 ＆ 洗衣設備詢問指南</h3>
 <div class="pt-2">
   <a href="https://www.google.com/maps/search/?api=1&query=THE+NEST+NAHA+%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%A5%BF1-6-1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#1E3A5F] hover:bg-[#142842] active:scale-95 transition text-white border border-[#142842] text-xs font-bold px-3 py-1.5 rounded-xl shadow-sm">
     <i class="fa-solid fa-map-location-dot text-[#8A6A4B]"></i>
@@ -737,14 +739,14 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・1F 洗烘衣機投幣操作（免買洗衣精！）：</strong>將換洗衣物裝入洗衣袋帶至 1F 洗衣間。選擇一台螢幕顯示「空き（空閒）」的機器，將衣物投入並旋轉鎖緊圓形艙門。機器具備【自動注入洗劑】功能，<strong>完全不用自備或購買洗衣粉</strong>！</p>
+            <p><strong>第 3 步・詢問洗衣設備：</strong>向櫃檯確認樓層、開放時段、費用及是否需另購洗劑。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
-            <p><strong>第 4 步・投幣與設定防盜取件密碼：</strong>投入 5 枚 100 円硬幣（標準洗脫烘 120 分鐘為 500 円），面板會請您在數字鍵盤輸入自訂的「4 位數密碼」後按確定。機器開始運轉並鎖死艙門，時間結束後輸入相同密碼即可開門取出香熱乾爽的衣服。</p>
+            <p><strong>第 4 步・依機台說明操作：</strong>確認付款及取件方式，記下機號與完成時間。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong>洗衣機只吃 100 円硬幣！若手上只有千円紙鈔，洗衣房門口設有「自動兩替機（兌幣機）」，放入千円鈔票立即吐出 10 枚百元硬幣；洗烘完成請於 30 分鐘內取件，避免影響下一位住客。
+            <strong>旅人小叮嚀｜</strong>帶足四天換洗衣物，晚歸就直接休息。
           </div>
         </div>
 
@@ -1120,7 +1122,7 @@
                 <a href="https://www.google.com/maps/search/?api=1&query=わしたショップ+沖縄県那覇市久茂地3-2-22" target="_blank" rel="noopener" class="bg-[#55715E] text-white px-2 py-0.5 rounded-md shrink-0">導航</a>
               </div>
               <div class="text-[#6A625B]">久茂地 3-2-22（步行 12 分）｜1F 09:00–22:00 / 2F 10:00–20:30</div>
-              <p class="text-[#4A433D]"><strong class="text-[#55715E]">隱藏王牌：</strong>1F 買得到罕見的「Royce 石垣島巧克力洋芋片」，<strong class="text-[#2C4356]">2F 就是「美麗海水族館官方分店」</strong>免開車就能幫孩子買鯨鯊玩偶！<strong class="text-[#B85A45]">避雷：免稅封袋時務必當場點清件數</strong>（有評論曾遇漏裝）。</p>
+              <p class="text-[#4A433D]"><strong class="text-[#55715E]">隱藏王牌：</strong>1F 買得到罕見的「Royce 石垣島巧克力洋芋片」，<strong class="text-[#2C4356]">2F 就是「美麗海水族館官方分店」</strong>免開車就能幫孩子買鯨鯊玩偶！<strong class="text-[#B85A45]">避雷：辦理免稅登記時務必當場點清件數</strong>（有評論曾遇漏裝）。</p>
             </div>
 
             <!-- 7. Naha OPA -->
@@ -1277,7 +1279,7 @@
             <div class="bg-white p-2.5 rounded-xl border border-[#E8E4DC] flex items-start justify-between gap-2 shadow-xs">
               <div class="min-w-0">
                 <div class="font-bold text-[#242120] text-xs sm:text-sm">🥩 傑克牛排館（Jack's Steak House）</div>
-                <div class="text-[11px] text-amber-900 font-bold mt-0.5">必點：特選沙朗牛排（Tenderloin 三分熟）＋ 濃湯紅茶</div>
+                <div class="text-[11px] text-amber-900 font-bold mt-0.5">必點：特選菲力牛排（Tenderloin 三分熟）＋ 濃湯紅茶</div>
                 <div class="text-[10px] text-[#8C8680] mt-0.5">徒步 3 分鐘 (220m) • 沖繩 70 年傳奇鐵板排隊神店</div>
               </div>
               <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AD%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%E3%83%8F%E3%82%A6%E3%82%B9+%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%A5%BF1-7-3" target="_blank" rel="noopener noreferrer" class="bg-[#55715E] hover:bg-[#435A4B] text-white text-[11px] font-medium px-2.5 py-1 rounded-lg shrink-0 flex items-center gap-1 active:scale-95 transition">
@@ -1359,7 +1361,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・叫名入座與點餐熟度確認：</strong>店員叫名字時舉手回應，引導入座美式復古紅皮卡座。招牌必點「特選沙朗牛排（Tenderloin Steak）」大份（L，250g）與中份（M，200g）。店員詢問熟度時，<strong>強烈建議回答「Medium Rare（三分熟）」</strong>，因為鐵板蓄熱極高，端上桌時滋滋作響剛好熟成到完美的軟嫩五分熟！</p>
+            <p><strong>第 2 步・叫名入座與點餐熟度確認：</strong>店員叫名字時舉手回應，引導入座美式復古紅皮卡座。招牌必點「特選菲力牛排（Tenderloin Steak）」大份（L，250g）與中份（M，200g）。店員詢問熟度時，<strong>強烈建議回答「Medium Rare（三分熟）」</strong>，因為鐵板蓄熱極高，端上桌時滋滋作響剛好熟成到完美的軟嫩五分熟！</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
@@ -1370,7 +1372,7 @@
             <p><strong>第 4 步・拿取桌上壓克力帳單夾至櫃檯結帳：</strong>吃飽後拿起桌上的黑色塑膠號碼夾，走向門口收銀台交給掌櫃結帳。<strong class="text-[#B85A45]">請務必備足日圓現金結帳！</strong>（傑克牛排官方公告原則僅收現金、不保證支援 Visa/Mastercard 等刷卡或電子支付，務必帶夠現金紙鈔以免結帳窘迫）。結帳完畢讓唯唯在門口糖果籃拿顆薄荷糖消口氣。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong>傑克牛排傍晚 18:00~19:30 是排隊高峰，常需等候 45 分鐘以上；最強密技是<strong>「下午 17:00 剛開門」</strong>或<strong>「晚上 20:30 以後」</strong>前往，幾乎免排隊直接入座，點大份沙朗肉質最軟嫩、筋膜最少！
+            <strong>⚠️旅人小叮嚀｜</strong>傑克牛排傍晚 18:00~19:30 是排隊高峰，常需等候 45 分鐘以上；最強密技是<strong>「下午 17:00 剛開門」</strong>或<strong>「晚上 20:30 以後」</strong>前往，幾乎免排隊直接入座，點大份菲力肉質最軟嫩、筋膜最少！
           </div>
         </div>
 
@@ -1382,26 +1384,26 @@
               <span>旅途隨身小紙條（拿給對方看就好）</span>
               <span class="text-xs bg-[#F5EFE6] text-[#8A6A4B] border border-[#DFD5C5] font-medium px-2 py-0.5 rounded-full">出示手機即可</span>
             </div>
-            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="4名です。名前は「LIN」です。特選ロースステーキ（ミディアム）を2つと、ニューヨークステーキを2つお願いします。" data-zh="我們有 4 位，登記姓名是「LIN」。我們要點特選沙朗牛排（5分熟）2 份、紐約客牛排 2 份，謝謝。" data-ctx="店內玄關登記候位 ＆ 點特選沙朗牛排" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="4名です。名前は「LIN」です。特選ロースステーキ（ミディアム）を2つと、ニューヨークステーキを2つお願いします。" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
+            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="4名です。名前は「LIN」です。テンダーロインステーキ（ミディアム）を2つと、ニューヨークステーキを2つお願いします。" data-zh="我們有 4 位，登記姓名是「LIN」。我們要點特選菲力牛排（5分熟）2 份、紐約客牛排 2 份，謝謝。" data-ctx="店內玄關登記候位 ＆ 點特選菲力牛排" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="4名です。名前は「LIN」です。テンダーロインステーキ（ミディアム）を2つと、ニューヨークステーキを2つお願いします。" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
               <i class="fa-solid fa-copy"></i>
               <span>一鍵複製日文</span>
             </button></div>
           </div>
           <div class="text-xs font-bold text-[#57534E] flex items-center gap-1.5">
             <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] px-2 py-0.5 rounded-full text-[11px] font-medium">情境</span>
-            <span>店內玄關登記候位 ＆ 點特選沙朗牛排</span>
+            <span>店內玄關登記候位 ＆ 點特選菲力牛排</span>
           </div>
-          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="4名です。名前は「LIN」です。特選ロースステーキ（ミディアム）を2つと、ニューヨークステーキを2つお願いします。" data-zh="我們有 4 位，登記姓名是「LIN」。我們要點特選沙朗牛排（5分熟）2 份、紐約客牛排 2 份，謝謝。" data-ctx="店內玄關登記候位 ＆ 點特選沙朗牛排" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
+          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="4名です。名前は「LIN」です。テンダーロインステーキ（ミディアム）を2つと、ニューヨークステーキを2つお願いします。" data-zh="我們有 4 位，登記姓名是「LIN」。我們要點特選菲力牛排（5分熟）2 份、紐約客牛排 2 份，謝謝。" data-ctx="店內玄關登記候位 ＆ 點特選菲力牛排" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
             <div class="flex items-center justify-between gap-2">
               <span class="inline-flex items-center gap-1 bg-[#B85A45] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-xs">
                 <i class="fa-solid fa-magnifying-glass-plus"></i><span>👆 點字卡放大給店員看</span>
               </span>
               <i class="fa-solid fa-expand text-[#B85A45] text-sm"></i>
             </div>
-            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「4名です。名前は「LIN」です。特選ロースステーキ（ミディアム）を2つと、ニューヨークステーキを2つお願いします。」</p>
+            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「4名です。名前は「LIN」です。テンダーロインステーキ（ミディアム）を2つと、ニューヨークステーキを2つお願いします。」</p>
           </div>
           <p class="text-xs text-[#78716C] font-medium leading-relaxed">
-            <strong class="text-[#242120]">💡 中文含義：</strong>我們有 4 位，登記姓名是「LIN」。我們要點特選沙朗牛排（5分熟）2 份、紐約客牛排 2 份，謝謝。
+            <strong class="text-[#242120]">💡 中文含義：</strong>我們有 4 位，登記姓名是「LIN」。我們要點特選菲力牛排（5分熟）2 份、紐約客牛排 2 份，謝謝。
           </p>
         </div>
       
@@ -1410,7 +1412,7 @@
             <i class="fa-solid fa-location-arrow"></i>
             <span>一鍵 Google Maps 導航</span>
           </a>
-          <button type="button" onclick="openCueModal(this)" data-jp="4名です。名前は「LIN」です。特選ロースステーキ（ミディアム）を2つと、ニューヨークステーキを2つお願いします。" data-zh="我們有 4 位，登記姓名是「LIN」。我們要點特選沙朗牛排（5分熟）2 份、紐約客牛排 2 份，謝謝。" data-ctx="店內玄關登記候位 ＆ 點特選沙朗牛排" class="action-btn-cue">
+          <button type="button" onclick="openCueModal(this)" data-jp="4名です。名前は「LIN」です。テンダーロインステーキ（ミディアム）を2つと、ニューヨークステーキを2つお願いします。" data-zh="我們有 4 位，登記姓名是「LIN」。我們要點特選菲力牛排（5分熟）2 份、紐約客牛排 2 份，謝謝。" data-ctx="店內玄關登記候位 ＆ 點特選菲力牛排" class="action-btn-cue">
             <i class="fa-solid fa-comment-dots"></i>
             <span>給店員看・特大日文卡</span>
           </button>
@@ -1659,11 +1661,13 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-2">
-          <div onclick="openImgModal('images/diagram_khh_checkin.svg', '【出發前必看】小港機場 3F 虎航報到 ➔ 行動電源隨身防呆圖解')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">14:30 鳳山出門 ➔ 15:00 小港報到<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_khh_checkin.svg', '舊圖資料已過期｜14:30 鳳山出門 ➔ 15:00 小港報到')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900">
             <img loading="lazy" decoding="async" src="images/diagram_khh_checkin.svg" alt="小港報到圖解" class="w-full h-44 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🗺️ 新手出發＆安檢防呆圖解</div>
           </div>
-          <div onclick="openImgModal('images/tigerair.jpg', '台灣虎航 (Tigerair Taiwan) 客機 — 去程 IT728 (17:30 高雄起飛 ➔ 19:55 抵那霸) / 回程 IT289 (19:40 那霸起飛 ➔ 20:30 抵高雄)')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition">
+          </details>
+          <div onclick="openImgModal('images/tigerair.jpg', '台灣虎航 (Tigerair Taiwan) 客機 — 去程 IT728 (17:30 高雄起飛 ➔ 19:55 抵那霸) / 回程 IT289 (19:40 或 21:30，請查虎航訂單)')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition">
             <img loading="lazy" decoding="async" src="images/tigerair.jpg" alt="台灣虎航客機" class="w-full h-44 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">📸 台灣虎航客機實景</div>
           </div>
@@ -1676,7 +1680,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・14:30 高雄鳳山出發直送小港機場：</strong>預約大計程車（如 55688 指定七人座休旅車或 UberXL）或由家人接送，車程僅約 20～25 分鐘，直達小港機場國際線出境大廳 3F 正門，免去拖著四件大行李轉乘捷運之苦。</p>
+            <p><strong>第 1 步・14:30 高雄鳳山出發直送小港機場：</strong>預約大計程車（如 55688 指定七人座休旅車或 UberXL）或由家人接送，車程僅約 20～25 分鐘，直達小港機場國際線出境大廳 3F 正門，免去拖著 1 個大行李箱轉乘捷運之苦。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
@@ -1688,14 +1692,14 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
-            <p><strong>第 4 步・安檢隨身行李與人臉辨識快速通關：</strong>隨身背包內若有保溫瓶需先倒空水分；行動電源與相機鋰電池<strong>一律隨身攜帶、嚴禁托運</strong>！筆電取出放塑膠盒通過安檢後，全家使用 e-Gate 自動查驗通關閘門，感應護照並看鏡頭人臉辨識，10 秒快速出境。</p>
+            <p><strong>第 4 步・安檢與人工通關：</strong>水壺先倒空，行動電源與備用鋰電池隨身帶。7 歲唯唯不適用台灣 e-Gate，全家一起走人工櫃檯。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
             <strong>⚠️旅人小叮嚀｜</strong>虎航手提行李每人限 1 件手提＋1 件隨身小包（合計 10kg 以內）；出發前 2～3 天請務必上網填寫日本官方<strong>「Visit Japan Web (VJW)」</strong>完成全家 4 人二合一 QR Code 登錄，通關速度快三倍！ <button type="button" onclick="switchPage('prep'); setTimeout(() => jumpToSection('jump-prep-vjw'), 120);" class="inline-flex items-center gap-1 bg-[#B85A45] text-white font-bold px-2.5 py-0.5 rounded-full ml-1 mt-1 active:scale-95 transition">📱 看保母級填寫教學＆一鍵複製欄位</button>
           </div>
         </div>
 
-        <!-- Kaohsiung Fengshan <-> KHH Airport Ride Comparison & Uber 6-Step Guide (2026 / 2 Big Suitcases) -->
+        <!-- Kaohsiung Fengshan <-> KHH Airport Ride Comparison & Uber 6-Step Guide (2026 / 1 Big Suitcase) -->
         <div id="jump-d1-taxi" class="jump-target"></div>
         <div class="bg-[#FAF6F0] border-2 border-[#D9B8A6] rounded-2xl p-4 sm:p-5 space-y-4 mt-3">
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-[#DFD5C5] pb-2.5">
@@ -1743,7 +1747,7 @@
               </div>
               <div class="flex items-start gap-2.5">
                 <span class="step-badge">6</span>
-                <p><strong>回程 12/20（日）21:20 小港機場回家：不要用 Uber 預約，現場叫或排班小黃二選一！</strong><strong>❌ 不建議用 Uber 預約（Reserve）：</strong>落地與等行李時間難抓，預約費較高且超時會收高額等候費。<strong>✅ 最優二選一：</strong>① 想省 50 元＋再試坐特斯拉 ➔ 領完 1 個大箱後<strong>現場即時叫「減碳優步 / 菁英優步」</strong>，走到「捷運 2 號出口旁網約車等候區」上車；② 玩累了想 10 步秒上車 ➔ 直接搭航廈外<strong>排班計程車</strong>（1 個大箱任何轎車都放得下，跳表＋50 元停留費約 NT$ 300～410，零等待！）。</p>
+                <p><strong>回程 12/20（日）出關後 小港機場回家：不要用 Uber 預約，現場叫或排班小黃二選一！</strong><strong>❌ 不建議用 Uber 預約（Reserve）：</strong>落地與等行李時間難抓，預約費較高且超時會收高額等候費。<strong>✅ 最優二選一：</strong>① 想省 50 元＋再試坐特斯拉 ➔ 領完 1 個大箱後<strong>現場即時叫「減碳優步 / 菁英優步」</strong>，走到「捷運 2 號出口旁網約車等候區」上車；② 玩累了想 10 步秒上車 ➔ 直接搭航廈外<strong>排班計程車</strong>（1 個大箱任何轎車都放得下，跳表＋50 元停留費約 NT$ 300～410，零等待！）。</p>
               </div>
             </div>
 
@@ -1759,7 +1763,7 @@
             </div>
           </div>
 
-          <!-- 4 Ride Options Comparison Grid (Updated for 2 Big Suitcases) -->
+          <!-- 4 Ride Options Comparison Grid (Updated for 1 Big Suitcase) -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
             <div class="bg-[#FFFEFC] p-3.5 rounded-xl border-2 border-[#55715E] space-y-1.5">
               <div class="flex items-center justify-between gap-1">
@@ -1767,7 +1771,7 @@
                 <span class="bg-[#EFF4F0] text-[#46604E] font-bold px-2 py-0.5 rounded-full text-[10px]">最穩零拒載首選</span>
               </div>
               <div class="font-bold text-[#B85A45]">單趟預估：約 NT$ 380～520（來回約 NT$ 760～1,040）</div>
-              <p class="text-[#4A433D] leading-relaxed">六人座休旅／廂型車，2 個 28–29 吋大箱輕鬆平放、4 人坐得寬敞，不用擔心普通房車後車廂太淺塞不下。</p>
+              <p class="text-[#4A433D] leading-relaxed">六人座休旅／廂型車，1 個 28–29 吋大箱輕鬆平放、4 人坐得寬敞，不用擔心普通房車後車廂太淺塞不下。</p>
             </div>
 
             <div class="bg-[#FFFEFC] p-3.5 rounded-xl border border-[#D8CEC0] space-y-1.5">
@@ -1776,7 +1780,7 @@
                 <span class="bg-[#F5EFE6] text-[#8A6A4B] font-bold px-2 py-0.5 rounded-full text-[10px]">極省錢首選</span>
               </div>
               <div class="font-bold text-[#2C4356]">單趟預估：約 NT$ 250～350（來回約 NT$ 500～700）</div>
-              <p class="text-[#4A433D] leading-relaxed">標準 4 人車可放 1～2 件中大型行李；若用 55688 / LINE GO / yoxi 也可勾選「休旅車」備註 2 大箱，價格比包車省一半以上！</p>
+              <p class="text-[#4A433D] leading-relaxed">標準 4 人車可放 1 個大行李箱；若用 55688 / LINE GO / yoxi 也可勾選「休旅車」備註 1 大箱，價格比包車省一半以上！</p>
             </div>
 
             <div class="bg-[#FFFEFC] p-3.5 rounded-xl border border-[#D8CEC0] space-y-1.5">
@@ -1794,7 +1798,7 @@
                 <span class="bg-[#F9EFEA] text-[#B85A45] font-bold px-2 py-0.5 rounded-full text-[10px]">出發前必查彩蛋</span>
               </div>
               <div class="font-bold text-[#B85A45]">費用：NT$ 0（免費）或 NT$ 388～588 優惠價</div>
-              <p class="text-[#4A433D] leading-relaxed">出發前 3～7 天先確認爸爸、媽媽刷機票或手邊信用卡是否附贈「小港機場接送」權益（2 大箱搭標準五人座專車即可，不用加價升大車！）。</p>
+              <p class="text-[#4A433D] leading-relaxed">出發前 3～7 天先確認爸爸、媽媽刷機票或手邊信用卡是否附贈「小港機場接送」權益（1 大箱搭標準五人座專車即可，不用加價升大車！）。</p>
             </div>
           </div>
 
@@ -1803,7 +1807,7 @@
             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-[#E6DDD0] pb-2">
               <div class="font-handwriting font-bold text-[#2C4356] text-sm sm:text-base flex items-center gap-1.5">
                 <i class="fa-solid fa-square-parking text-[#2C4356]"></i>
-                <span>🚗 自行開車去小港機場停車（12/17 15:00～12/20 21:30，共 4 天）優劣比較</span>
+                <span>🚗 自行開車去小港機場停車（12/17 15:00～12/20 取車，按實際航班重算）優劣比較</span>
               </div>
               <span class="bg-[#F5EFE6] text-[#8A6A4B] border border-[#DFD5C5] text-[10px] font-bold px-2 py-0.5 rounded-full">跨午夜 00:00 重計一天</span>
             </div>
@@ -1815,8 +1819,8 @@
                   <span class="bg-[#FFFEFC] text-[#2C4356] border border-[#D8CEC0] font-bold px-2 py-0.5 rounded-full text-[10px]">4天封頂 NT$ 960</span>
                 </div>
                 <div class="text-[#8A6A4B] font-bold">實算：240 元/日 × 4 天 ＝ NT$ 960（＋油錢 ≈ NT$ 1,030）</div>
-                <p class="text-[#4A433D] leading-relaxed"><strong class="text-[#55715E]">✅ 優點：</strong>航廈正對面走路 3～5 分鐘直達、自家車輕鬆放 2 大箱、時間 100% 自主免等車。</p>
-                <p class="text-[#4A433D] leading-relaxed"><strong class="text-[#B85A45]">❌ 缺點：</strong>尖峰／假日可能滿位（出發前須查高雄航空站即時車位）、回國 21:30 爸爸需疲勞駕駛，且花費比叫 Uber 來回（約 NT$ 500～1,040）還略貴！</p>
+                <p class="text-[#4A433D] leading-relaxed"><strong class="text-[#55715E]">✅ 優點：</strong>航廈正對面走路 3～5 分鐘直達、自家車輕鬆放 1 大箱、時間 100% 自主免等車。</p>
+                <p class="text-[#4A433D] leading-relaxed"><strong class="text-[#B85A45]">❌ 缺點：</strong>尖峰／假日可能滿位（出發前須查高雄航空站即時車位）、回國 後爸爸需疲勞駕駛，且花費比叫 Uber 來回（約 NT$ 500～1,040）還略貴！</p>
               </div>
 
               <div class="bg-[#FAF6F0] p-3 rounded-xl border border-[#D9B8A6] space-y-1.5">
@@ -1826,14 +1830,14 @@
                 </div>
                 <div class="text-[#B85A45] font-bold">有卡友優惠 ＝ NT$ 0（純自費約 300/日 × 4 ＝ NT$ 1,200 不划算）</div>
                 <p class="text-[#4A433D] leading-relaxed"><strong class="text-[#55715E]">✅ 優點：</strong>符合中信/玉山/台新/一銀等指定卡刷機票門檻直接 0 元最省錢，附免費專車接駁（翠亨南路 207 號）。</p>
-                <p class="text-[#4A433D] leading-relaxed"><strong class="text-[#B85A45]">❌ 缺點＆避雷：</strong>接駁來回多花 20～30 分鐘，且接駁車原則限 3 人 ➔ 建議爸爸先載媽媽與 2 小＋2 大箱至航廈 3F 下車（前 30 分鐘免費），爸爸再單獨去停車會合！</p>
+                <p class="text-[#4A433D] leading-relaxed"><strong class="text-[#B85A45]">❌ 缺點＆避雷：</strong>接駁來回多花 20～30 分鐘，且接駁車原則限 3 人 ➔ 建議爸爸先載媽媽與 2 小＋1 大箱至航廈 3F 下車（前 30 分鐘免費），爸爸再單獨去停車會合！</p>
               </div>
             </div>
 
             <!-- 1-Second Decision Summary -->
             <div class="bg-[#EFF4F0] border border-[#C6D5CA] rounded-xl p-3 text-xs text-[#2F2A26] space-y-1 leading-relaxed">
-              <div class="font-bold text-[#3B5242]">🧭 一秒決策懶人結論（只有 2 個大箱怎麼選最聰明？）</div>
-              <p>• <strong>手邊有信用卡「免費機場停車」</strong> ➔ <strong>自行開車停大程／大鵬（NT$ 0）</strong>，先放妻小與 2 箱下車最省錢！</p>
+              <div class="font-bold text-[#3B5242]">🧭 一秒決策懶人結論（只有 1 個大箱怎麼選最聰明？）</div>
+              <p>• <strong>手邊有信用卡「免費機場停車」</strong> ➔ <strong>自行開車停大程／大鵬（NT$ 0）</strong>，先放妻小與 1 箱下車最省錢！</p>
               <p>• <strong>沒有免費停車、想輕鬆不自己開（最推薦！）</strong> ➔ <strong>叫 1 台 Uber 樂聚優步（UberXL）</strong>（來回約 NT$ 760～1,040）或 <strong>菁英優步</strong>（來回約 NT$ 500～700），比自費停機場更省且免找車位免疲勞駕駛！</p>
               <p>• <strong>最重視時間完全自主</strong> ➔ <strong>自行開車停小港機場官方停車場（4 天 NT$ 960 封頂）</strong>，出發前先查官網剩餘車位。</p>
             </div>
@@ -1845,7 +1849,7 @@
               <i class="fa-solid fa-calculator text-[#8A6A4B]"></i>
               <span>2026 高雄計程車費率透明表 ＆ 回程小港機場「省 50 元」新制</span>
             </div>
-            <p>• <strong>高雄跳表公式：</strong>起跳 <strong>85 元</strong>（1.25 km）➔ 每 200m <strong>+5 元</strong> ➔ 塞車延滯每 100 秒 <strong>+5 元</strong> ➔ 23:00–06:00 夜間 <strong>+20%</strong>（我們去程 14:30 ＆ 回程 21:20 <strong>皆非夜間加成時段</strong>！）。</p>
+            <p>• <strong>高雄跳表公式：</strong>起跳 <strong>85 元</strong>（1.25 km）➔ 每 200m <strong>+5 元</strong> ➔ 塞車延滯每 100 秒 <strong>+5 元</strong> ➔ 23:00–06:00 夜間 <strong>+20%</strong>（回程依實際上車時間判斷）。</p>
             <p>• <strong>回程小港機場新制（2026/06 起實施）：</strong>航廈外「排班小黃」會加收 <strong>50 元機場停留服務費</strong>；改用 <strong>Uber / LINE GO / yoxi / 55688</strong> 走到<strong>「捷運 2 號出口旁・網約計程車等候區」</strong>上車，<strong>免收 50 元停留費</strong>！</p>
           </div>
         </div>
@@ -1860,7 +1864,7 @@
       <div id="jump-d1-stop2" class="jump-target"></div>
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3">
-          <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">19:55 降落那霸 ➔ 20:30 出關</span>
+          <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">19:55 降落那霸 ➔ 預留 45～75 分鐘入境取件</span>
           <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 2 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 通關手續・入境 〕</span>
@@ -1882,7 +1886,7 @@
           </div>
           <div class="bg-[#F5EFE6] p-4 rounded-xl border border-[#E8E4DC] text-xs sm:text-sm text-[#2C4356] flex flex-col justify-center space-y-2">
             <p class="font-bold text-base text-[#2C4356]"><i class="fa-solid fa-qrcode text-sky-600 mr-1.5"></i>VJW 電子通關實測：</p>
-            <p>下機後沿著入境長廊走，出示手機 VJW 入境審查 QR Code。全家依序按指紋與拍照，約 25~35 分鐘即可順利提領 1 個大行李箱出關！</p>
+            <p>預計 20:40–21:10 出關。備妥全家 4 本護照及每人各自的 VJW 二合一 QR Code，共 4 組。</p>
           </div>
         </div>
 
@@ -1897,7 +1901,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・入境審查窗口出示護照與 VJW QR Code：</strong>排隊抵達審查外國人窗口。大人與小孩分別出示護照與手機上的 VJW 入境審查 QR Code；依機器語音指示，<strong>將雙手食指平放在發光的指紋掃描儀上，抬頭直視前方圓形鏡頭拍照</strong>，審查官在護照貼上短期逗留貼紙後放行。</p>
+            <p><strong>第 2 步・日本入境審查：</strong>每人出示護照與自己的 VJW QR Code。大人依指示按指紋及拍照，未滿 16 歲免採指紋與拍照。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
@@ -1905,7 +1909,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
-            <p><strong>第 4 步・電子海關申報閘門刷卡通關出境：</strong>全家推著行李前往「電子海關申報閘門」。將全家代表的手機海關申報 QR Code 對準閘門掃描器，並將代表人的護照晶片朝下掃描，金屬閘門自動彈開，正式踏入沖繩迎賓大廳！</p>
+            <p><strong>第 4 步・海關申報：</strong>使用電子閘門時逐人操作，分別掃描本人的護照及 QR Code。孩子需要協助時請洽現場人員。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
             <strong>⚠️旅人小叮嚀｜</strong>那霸機場國際線航廈免費提供「Free Wi-Fi (Okinawa Free Wi-Fi)」，一下飛機即可開啟手機連線；若手機無法連網，出發前已截圖儲存在相簿內的 VJW QR Code 離線照樣可以順暢掃描！
@@ -1960,7 +1964,7 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">20:35 搭單軌 ➔ 21:15 抵飯店</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">20:55–21:25 搭單軌 ➔ 約 21:30–22:00 抵飯店</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 3 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 單軌電車・動線 〕</span>
@@ -1982,10 +1986,12 @@
             <img loading="lazy" decoding="async" src="images/naha_airport_station.jpg" alt="那霸機場單軌電車站" class="w-full h-40 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🚝 單軌那霸機場站實景</div>
           </div>
-          <div onclick="openImgModal('images/diagram_airport_to_monorail.svg', '【航廈連通空橋圖解】那霸機場 2F 國際線出發大廳直通單軌電車站無障礙動線')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">那霸機場 2F 連通單軌，搭至旭橋站<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_airport_to_monorail.svg', '舊圖資料已過期｜那霸機場 2F 連通單軌，搭至旭橋站')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
             <img loading="lazy" decoding="async" src="images/diagram_airport_to_monorail.svg" alt="機場空橋動線圖解" class="w-full h-40 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🗺️ 航廈 2F 直通單軌圖解</div>
           </div>
+          </details>
           <div onclick="openImgModal('images/diagram_monorail_ticket_qr.svg', '【單軌車票 QR Code 感應圖解】自動售票機操作、QR Code 朝上感應閘門教學')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
             <img loading="lazy" decoding="async" src="images/diagram_monorail_ticket_qr.svg" alt="單軌車票感應圖解" class="w-full h-40 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🎫 售票機與 QR 閘門圖解</div>
@@ -2003,7 +2009,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・自動售票機購票（或嗶 Suica / ICOCA 交通卡）：</strong>走向發光的自動售票機：① 螢幕上方點選「繁體中文」；② 點選購票人數（大人 2 位 ＋ 兒童 2 位）；③ 點選目的地「旭橋站（Asahibashi）」（2026 最新票價：大人 290 円、小學生兒童 150 円，全家單趟合計 880 円！※日本規定 12 歲只要仍就讀小學即享半價兒童票，群祐與唯唯都買 150 円！）；④ 投入千円鈔票，取回找零與【印有 QR Code 的紙本車票】。（小撇步：2025 年起那霸單軌也全面支援 Visa/Mastercard/JCB 感應信用卡或手機 Apple Pay 直接嗶卡進站（同一張卡單日車資自動封頂 800 円），兩位大人可直接刷卡免排隊買票，兩位小孩再用中文介面購買半價 150 円兒童票即可！）</p>
+            <p><strong>第 2 步・選擇旭橋站：</strong>可在售票機買 4 張紙票。成人 ¥290、小學生 ¥150，兩大兩小共 ¥880。若群祐已升國中則買成人票，全家共 ¥1,020。使用感應信用卡時，1 張感應卡限 1 人使用，進出站用同一張卡，不可共用。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
@@ -2077,7 +2083,7 @@
             <div class="bg-white p-2.5 rounded-xl border border-[#E8E4DC] flex items-start justify-between gap-2 shadow-xs">
               <div class="min-w-0">
                 <div class="font-bold text-[#242120] text-xs sm:text-sm">🥩 傑克牛排館（Jack's Steak House）</div>
-                <div class="text-[11px] text-amber-900 font-bold mt-0.5">必點：特選沙朗牛排（Tenderloin 三分熟）＋ 濃湯紅茶</div>
+                <div class="text-[11px] text-amber-900 font-bold mt-0.5">必點：特選菲力牛排（Tenderloin 三分熟）＋ 濃湯紅茶</div>
                 <div class="text-[10px] text-[#8C8680] mt-0.5">徒步 3 分鐘 (220m) • 沖繩 70 年傳奇鐵板排隊神店</div>
               </div>
               <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AD%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%E3%83%8F%E3%82%A6%E3%82%B9+%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%A5%BF1-7-3" target="_blank" rel="noopener noreferrer" class="bg-[#55715E] hover:bg-[#435A4B] text-white text-[11px] font-medium px-2.5 py-1 rounded-lg shrink-0 flex items-center gap-1 active:scale-95 transition">
@@ -2119,7 +2125,7 @@
 
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3">
-          <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">21:15 入住安頓 ➔ 21:40 超市宵夜</span>
+          <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">21:30–22:00 入住 ➔ 視體力採買宵夜</span>
           <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 4 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 客房安頓・超市 〕</span>
@@ -2160,7 +2166,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・21:40 兩手空空散步到西町超市：</strong>夜晚的西町街區安靜明亮，走路約 5 分鐘（約 400 公尺）就能抵達西町りうぼう超市（營業至午夜 24:00，時間相當充裕！）。此時正好是生鮮熟食與壽司的「半額貼紙」出清時段！</p>
+            <p><strong>第 3 步・選擇宵夜：</strong>有體力再去西町超市。班機延誤或孩子累了，就近買便利商店晚餐即可。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
@@ -2220,12 +2226,12 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">22:25 街區漫步 ➔ 23:00 暖浴入眠</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">超市回程順訪 Lawson ➔ 23:15–23:45 就寢</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 5 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 夜行散策・深浴 〕</span>
           </div>
-          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">西町夜間生活圈漫步 ➔ Lawson 限定甜點挖掘 ➔ 客房宵夜與暖心泡澡安歇</h3>
+          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">回程順買甜點 ➔ 回房吃宵夜、輪流洗澡</h3>
             <div class="pt-2">
               <a href="https://www.google.com/maps/search/?api=1&query=LAWSON+%E9%82%A3%E8%A6%87%E8%A5%BF%E4%BA%8C%E4%B8%81%E7%9B%AE%E5%BA%97+%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%A5%BF2-2-1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#1E3A5F] hover:bg-[#142842] active:scale-95 transition text-white border border-[#142842] text-xs font-bold px-3 py-1.5 rounded-xl shadow-sm">
                 <i class="fa-solid fa-map-location-dot text-[#8A6A4B]"></i>
@@ -2234,7 +2240,7 @@
               </a>
             </div>
           </div>
-          <span class="bg-[#FAF6F0] text-[#6A625B] border border-[#E6DDD0] text-xs font-medium px-2.5 py-0.5 rounded-full">西町夜巡 ＆ 深度放鬆</span>
+          <span class="bg-[#FAF6F0] text-[#6A625B] border border-[#E6DDD0] text-xs font-medium px-2.5 py-0.5 rounded-full">超市回程 ＆ 深度放鬆</span>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 my-2">
@@ -2242,13 +2248,15 @@
             <img loading="lazy" decoding="async" src="images/store_lawson_japan.jpg" alt="Lawson 超商實景" class="w-full h-40 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🏪 Lawson 超商限定挖寶</div>
           </div>
-          <div onclick="openImgModal('images/diagram_day1_night_routine.svg', '【首夜安歇防呆動線圖解】西町漫步 ➔ 宵夜派對 ➔ 暖浴泡澡 ➔ 24°C 微風安眠')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">超市回程順訪超商，23:15–23:45 就寢<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_day1_night_routine.svg', '舊圖資料已過期｜超市回程順訪超商，23:15–23:45 就寢')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
             <img loading="lazy" decoding="async" src="images/diagram_day1_night_routine.svg" alt="首夜就寢動線圖解" class="w-full h-40 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🗺️ 首夜就寢動線圖解</div>
           </div>
-          <div onclick="openImgModal('images/nest_hotel_room.jpg', 'THE NEST NAHA 四床家庭房夜間實景：四張單人席夢思名床獨立無干擾，沙發區寬敞溫馨')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
-            <img loading="lazy" decoding="async" src="images/nest_hotel_room.jpg" alt="NEST NAHA 4床家庭房" class="w-full h-40 object-cover">
-            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🛏️ 四床家庭房夜間實景</div>
+          </details>
+          <div onclick="openImgModal('images/nest_hotel_room.jpg', 'THE NEST NAHA 家庭房夜間實景：床型依入住安排，沙發區寬敞溫馨')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
+            <img loading="lazy" decoding="async" src="images/nest_hotel_room.jpg" alt="NEST NAHA 家庭房" class="w-full h-40 object-cover">
+            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🛏️ 家庭房夜間實景</div>
           </div>
         </div>
 
@@ -2263,15 +2271,15 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・回房展開首夜宵夜派對：</strong>22:15 兩手滿載戰利品回到飯店，搭電梯回房。玄關脫鞋換上室內拖鞋，洗淨雙手。一家四口圍坐在寬敞的沙發茶几區，開箱半額厚切鮭魚握壽司、熱烤雞串與沁涼飲料，全家邊吃邊看日本電視綜藝，徹底洗滌飛行旅途疲累！</p>
+            <p><strong>第 2 步・回房展開首夜宵夜派對：</strong>兩手滿載戰利品回到飯店，搭電梯回房。玄關脫鞋換上室內拖鞋，洗淨雙手。一家四口圍坐在寬敞的沙發茶几區，開箱半額厚切鮭魚握壽司、熱烤雞串與沁涼飲料，全家邊吃邊看日本電視綜藝，徹底洗滌飛行旅途疲累！</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・獨立衛浴大浴缸放熱水舒壓泡澡：</strong>22:30 進入乾濕分離大浴室，浴缸注入約 40°C 溫熱水。讓群祐與唯唯先泡澡玩水放電，隨後大人浸泡熱水 10 分鐘，促進足部血液循環，徹底緩解小腿緊繃。房內提供大風量負離子吹風機，小朋友頭髮快速吹乾不著涼。</p>
+            <p><strong>第 3 步・獨立衛浴大浴缸放熱水舒壓泡澡：</strong>進入乾濕分離大浴室，浴缸注入約 40°C 溫熱水。讓群祐與唯唯先泡澡玩水放電，隨後大人浸泡熱水 10 分鐘，促進足部血液循環，徹底緩解小腿緊繃。房內提供大風量負離子吹風機，小朋友頭髮快速吹乾不著涼。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
-            <p><strong>第 4 步・設定空調 24°C 微風、排定明日衣物安眠：</strong>床頭面板調整大金空調為「暖房/送風 24°C 微風」，避開直吹頭部；全家手機、相機、行動電源接上 USB 充電線；玄關衣架掛好明天前往「泊港魚市場 ＆ PARCO CITY」的防風外套與便服。四張席夢思名床各自躺平，22:45 全家甜蜜熟睡！</p>
+            <p><strong>第 4 步・準備明日北部一日遊：</strong>備好防風外套與集合憑證，手機充電、設好鬧鐘，23:15–23:45 就寢。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
             <strong>⚠️旅人小叮嚀｜</strong>沖繩 12 月夜間室外約 17~19°C 略有海風，夜間散步務必穿上薄外套防風；日本飯店自來水雖可生飲，但沖繩石灰質含量較高，建議以房內快煮壺煮沸飲用，或直接飲用超市購買的日本天然礦泉水。
@@ -2344,7 +2352,7 @@
             「不用自己開長途車的一天。跟著中文導遊專車一路向北，看萬座毛象鼻岩、古宇利藍海，在美麗海水族館看海豚跳躍與巨無霸鯨鯊垂直進食，傍晚在美國村看聖誕點燈，19:00 縣廳前下車直接順逛久茂地聖誕樹＋吃高 CP 平價燒肉＆國際通！」
           </p>
           <div class="pt-3 border-t border-dashed border-[#E6DDD0] flex flex-wrap items-center justify-between gap-2 text-xs text-[#6A625B]">
-            <div><strong class="text-[#2F2A26]">今日路線：</strong>07:00 早餐 ➔ 08:20 縣廳前集合 ➔ 萬座毛 ➔ 古宇利島 ➔ 美麗海水族館 3hr ➔ 美國村夕陽聖誕燈 ➔ 19:00 縣廳前下車吃久茂地燒肉＆逛國際通</div>
+            <div><strong>今日路線：</strong>07:00 早餐 ➔ 07:45 出門 ➔ 08:05 前到縣廳前 ➔ 萬座毛、古宇利島、美麗海、美國村 ➔ 19:45 久茂地燒肉 ➔ 國際通散步 ➔ 21:30 回飯店</div>
             <a href="https://tw.trip.com/things-to-do/detail/89343170" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#B85A45] hover:bg-[#9D4937] text-white text-xs font-bold px-3 py-1.5 rounded-xl transition active:scale-95">
               <i class="fa-solid fa-ticket"></i>
               <span>開啟 Trip.com 一日遊頁面（89343170）</span>
@@ -2367,7 +2375,7 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E6DDD0] space-y-4">
         <div class="border-b border-[#E6DDD0] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">07:00 早餐 ➔ 08:20 報到・08:30 準時發車</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">07:00 早餐 ➔ 07:45 出門 ➔ 08:05 前抵達縣廳前</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
               <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 1 站</span>
               <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 集合報到・專車啟程 〕</span>
@@ -2385,10 +2393,12 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-2">
-          <div onclick="openImgModal('images/diagram_north_tour_89343170.svg?v=1', '12/18 Trip.com 沖繩北部精華一日遊全天時間軸＆表演卡點攻略')" class="rounded-xl overflow-hidden border-2 border-[#D9B8A6] cursor-pointer active:scale-98 transition bg-[#FAF6F0] shadow-sm">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">07:45 出門 ➔ 08:05 前到場 ➔ 15:10 離館 ➔ 19:45 久茂地燒肉<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_north_tour_89343170.svg?v=1', '舊圖資料已過期｜07:45 出門 ➔ 08:05 前到場 ➔ 15:10 離館 ➔ 19:45 久茂地燒肉')" class="rounded-xl overflow-hidden border-2 border-[#D9B8A6] cursor-pointer active:scale-98 transition bg-[#FAF6F0] shadow-sm">
             <img loading="lazy" decoding="async" src="images/diagram_north_tour_89343170.svg?v=1" alt="北部一日遊全天時間軸" class="w-full h-44 object-contain mx-auto">
             <div class="p-2 bg-[#F9EFEA] text-xs font-bold text-[#B85A45] truncate">🗺️ 點圖放大：北部一日遊全天卡點地圖</div>
           </div>
+          </details>
           <div onclick="openImgModal('images/nest_hotel_restaurant.jpg', 'NEST NAHA 2F 晨光餐廳：07:00 準時開吃，為全天北島之旅補滿體力')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
             <img loading="lazy" decoding="async" src="images/nest_hotel_restaurant.jpg" alt="飯店 2F 早餐" class="w-full h-44 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🥐 07:00 飯店 2F 晨光早餐</div>
@@ -2402,11 +2412,11 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・08:00 飯店門口搭計程車 5 分鐘直達縣廳前：</strong>車資約 650 円，直接告訴司機到「縣廳前 Palette Kumoji（RYUBO 百貨 / Blue Seal 久茂地店前）」，比走路更省力且 100% 不會遲到。</p>
+            <p><strong>第 2 步・07:45 出門搭車：</strong>按 Trip.com 憑證確認集合位置、發車時間和導遊電話，08:05 前抵達縣廳前。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・08:15–08:20 找中文導遊出示 Trip.com 憑證報到：</strong>依您訂單確認信（Voucher）上的集合點與旗幟顏色報到上車，08:30 準時發車向北出發！</p>
+            <p><strong>第 3 步・08:05 前到場：</strong>找導遊出示 Trip.com 憑證，依訂單時間報到發車。</p>
           </div>
           <div class="bg-[#F9EFEA] border-l-4 border-[#B85A45] p-3.5 rounded-r-xl text-xs text-[#7C3A2B] leading-relaxed">
             <strong>⚠️ 關鍵確認提醒｜</strong>集合地點、準確發車時間與導遊聯絡方式，出發前一天務必再核對一次 <strong>Trip.com App 內的電子確認憑證（Voucher）</strong>，以訂單記載為最終準則！
@@ -2495,11 +2505,11 @@
 
         <div class="bg-[#FAF6F0] border border-[#D8CEC0] rounded-2xl p-4 space-y-2 text-xs text-[#4A433D]">
           <div class="font-handwriting font-bold text-[#2C4356] text-sm border-b border-dashed border-[#DFD5C5] pb-1.5">
-            ⏱️ 12:30～15:30 黃金動線（按這順序走，海豚＋鯨鯊餵食一次全看！）
+            ⏱️ 12:30～15:30 黃金動線（按這順序走，餵食視集合時間選看！）
           </div>
           <p>• <strong class="text-[#B85A45]">12:45 先去戶外「オキちゃん劇場（海豚劇場）」卡位：</strong>免費露天海豚秀 <strong>13:00 準時開演</strong>（約 15 分鐘，以東海為背景超壯觀！先看 13:00 場才不會跟 15:00 鯨鯊餵食撞場）。</p>
-          <p>• <strong class="text-[#2C4356]">13:20–14:45 進館吹暖氣順遊全樓層＋吃午餐：</strong>從 <strong>4F 大海的召喚</strong> ➔ <strong>3F 珊瑚之海（自然陽光照射超美）＆熱帶魚之海</strong> ➔ 一路往下逛到 <strong>2F「黑潮之海」巨型大水槽</strong> ➔ 最後逛 <strong>1F 深海區</strong>！午餐若方案有含依導遊安排，若自理推薦 4F「Inoh」景觀餐廳、大水槽旁「Ocean Blue」咖啡廳，或在戶外海景長椅吃自備輕食看海。</p>
-          <p>• <strong class="text-[#B85A45]">15:00 壓軸必看「黑潮之海」鯨鯊垂直進食秀（給餌解説）：</strong>14:50 先站到大水槽前，親眼看巨無霸鯨鯊垂直立在水中大口吸食、鬼蝠魟空中翻滾！看完約 15:15 順手逛出口紀念品店，15:30 從容回停車場上車！</p>
+          <p>• <strong>13:20–14:45 輕食午餐與重點參觀：</strong>先確認集合時間，優先看珊瑚之海與黑潮之海，紀念品提前買好。</p>
+          <p>• <strong>15:00 鯨鯊餵食視時間選看：</strong>15:10 離館前往停車場。若導遊要求提早集合，就跳過最後一場。</p>
         </div>
 
         <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
@@ -2536,7 +2546,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・快速買輕食墊胃（留肚子回那霸吃傑克牛排）：</strong>如果群祐與唯唯肚子餓，可順手買 <strong>A&amp;W 漢堡／根汁汽水</strong>、<strong>Blue Seal</strong> 或現做可麗餅在車上吃，剛好不佔晚上 19:30 傑克牛排的胃口！</p>
+            <p><strong>第 2 步・快速買輕食墊胃（留肚子回久茂地吃燒肉）：</strong>如果群祐與唯唯肚子餓，可順手買 <strong>A&amp;W 漢堡／根汁汽水</strong>、<strong>Blue Seal</strong> 或現做可麗餅在車上吃，剛好不佔晚上 19:30 傑克牛排的胃口！</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
@@ -2550,12 +2560,12 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E6DDD0] space-y-4">
         <div class="border-b border-[#E6DDD0] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">19:00 縣廳前下車（即國際通入口！）➔ 19:15 燒肉晚餐</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">19:00 縣廳前下車（即國際通入口！）➔ 19:45 燒肉晚餐</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
               <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 5 站</span>
               <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 零繞路・久茂地燒肉＆國際通 〕</span>
             </div>
-            <h3 class="font-handwriting text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">縣廳前下車拍聖誕樹 ➔ 久茂地平價高 CP 燒肉 5 選 ➔ 國際通夜逛＆Calbee+</h3>
+            <h3 class="font-handwriting text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">縣廳前下車拍聖誕樹 ➔ 久茂地平價高 CP 燒肉 4 選 ➔ 國際通夜逛＆Calbee+</h3>
             <div class="pt-2 flex flex-wrap gap-2">
               <a href="https://www.google.com/maps/place/?q=place_id:ChIJFUrXUmRp5TQRshut01Reec4" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 transition text-white text-xs font-medium px-3 py-1.5 rounded-xl shadow-sm">
                 <i class="fa-regular fa-map"></i><span>開啟 焼肉ZIPANG 久茂地店地圖</span>
@@ -2570,7 +2580,7 @@
 
         <div class="bg-[#FAF6F0] border border-[#D8CEC0] rounded-2xl p-4 space-y-3 text-xs">
           <div class="font-handwriting font-bold text-[#2C4356] text-sm border-b border-dashed border-[#DFD5C5] pb-1.5">
-            🔥 久茂地／國際通「平價單點 ＆ 吃到飽」現場彈性 5 選（離縣廳前下車點走路 3～5 分鐘！）
+            🔥 久茂地／國際通「平價單點 ＆ 吃到飽」現場彈性 4 選（離縣廳前下車點走路 3～5 分鐘！）
           </div>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-[#4A433D]">
             <div class="bg-[#FFFEFC] p-3 rounded-xl border border-[#D9B8A6] space-y-1">
@@ -2578,7 +2588,7 @@
                 <a href="https://www.google.com/maps/place/?q=place_id:ChIJFUrXUmRp5TQRshut01Reec4" target="_blank" rel="noopener noreferrer" class="font-bold text-[#2C4356] underline">1. 焼肉ZIPANG 久茂地店（4.7★）</a>
                 <span class="bg-[#F9EFEA] text-[#B85A45] text-[10px] font-bold px-2 py-0.5 rounded-full">單點高CP首選</span>
               </div>
-              <p>約台灣半價和牛拼盤、<strong>免費包廂</strong>、中文菜單、韓式湯飯＆檸檬冷麵。建議事前 IG 預約 19:15。</p>
+              <p>約台灣半價和牛拼盤、<strong>免費包廂</strong>、中文菜單、韓式湯飯＆檸檬冷麵。建議事前 IG 預約 19:45。</p>
             </div>
             <div class="bg-[#FFFEFC] p-3 rounded-xl border border-[#E6DDD0] space-y-1">
               <div class="flex items-center justify-between gap-1">
@@ -2611,7 +2621,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・19:15 步行 3 分鐘吃久茂地平價燒肉（免回飯店再出門）：</strong>走進久茂地巷內吃 焼肉ZIPANG（或上述任一家），吃飽 20:30 剛好沿國際通散步消化，幫孩子買杯 <strong>Calbee+ 現炸紅芋薯條</strong>、逛逛 24H 唐吉看玩具，21:15 攔計程車 7 分鐘（約 800 円）回 NEST NAHA！</p>
+            <p><strong>第 2 步・19:45 久茂地燒肉：</strong>依回程車況調整訂位，吃完沿國際通散步。若用餐較晚就直接回飯店。</p>
           </div>
         </div>
 
@@ -2630,32 +2640,32 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">19:45 辻町海風散步 ➔ 22:30 投幣洗衣與深浸泡澡</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">21:15 叫車 ➔ 21:30 回飯店</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 6 站</span>
-            <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 海風夜巡・放鬆 〕</span>
+            <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 回房休息 〕</span>
           </div>
-          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">辻町與波之上夜間海風漫步 ➔ 波之上深夜超商挖寶 ➔ NEST 2F 洗衣泡澡充能</h3>
+          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">國際通散步後回飯店，整理北部一日遊的照片</h3>
             <div class="pt-2">
               <a href="https://www.google.com/maps/search/?api=1&query=%E6%B3%A2%E3%81%AE%E4%B8%8A%E3%81%86%E3%81%BF%E3%81%9D%E3%82%89%E5%85%AC%E5%9C%92+%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%BE%BB3-3-1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#1E3A5F] hover:bg-[#142842] active:scale-95 transition text-white border border-[#142842] text-xs font-bold px-3 py-1.5 rounded-xl shadow-sm">
                 <i class="fa-solid fa-map-location-dot text-[#8A6A4B]"></i>
-                <span>開啟 波之上臨海公園 Google 地圖</span>
+                <span>明日備用・波之上臨海公園 Google 地圖</span>
                 <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-white/80"></i>
               </a>
             </div>
           </div>
-          <span class="bg-[#FAF6F0] text-[#6A625B] border border-[#E6DDD0] text-xs font-medium px-2.5 py-0.5 rounded-full">海風散策 ＆ 全衣烘乾</span>
+          <span class="bg-[#FAF6F0] text-[#6A625B] border border-[#E6DDD0] text-xs font-medium px-2.5 py-0.5 rounded-full">回房 ＆ 休息</span>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 my-2">
-          <div onclick="openImgModal('images/store_naminoue_coastal.jpg', '波之上臨海側夜景實景：若狹辻町海風輕拂，寬敞明亮的夜間人行大道')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
+          <details><summary>明日周邊照片</summary><div onclick="openImgModal('images/store_naminoue_coastal.jpg', '波之上周邊參考，明早前往波上宮')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
             <img loading="lazy" decoding="async" src="images/store_naminoue_coastal.jpg" alt="波之上臨海散策" class="w-full h-40 object-cover">
-            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🌊 波之上海風夜巡漫步</div>
-          </div>
-          <div onclick="openImgModal('images/diagram_day2_night_routine.svg', '【牛排夜行與投幣洗衣動線圖解】辻町散步 ➔ 特色超商 ➔ 2F 投幣洗脫烘 ➔ 深度泡澡')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
-            <img loading="lazy" decoding="async" src="images/diagram_day2_night_routine.svg" alt="牛排夜行防呆動線圖解" class="w-full h-40 object-contain mx-auto">
-            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🗺️ 牛排夜行防呆動線圖解</div>
-          </div>
+            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🌊 明早波之上周邊參考</div>
+          </div></details>
+          <details><summary>舊版插圖（行程已取消）</summary><div onclick="openImgModal('images/diagram_day2_night_routine.svg', '已取消的舊版示意圖，請以本頁文字為準')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
+            <img loading="lazy" decoding="async" src="images/diagram_day2_night_routine.svg" alt="舊版動線（已取消）" class="w-full h-40 object-contain mx-auto">
+            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">舊版動線圖（本次不採用）</div>
+          </div></details>
           <div onclick="openImgModal('images/nest_hotel_pool.jpg', 'THE NEST NAHA 14F 星空無邊際溫水露台：眺望那霸西港灣璀璨夜景')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
             <img loading="lazy" decoding="async" src="images/nest_hotel_pool.jpg" alt="NEST NAHA 14F 露台" class="w-full h-40 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">✨ 14F 星空露台放鬆夜景</div>
@@ -2669,22 +2679,22 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・傑克牛排飽足後沿辻町漫步助消化：</strong>19:45 吃完熱騰騰的特選沙朗牛排，全家步出牛排館。不急著搭車，沿著辻町寬敞乾淨的行人道朝波之上方向悠閒漫步約 15 分鐘，感受沖繩冬季夜晚特有的清新海風，大口深呼吸，輕鬆消除晚餐飽脹感。</p>
+            <p><strong>第 1 步・21:15 叫車：</strong>在國際通附近找安全的上車點。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・波之上深夜特色超商挖寶新奇甜點：</strong>散步至波之上週邊特色超商，挑選日本最新上市的「沖繩香檸乳酪雪糕」、「寶可夢聯名果汁軟糖」與「泡盛微醺特調沙瓦」。孩子們挑選喜愛的零食，全家歡笑沿著西町林蔭大道步行返回飯店。</p>
+            <p><strong>第 2 步・21:30 回飯店：</strong>下車前確認手機與隨身包。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・20:50 飯店 2F 啟動投幣洗脫烘一體機：</strong>回到飯店，將全家前兩天換下的衣服裝入洗衣袋，拿到 2F 投幣洗衣房。選用日本 SHARP 洗脫烘一體機（投入 500~600 円百元硬幣），系統會自動注入濃縮洗衣精與柔軟精，設定 120 分鐘標準洗烘，睡醒直接擁有蓬鬆乾爽的衣物，免曬免收！</p>
+            <p><strong>第 3 步・回房洗澡：</strong>孩子先洗，大人整理照片和紀念品。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
-            <p><strong>第 4 步・深浸浴缸泡澡放鬆 ＋ 整理北島紀念品：</strong>回房放熱水享受深度泡澡，徹底舒緩今天跑遍沖繩北部的雙腿。在客房沙發區整理今天在美麗海水族館買的鯨鯊玩偶／扭蛋與美國村小物，並把明天去「波上宮 ➔ 泊港魚市場 ➔ PARCO CITY 媽媽血拚」的購物袋與護照先備好。設定 24°C 暖房微風，全家 22:30 準時進入甜美夢鄉！</p>
+            <p><strong>第 4 步・準備明早出門：</strong>備好外套和零錢，早點休息。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong>2F 投幣洗衣機只接受「100 円日幣硬幣」，若手邊只有千円紙鈔，可至 1F 櫃檯向服務人員出示字卡兌換零錢；洗脫烘運轉時請記住機台號碼，洗衣完成後房卡感應即可取出，完全不用在現場枯等。
+            <strong>明日提醒｜</strong>08:15 出門，步行前往波上宮。
           </div>
         </div>
 
@@ -2696,26 +2706,26 @@
               <span>旅途隨身小紙條（拿給對方看就好）</span>
               <span class="text-xs bg-[#F5EFE6] text-[#8A6A4B] border border-[#DFD5C5] font-medium px-2 py-0.5 rounded-full">出示手機即可</span>
             </div>
-            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="すみません、コインランドリーを使いたいので、千円札を百円玉に両替していただけますか？" data-zh="不好意思，我想使用投幣式洗衣機，可以麻煩幫我把這張一千円紙鈔換成一百円硬幣嗎？謝謝。" data-ctx="在飯店 1F 前台將千円紙鈔兌換成百円硬幣以使用洗衣機" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="すみません、コインランドリーを使いたいので、千円札を百円玉に両替していただけますか？" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
+            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="すみません、千円札を百円玉に両替していただけますか？" data-zh="不好意思，可以麻煩幫我把這張一千円紙鈔換成一百円硬幣嗎？謝謝。" data-ctx="在飯店 1F 前台將千円紙鈔兌換成百円硬幣" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="すみません、千円札を百円玉に両替していただけますか？" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
               <i class="fa-solid fa-copy"></i>
               <span>一鍵複製日文</span>
             </button></div>
           </div>
           <div class="text-xs font-bold text-[#57534E] flex items-center gap-1.5">
             <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] px-2 py-0.5 rounded-full text-[11px] font-medium">情境</span>
-            <span>在飯店 1F 前台將千円紙鈔兌換成百円硬幣以使用洗衣機</span>
+            <span>在飯店 1F 前台將千円紙鈔兌換成百円硬幣</span>
           </div>
-          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="すみません、コインランドリーを使いたいので、千円札を百円玉に両替していただけますか？" data-zh="不好意思，我想使用投幣式洗衣機，可以麻煩幫我把這張一千円紙鈔換成一百円硬幣嗎？謝謝。" data-ctx="在飯店 1F 前台將千円紙鈔兌換成百円硬幣以使用洗衣機" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
+          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="すみません、千円札を百円玉に両替していただけますか？" data-zh="不好意思，可以麻煩幫我把這張一千円紙鈔換成一百円硬幣嗎？謝謝。" data-ctx="在飯店 1F 前台將千円紙鈔兌換成百円硬幣" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
             <div class="flex items-center justify-between gap-2">
               <span class="inline-flex items-center gap-1 bg-[#B85A45] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-xs">
                 <i class="fa-solid fa-magnifying-glass-plus"></i><span>👆 點字卡放大給店員看</span>
               </span>
               <i class="fa-solid fa-expand text-[#B85A45] text-sm"></i>
             </div>
-            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「すみません、コインランドリーを使いたいので、千円札を百円玉に両替していただけますか？」</p>
+            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「すみません、千円札を百円玉に両替していただけますか？」</p>
           </div>
           <p class="text-xs text-[#78716C] font-medium leading-relaxed">
-            <strong class="text-[#242120]">💡 中文含義：</strong>不好意思，我想使用投幣式洗衣機，可以麻煩幫我把這張一千円紙鈔換成一百円硬幣嗎？謝謝。
+            <strong class="text-[#242120]">💡 中文含義：</strong>不好意思，可以麻煩幫我把這張一千円紙鈔換成一百円硬幣嗎？謝謝。
           </p>
         </div>
       </div>
@@ -2733,7 +2743,7 @@
       </div>
     </div>
 
-    <!-- PAGE 4: DAY 3 波上宮、泊港魚市場、PARCO 媽媽血拚與久茂地燒肉 -->
+    <!-- PAGE 4: DAY 3 波上宮、泊港魚市場、PARCO 媽媽血拚與西町傑克牛排 -->
     <div id="page-d3" class="page-view hidden space-y-6">
 
       <!-- Stationery Cover Spread: Day 3 -->
@@ -2744,16 +2754,16 @@
         <div class="p-5 sm:p-7 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <span class="font-handwriting text-xs text-[#B85A45] bg-[#F9EFEA] px-2.5 py-0.5 rounded-full border border-[#EAD4CA]">第三天・12/19（六）</span>
-            <span class="text-xs text-[#8A6A4B]">零回頭路順遊・波上宮 ➔ 泊港 ➔ PARCO ➔ 久茂地燒肉</span>
+            <span class="text-xs text-[#8A6A4B]">零回頭路順遊・波上宮 ➔ 泊港 ➔ PARCO ➔ 西町傑克牛排</span>
           </div>
           <h2 class="font-handwriting text-2xl sm:text-3xl font-bold text-[#2C4356] leading-snug">
-            海味與血拚｜波上宮、泊港鮮魚、PARCO 媽媽專場與平價燒肉
+            海味與血拚｜波上宮、泊港鮮魚、PARCO 購物與傑克牛排
           </h2>
           <p class="handwritten-quote text-xs sm:text-sm">
-            「由南向北完全不走回頭路的黃金週六！早上先散步去波上宮祈福、順路 5 分鐘到泊港魚市場大啖現切黑鮪魚，中午直送浦添 PARCO CITY 讓孩子放電、媽媽照保母級地圖痛快血拚看夕陽，晚上回久茂地吃平價高 CP 燒肉！」
+            「週六從波上宮海邊出發，到泊港吃鮮魚，下午逛 PARCO CITY、拍夕陽，晚上回西町吃傑克牛排。」
           </p>
           <div class="pt-3 border-t border-dashed border-[#E6DDD0] text-xs text-[#6A625B]">
-            <strong class="text-[#2F2A26]">今日路線：</strong>08:45 波上宮＆海灘 ➔ 10:00 泊港魚市場 ➔ 12:00–17:15 浦添 PARCO CITY（3F動漫＋2F夕陽＋媽媽購物）➔ 18:30 平價高CP燒肉＆唐吉看貨 ➔ 一大箱秤重整理
+            <strong>今日路線：</strong>08:15 出門 ➔ 08:35–09:35 波上宮 ➔ 10:00–11:10 泊港魚市場 ➔ 11:40–16:45 PARCO CITY ➔ 16:45–17:15 夕陽拍照 ➔ 17:15–18:00 回飯店放戰利品 ➔ 18:30 傑克牛排 ➔ 20:30 打包秤重
           </div>
         </div>
       </div>
@@ -2765,7 +2775,7 @@
         <button onclick="jumpToSection('jump-d3-parco2f')" class="quick-jump-pill">🎄 2F夕陽美食</button>
         <button onclick="jumpToSection('jump-d3-mom')" class="quick-jump-pill">🛍️ 媽媽採買指南</button>
         <button onclick="jumpToSection('jump-d3-stop6')" class="quick-jump-pill">🥩 傑克牛排</button>
-        <button onclick="jumpToSection('jump-d3-stop7')" class="quick-jump-pill">🐧 唐吉＆秤重</button>
+        <button onclick="jumpToSection('jump-d3-stop7')" class="quick-jump-pill">🧳 打包秤重</button>
       </div>
 
       <!-- Stop 1: Naminoue Shrine & Beach -->
@@ -2827,7 +2837,7 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#EFF4F0] text-[#3B5242] text-xs sm:text-sm font-bold px-3 py-1 rounded-lg">09:30 - 11:45 步行 10 分鐘即達</span>
+            <span class="bg-[#EFF4F0] text-[#3B5242] text-xs sm:text-sm font-bold px-3 py-1 rounded-lg">08:35–09:35 波上宮與海灘</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 1 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 神社祈福・踏浪 〕</span>
@@ -2878,7 +2888,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・平坦林蔭漫步與穿過巨大黑鳥居：</strong>09:30 出飯店右轉，穿過安靜的西町街區與若狹公園，路面平坦無坡步行僅 10 分鐘（800m）。走到波上宮石階前，穿過第一座巨大黑鳥居，<strong>在鳥居前微微一鞠躬（向神明致敬禮節），並靠右側步行（中央為神明專用通道）</strong>。</p>
+            <p><strong>第 1 步・平坦林蔭漫步與穿過巨大黑鳥居：</strong>08:15 出飯店右轉，穿過安靜的西町街區與若狹公園，路面平坦無坡步行僅 10 分鐘（800m）。走到波上宮石階前，穿過第一座巨大黑鳥居，<strong>在鳥居前微微一鞠躬（向神明致敬禮節），並靠右側步行（中央為神明專用通道）</strong>。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
@@ -2946,12 +2956,12 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">08:30 起床 ➔ 09:30 叫車 ➔ 09:40 抵達</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">09:35 波上宮叫車 ➔ 10:00–11:10 泊港魚市場</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
               <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 2 站</span>
               <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 鮮魚市場・老饕朝食 〕</span>
             </div>
-            <h3 class="font-handwriting text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">NEST NAHA 直達「泊港魚市場（泊いゆまち）」在地老饕 DIY 海陸拼桌＆排雷全指南</h3>
+            <h3 class="font-handwriting text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">波上宮 直達「泊港魚市場（泊いゆまち）」在地老饕 DIY 海陸拼桌＆排雷全指南</h3>
             <div class="pt-2">
               <a href="https://www.google.com/maps/search/?api=1&query=%E6%B3%8A%E3%81%84%E3%82%88%E3%81%BE%E3%81%A1+%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E6%B8%AF%E7%94%BA1-1-18" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 transition text-white text-xs font-medium px-3 py-1.5 rounded-xl shadow-sm">
                 <i class="fa-regular fa-map"></i>
@@ -3061,7 +3071,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・09:30 飯店大門搭車 7 分鐘抵達市場正門：</strong>走出 NEST NAHA 門口攔計程車，出示「泊いゆまち」字卡，約 7 分鐘（車資約 850 円）就到漁港。方正室內格局非常乾淨無腥味，先繞全場一圈比價看魚貨，別被第一家熱情的中文招呼直接拉進去點高價熱炒！</p>
+            <p><strong>第 1 步・09:35 從波上宮附近叫車：</strong>出示「泊いゆまち」字卡，10:00 到市場先繞一圈比價。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
@@ -3129,7 +3139,7 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-indigo-900 text-xs sm:text-sm font-bold px-3 py-1 rounded-lg">10:45 叫車 ➔ 11:00 抵達（順路直達完全不塞車）</span>
+            <span class="bg-[#F5EFE6] text-indigo-900 text-xs sm:text-sm font-bold px-3 py-1 rounded-lg">11:10 叫車 ➔ 11:40 抵達 PARCO CITY</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 3 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 計程車專車・接駁 〕</span>
@@ -3151,10 +3161,12 @@
             <img loading="lazy" decoding="async" src="images/parco_city.jpg" alt="PARCO CITY 商場全景" class="w-full h-44 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">📸 PARCO CITY 臨海商場實景</div>
           </div>
-          <div onclick="openImgModal('images/diagram_parco_zones.svg', 'PARCO CITY 綠區、橘區、黃區分區攻略導覽圖')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-white">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">3F 藍區 namco，綠區任天堂、橡子共和國與獅薩<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_parco_zones.svg', '舊圖資料已過期｜3F 藍區 namco，綠區任天堂、橡子共和國與獅薩')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-white">
             <img loading="lazy" decoding="async" src="images/diagram_parco_zones.svg" alt="商場分區圖解" class="w-full h-44 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🗺️ 商場分區攻略圖解</div>
           </div>
+          </details>
         </div>
 
         <div class="space-y-3 text-xs sm:text-sm text-[#242120]">
@@ -3164,7 +3176,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・走出泊港大門直通計程車排班處：</strong>10:45 吃飽洗淨雙手走出魚市場大門，正前方停車場即有排班計程車等候。若無空車，司機通常 2~3 分鐘內便會進場載客。</p>
+            <p><strong>第 1 步・走出泊港大門直通計程車排班處：</strong>11:10 吃飽洗淨雙手走出魚市場大門，正前方停車場即有排班計程車等候。若無空車，司機通常 2~3 分鐘內便會進場載客。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
@@ -3176,7 +3188,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
-            <p><strong>第 4 步・搭乘中央手扶梯直上 3F 綠區動漫娛樂區：</strong>穿過 1F 挑高中庭，抬頭認明「Green Zone（綠區）」標示，搭乘手扶梯直上 3 樓，出扶梯口正對面就是群祐朝思暮想的玩具反斗城與 namco 電玩動漫王國！</p>
+            <p><strong>第 4 步・上 3F 看分區：</strong>藍區找 namco，綠區逛任天堂、吉卜力橡子共和國與獅薩紀念品店。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
             <strong>⚠️旅人小叮嚀｜</strong>下車時請記住 1F 計程車站牌位置（標示為「タクシー乗り場」），傍晚採買完畢回程也是在同一個乘車處排隊上車，司機會依序前進載客，動線完全不迷路。
@@ -3232,7 +3244,7 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">11:00 - 13:30 娛樂動漫王國</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">11:40–13:30 娛樂動漫王國</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 4 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 親子動漫・選品 〕</span>
@@ -3246,22 +3258,24 @@
               </a>
             </div>
           </div>
-          <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] text-xs font-medium px-2.5 py-0.5 rounded-full">3F 綠區</span>
+          <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] text-xs font-medium px-2.5 py-0.5 rounded-full">3F 藍區 ＆ 綠區</span>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 my-2">
-          <div onclick="openImgModal('images/store_namco_parco.jpg', 'PARCO CITY 3F namco 娛樂區與最新機台遊戲')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition">
+          <div onclick="openImgModal('images/store_namco_parco.jpg', 'PARCO CITY 3F 藍區 namco 娛樂區與最新機台遊戲')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition">
             <img loading="lazy" decoding="async" src="images/store_namco_parco.jpg" alt="PARCO CITY namco" class="w-full h-40 object-cover">
-            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🎮 3F namco 動漫遊戲王國</div>
+            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🎮 3F 藍區 namco 動漫遊戲王國</div>
           </div>
           <div onclick="openImgModal('images/beyblade_x_shop.jpg', '戰鬥陀螺 X (Beyblade X) 日本限定發射器與戰鬥盤專區')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition">
             <img loading="lazy" decoding="async" src="images/beyblade_x_shop.jpg" alt="戰鬥陀螺專櫃" class="w-full h-40 object-cover">
-            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🔥 戰鬥陀螺 X 旗艦貨架</div>
+            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🔥 戰鬥陀螺 X 選購參考</div>
           </div>
-          <div onclick="openImgModal('images/diagram_beyblade_x.svg', '【群祐必看】戰鬥陀螺 X 型號挑選指南與 QR Code 說明')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">戰鬥陀螺 X 販售、試玩與優惠需現場確認<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_beyblade_x.svg', '舊圖資料已過期｜戰鬥陀螺 X 販售、試玩與優惠需現場確認')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900">
             <img loading="lazy" decoding="async" src="images/diagram_beyblade_x.svg" alt="陀螺圖解" class="w-full h-40 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🌀 戰鬥陀螺攻略圖解</div>
           </div>
+          </details>
         </div>
 
         <div class="space-y-3 text-xs sm:text-sm text-[#242120]">
@@ -3271,11 +3285,11 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・【👦 群祐戰場直奔 Toys"R"Us 戰鬥陀螺 X 貨架】：</strong>直奔玩具反斗城與 namco 門口，整面展示牆陳列最新「戰鬥陀螺 X（Beyblade X）」！拿取日版限定新型發射器、限定輪盤軸心與便攜對戰盤，日本定價約台灣專櫃 65 折；店內設有免費陀螺對戰盤機台，可讓孩子現場與日本小朋友試玩切磋！</p>
+            <p><strong>第 1 步・群祐找戰鬥陀螺 X：</strong>先到服務台詢問販售店、庫存及是否提供試玩，找不到就到 3F 藍區玩 namco。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・【👧 唯唯夢幻島進入三麗鷗與吉卜力橡子共和國】：</strong>同層 3F 步行 30 秒抵達 <strong>Sanrio 三麗鷗專賣店 ＆ 橡子共和國</strong>。唯唯挑選 Hello Kitty 與酷洛米限定毛絨娃娃、盲盒文具；橡子共和國門口設有巨大等身立體龍貓巴士與巨大樹洞龍貓，爸爸拿出手機幫唯唯拍下可愛合照！</p>
+            <p><strong>第 2 步・唯唯逛 3F 綠區：</strong>到橡子共和國找吉卜力小物，順逛任天堂和獅薩紀念品店。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
@@ -3283,7 +3297,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
-            <p><strong>第 4 步・玩具反斗城櫃檯結帳出示護照免稅：</strong>採買玩具滿 5,500 円（含稅），結帳時主動向收銀員出示中華民國護照正本，店員會直接掃描護照條碼，現場以「免稅未稅價」結帳扣除 10% 消費稅！</p>
+            <p><strong>第 4 步・詢問店家是否參與免稅：</strong>同店同日未稅 ¥5,000 起（全為 10% 商品含稅 ¥5,500，全為 8% 商品含稅 ¥5,400）。出示護照登記，先付含稅價，保留收據與退款指示。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
             <strong>⚠️旅人小叮嚀｜</strong>日本購買戰鬥陀螺 X 外盒包裝印有「Beyblade X App 點數 QR Code」，該 QR Code 僅支援日本地區 App 帳號掃描集點，外盒請完整保留帶回台灣開箱留念！
@@ -3447,7 +3461,7 @@
             <p><strong>第 3 步・【美食雙保險肚子餓隨時至美食廣場點餐】：</strong>早上在泊港吃得很飽，若群祐或唯唯中途想吃熱食，2F 美食廣場備有【極味屋黑毛和牛漢堡排】與【琉球卵料理 鳥玉親子丼】。至櫃檯點餐領取「取餐震動呼叫鈴」，回觀海座位等候，震動響起時前往取餐，彈性自在完全不設限！</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong><strong>12 月中旬那霸日落時間約 17:40–17:41</strong>（17:30 後天色轉暗很快），抓 <strong>16:30–17:30</strong> 到 2F 戶外觀海露台拍逆光海景家庭剪影最美；冬日海風較強，記得幫孩子套上防風薄外套！
+            <strong>海景拍照｜</strong>16:45–17:15 到 2F 露台拍夕陽前的海景，預計日落約 17:40，不等落日。記得帶防風外套。
           </div>
         </div>
 
@@ -3500,7 +3514,7 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">14:30 - 17:30 購物 ➔ 18:30 晚餐</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">14:30–16:45 採買 ➔ 16:45–17:15 夕陽拍照</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 6 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 免稅血拚・牛排 〕</span>
@@ -3518,15 +3532,17 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 my-2">
-          <div onclick="openImgModal('images/diagram_parco_mom_map.svg?v=1', 'PARCO CITY 媽媽保母級 1F～3F 分區採買地圖：橘區／綠區(1F退稅核心)／藍區與寄物櫃總覽')" class="rounded-xl overflow-hidden border-2 border-[#D9B8A6] cursor-pointer active:scale-98 transition bg-[#FAF6F0] shadow-sm">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">16:45 露台集合，17:15 回飯店<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_parco_mom_map.svg?v=1', '舊圖資料已過期｜16:45 露台集合，17:15 回飯店')" class="rounded-xl overflow-hidden border-2 border-[#D9B8A6] cursor-pointer active:scale-98 transition bg-[#FAF6F0] shadow-sm">
             <img loading="lazy" decoding="async" src="images/diagram_parco_mom_map.svg?v=1" alt="PARCO CITY 媽媽採買分區地圖" class="w-full h-40 object-contain mx-auto">
             <div class="p-2 bg-[#F9EFEA] text-xs font-bold text-[#B85A45] truncate">🗺️ 點圖放大：PARCO 1F～3F 採買地圖</div>
           </div>
+          </details>
           <div onclick="openImgModal('images/store_jacks_steak.jpg', '傑克牛排館（Jack Steak House）夜間外觀實景')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
             <img loading="lazy" decoding="async" src="images/store_jacks_steak.jpg" alt="傑克牛排" class="w-full h-40 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🥩 傑克牛排大口吃肉</div>
           </div>
-          <div onclick="openImgModal('images/diagram_jacks_steak.svg', '傑克牛排特選沙朗與紐約客熟度搭配攻略圖解')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
+          <div onclick="openImgModal('images/diagram_jacks_steak.svg', '傑克牛排特選菲力與紐約客熟度搭配攻略圖解')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
             <img loading="lazy" decoding="async" src="images/diagram_jacks_steak.svg" alt="牛排攻略圖解" class="w-full h-40 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">📊 傑克牛排點餐攻略</div>
           </div>
@@ -3539,15 +3555,15 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・爸爸帶小孩逛 3F 放電，媽媽 3 小時無壓力專攻 1F～3F 必買：</strong>14:30~17:30 啟動夫妻神分工！爸爸陪群祐、唯唯逛 3F 任天堂專區、吉伊卡哇「獅薩」沖繩限定店與橡子共和國，媽媽照下方<strong>「保母級樓層懶人包」</strong>由 3F 往下逛到 1F，買完大袋直接先塞橘區／綠區 <strong>Coin Lockers 寄物櫃</strong>解放雙手，最後在 <strong>1F Green Zone 集中退稅櫃檯（10:00–22:00）</strong>一次辦完 2026/11 新制退稅登記！</p>
+            <p><strong>第 1 步・爸爸帶小孩逛 3F 放電，媽媽專攻 1F～3F 必買：</strong>14:30–16:45 啟動夫妻神分工！爸爸陪群祐、唯唯逛 3F 任天堂專區、吉伊卡哇「獅薩」沖繩限定店與橡子共和國，媽媽照下方<strong>「保母級樓層懶人包」</strong>由 3F 往下逛到 1F，買完大袋直接先塞橘區／綠區 <strong>Coin Lockers 寄物櫃</strong>解放雙手，最後在 <strong>1F Green Zone 集中退稅櫃檯（10:00–22:00）</strong>確認參與店家後辦理 2026/11 新制退稅登記！</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・前往 1F 計程車站搭車直達 NEST NAHA：</strong>17:30 提著滿滿購物袋搭電梯下至 1F 綠區計程車站，依序排隊上車。出示手機字卡「辻のジャッキーステーキハウス又はネストホテル那覇」。司機下車協助將所有大購物袋放入後車廂，車程約 18 分鐘直達飯店門口放戰利品。</p>
+            <p><strong>第 2 步・16:45–17:15 會合拍照：</strong>取回寄物，拍完海景就到 1F 等計程車。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・17:45 戰利品放回房間（順便上 14F 速看海景／領免費 Happy Hour 飲品）：</strong>回房將 PARCO 大包小包戰利品卸在玄關，輕鬆休息 20 分鐘，18:15 兩手空空搭車 5 分鐘直奔久茂地吃平價高 CP 燒肉＆逛國際通聖誕點燈！</p>
+            <p><strong>第 3 步・17:15–18:00 回飯店：</strong>出示下方叫車卡，回房放好戰利品，18:15 到傑克牛排登記候位。</p>
           </div>
 
           <!-- PARCO CITY Mom Nanny-Level Shopping Guide -->
@@ -3582,7 +3598,7 @@
                   <li><strong>niko and... / GLOBAL WORK / H&amp;M</strong>：質感日系冬裝、針織毛衣與日常好搭配件。</li>
                   <li><strong>ABC-MART ＆ 戶外運動區</strong>：全家好走球鞋與防風機能外套補貨。</li>
                   <li><strong>阿卡將本舖（Akachan Honpo）</strong>：母嬰與兒童日常用品好逛。</li>
-                  <li><strong>2F 觀海露台</strong>：16:30–17:30 與爸孩會合拍 12 月東海夕陽。</li>
+                  <li><strong>2F 觀海露台</strong>：16:45–17:15 與爸孩會合拍 12 月東海夕陽。</li>
                 </ul>
               </div>
               <div class="bg-[#FFFEFC] p-3.5 rounded-xl border border-[#E6DDD0] space-y-1.5">
@@ -3607,8 +3623,8 @@
               </div>
               <p>① <strong>看顏色找路不迷路：</strong>館內採長條設計，由左至右為<strong>橘區（Orange）➔ 綠區（Green）➔ 藍區（Blue）</strong>，抬頭看天花板色條就秒懂方位。</p>
               <p>② <strong>善用 Coin Lockers 寄物櫃卸貨：</strong>各樓層橘區與綠區洗手間旁均有投幣寄物櫃，買完 UNIQLO／SAN-A 先寄放，雙手空空逛街才輕鬆！</p>
-              <p>③ <strong>2026/11 退稅分流口訣：</strong>大型專櫃（如 UNIQLO、松本清）可直接在店內收銀台辦退稅；其餘一般專櫃請保留<strong>當日收據＋未拆封商品＋護照正本＋同一持卡人信用卡</strong>，於當日 22:00 前統一至 <strong>1F Green Zone 免稅櫃檯（緊鄰服務台）</strong>合併辦理退稅登記（限當日有效，生鮮冷藏食品不可退稅；離境時於那霸機場 3F 機台掃護照完成退稅）。</p>
-              <p>④ <strong>離場動線超順：</strong>1F 綠區辦完退稅 ➔ 直接走出 1F 正門排班計程車站 ➔ 18 分鐘直達飯店放戰利品！</p>
+              <p>③ <strong>先問專櫃：</strong>確認是否參與免稅、在店內或 1F 綠區登記，以及哪些收據可以合併。同店同日未稅 ¥5,000 起（全為 10% 商品含稅 ¥5,500，全為 8% 商品含稅 ¥5,400）。</p>
+              <p>④ <strong>離場前：</strong>確認退款資料、收好護照及收據，16:45 會合。</p>
             </div>
 
             <!-- Mom Shopping Cue Card (Tap-to-Enlarge) -->
@@ -3625,7 +3641,7 @@
           </div>
 
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong>PARCO CITY 統一免稅櫃檯位在 <strong>1F 綠區（Green Zone，緊鄰綜合服務台，10:00–22:00）</strong>！依 2026/11 新制，店內與 1F 櫃檯皆採「先付含稅價＋電子退稅登記」，請務必刷「與護照同一人」之信用卡並保留當日收據，離境前不可拆封商品。
+            <strong>1F 綠區集中退稅櫃檯（10:00–22:00）｜</strong>先付含稅價，當日依店家指示辦理登記。新制取消強制特殊包裝。免稅消耗品不可在日本境內消耗，所有商品須完整攜出並可供查驗。
           </div>
         </div>
 
@@ -3637,26 +3653,26 @@
               <span>旅途隨身小紙條（拿給對方看就好）</span>
               <span class="text-xs bg-[#F5EFE6] text-[#8A6A4B] border border-[#DFD5C5] font-medium px-2 py-0.5 rounded-full">出示手機即可</span>
             </div>
-            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="運転手さん、辻のジャッキーステーキハウス（那覇市辻1-7-3）までお願いします。トランクに買い物袋を入れます。" data-zh="司機先生，請載我們到辻的傑克牛排館（那霸市西1-7-3），後車廂需要放大包戰利品，謝謝。" data-ctx="從 PARCO CITY 搭計程車直達傑克牛排" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="運転手さん、辻のジャッキーステーキハウス（那覇市辻1-7-3）までお願いします。トランクに買い物袋を入れます。" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
+            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="運転手さん、THE NEST 那覇（ザ・ネスト那覇、沖縄県那覇市西1-6-1）までお願いします。トランクに買い物袋を入れます。" data-zh="司機先生，請載我們到THE NEST 那覇（那霸市西1-6-1），後車廂需要放大包戰利品，謝謝。" data-ctx="從 PARCO CITY 搭計程車回 THE NEST 那覇" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="運転手さん、THE NEST 那覇（ザ・ネスト那覇、沖縄県那覇市西1-6-1）までお願いします。トランクに買い物袋を入れます。" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
               <i class="fa-solid fa-copy"></i>
               <span>一鍵複製日文</span>
             </button></div>
           </div>
           <div class="text-xs font-bold text-[#57534E] flex items-center gap-1.5">
             <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] px-2 py-0.5 rounded-full text-[11px] font-medium">情境</span>
-            <span>從 PARCO CITY 搭計程車直達傑克牛排</span>
+            <span>從 PARCO CITY 搭計程車回 THE NEST 那覇</span>
           </div>
-          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="運転手さん、辻のジャッキーステーキハウス（那覇市辻1-7-3）までお願いします。トランクに買い物袋を入れます。" data-zh="司機先生，請載我們到辻的傑克牛排館（那霸市西1-7-3），後車廂需要放大包戰利品，謝謝。" data-ctx="從 PARCO CITY 搭計程車直達傑克牛排" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
+          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="運転手さん、THE NEST 那覇（ザ・ネスト那覇、沖縄県那覇市西1-6-1）までお願いします。トランクに買い物袋を入れます。" data-zh="司機先生，請載我們到THE NEST 那覇（那霸市西1-6-1），後車廂需要放大包戰利品，謝謝。" data-ctx="從 PARCO CITY 搭計程車回 THE NEST 那覇" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
             <div class="flex items-center justify-between gap-2">
               <span class="inline-flex items-center gap-1 bg-[#B85A45] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-xs">
                 <i class="fa-solid fa-magnifying-glass-plus"></i><span>👆 點字卡放大給店員看</span>
               </span>
               <i class="fa-solid fa-expand text-[#B85A45] text-sm"></i>
             </div>
-            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「運転手さん、辻のジャッキーステーキハウス（那覇市辻1-7-3）までお願いします。トランクに買い物袋を入れます。」</p>
+            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「運転手さん、THE NEST 那覇（ザ・ネスト那覇、沖縄県那覇市西1-6-1）までお願いします。トランクに買い物袋を入れます。」</p>
           </div>
           <p class="text-xs text-[#78716C] font-medium leading-relaxed">
-            <strong class="text-[#242120]">💡 中文含義：</strong>司機先生，請載我們到辻的傑克牛排館（那霸市西1-7-3），後車廂需要放大包戰利品，謝謝。
+            <strong class="text-[#242120]">💡 中文含義：</strong>司機先生，請載我們到THE NEST 那覇（那霸市西1-6-1），後車廂需要放大包戰利品，謝謝。
           </p>
         </div>
       
@@ -3665,7 +3681,7 @@
             <i class="fa-solid fa-location-arrow"></i>
             <span>一鍵 Google Maps 導航</span>
           </a>
-          <button type="button" onclick="openCueModal(this)" data-jp="運転手さん、辻のジャッキーステーキハウス（那覇市辻1-7-3）までお願いします。トランクに買い物袋を入れます。" data-zh="司機先生，請載我們到辻的傑克牛排館（那霸市西1-7-3），後車廂需要放大包戰利品，謝謝。" data-ctx="從 PARCO CITY 搭計程車直達傑克牛排" class="action-btn-cue">
+          <button type="button" onclick="openCueModal(this)" data-jp="運転手さん、THE NEST 那覇（ザ・ネスト那覇、沖縄県那覇市西1-6-1）までお願いします。トランクに買い物袋を入れます。" data-zh="司機先生，請載我們到THE NEST 那覇（那霸市西1-6-1），後車廂需要放大包戰利品，謝謝。" data-ctx="從 PARCO CITY 搭計程車回 THE NEST 那覇" class="action-btn-cue">
             <i class="fa-solid fa-comment-dots"></i>
             <span>給店員看・特大日文卡</span>
           </button>
@@ -3679,7 +3695,7 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E6DDD0] space-y-4">
         <div class="border-b border-[#E6DDD0] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">18:30 - 20:00 PARCO 回宿放戰利品 ➔ 走路 3 分鐘開吃！</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">18:15 登記候位 ➔ 18:30 傑克牛排（視排隊情況）</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
               <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 7 站</span>
               <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 經典牛排・僅收現金 〕</span>
@@ -3699,7 +3715,7 @@
             <img loading="lazy" decoding="async" src="images/store_jacks_steak.jpg" alt="傑克牛排" class="w-full h-40 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🥩 傑克牛排大口吃肉</div>
           </div>
-          <div onclick="openImgModal('images/diagram_jacks_steak.svg', '傑克牛排特選沙朗與紐約客熟度搭配攻略圖解')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
+          <div onclick="openImgModal('images/diagram_jacks_steak.svg', '傑克牛排特選菲力與紐約客熟度搭配攻略圖解')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
             <img loading="lazy" decoding="async" src="images/diagram_jacks_steak.svg" alt="牛排攻略圖解" class="w-full h-40 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">📊 傑克牛排點餐攻略</div>
           </div>
@@ -3708,11 +3724,11 @@
         <div class="space-y-3 text-xs sm:text-sm text-[#2F2A26]">
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・17:45 PARCO 回飯店卸下戰利品：</strong>從 PARCO CITY 搭車回 NEST NAHA 把大包小包放房間，休息 20 分鐘洗把臉。</p>
+            <p><strong>第 1 步・18:15 到店：</strong>從飯店步行約 3 分鐘，在玄關登記 LIN，留意叫號。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・18:30 兩手空空走路 3 分鐘吃傑克牛排館：</strong>玄關白板寫英文名「LIN」，點特選沙朗／菲力牛排（三分熟）配招牌白濃湯與冰紅茶！<strong class="text-[#B85A45]">（再次提醒：僅收日圓現金，不可刷卡！）</strong>吃飽散步 3 分鐘回飯店，輕鬆打包明天返台的 1 個大行李箱！</p>
+            <p><strong>第 2 步・18:30 傑克牛排晚餐：</strong>叫號入座後，點特選菲力牛排（三分熟）配招牌白濃湯與冰紅茶！<strong class="text-[#B85A45]">（再次提醒：僅收日圓現金，不可刷卡！）</strong>吃飽散步 3 分鐘回飯店，輕鬆打包明天返台的 1 個大行李箱！</p>
           </div>
         </div>
 
@@ -3731,33 +3747,35 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">20:30 深夜免稅 ➔ 23:00 一大箱打包秤重安歇</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">20:30 回房打包秤重</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 8 站</span>
-            <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 深夜免稅・打包 〕</span>
+            <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 行李整理 〕</span>
           </div>
-          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">國際通唐吉訶德旗艦店深夜免稅掃貨 ➔ 計程車直送回宿 ➔ 1 大行李箱秤重配置與安心入眠</h3>
+          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">整理 1 個大行李箱，預留明天的購物空間</h3>
             <div class="pt-2">
               <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86+%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A%E5%BA%97+%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E6%9D%BE%E5%B0%BE2-8-19" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#1E3A5F] hover:bg-[#142842] active:scale-95 transition text-white border border-[#142842] text-xs font-bold px-3 py-1.5 rounded-xl shadow-sm">
                 <i class="fa-solid fa-map-location-dot text-[#8A6A4B]"></i>
-                <span>開啟 唐吉訶德國際通旗艦店 Google 地圖</span>
+                <span>明日備用・開啟 唐吉訶德國際通旗艦店 Google 地圖</span>
                 <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-white/80"></i>
               </a>
             </div>
           </div>
-          <span class="bg-[#FAF6F0] text-[#6A625B] border border-[#E6DDD0] text-xs font-medium px-2.5 py-0.5 rounded-full">深夜掃貨 ＆ 終極打包</span>
+          <span class="bg-[#FAF6F0] text-[#6A625B] border border-[#E6DDD0] text-xs font-medium px-2.5 py-0.5 rounded-full">明日採買備忘 ＆ 今晚打包</span>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 my-2">
           <div onclick="openImgModal('images/store_donki_kokusai.jpg', '唐吉訶德國際通店正門實景：全沖繩最熱鬧 24H 旗艦店，免稅櫃檯貨源最齊全')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
             <img loading="lazy" decoding="async" src="images/store_donki_kokusai.jpg" alt="唐吉訶德國際通店實景" class="w-full h-40 object-cover">
-            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🐧 唐吉訶德 24H 旗艦店實景</div>
+            <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">明日參考・ 唐吉訶德 24H 旗艦店實景</div>
           </div>
-          <div onclick="openImgModal('images/diagram_day3_packing_guide.svg', '【1 大行李箱免稅與防超重打包圖解】重物液體置底 ➔ 免稅袋不拆 ➔ 前台手提秤測重 ➔ 23:00 安睡')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">若限重 20kg，今晚 1 箱控制在 14～15kg<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_day3_packing_guide.svg', '舊圖資料已過期｜若限重 20kg，今晚 1 箱控制在 14～15kg')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
             <img loading="lazy" decoding="async" src="images/diagram_day3_packing_guide.svg" alt="行李打包防超重圖解" class="w-full h-40 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🗺️ 行李打包防超重圖解</div>
           </div>
-          <div onclick="openImgModal('images/nest_hotel_room.jpg', 'THE NEST NAHA 四床家庭房夜間實景：玄關平坦寬敞，可輕鬆攤平 2 個 28 吋大行李箱還留超大走道')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
+          </details>
+          <div onclick="openImgModal('images/nest_hotel_room.jpg', 'THE NEST NAHA 家庭房夜間實景：玄關平坦寬敞，整理 1 個大行李箱')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
             <img loading="lazy" decoding="async" src="images/nest_hotel_room.jpg" alt="NEST NAHA 客房收納" class="w-full h-40 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🧳 客房大空間打包歸納</div>
           </div>
@@ -3770,22 +3788,22 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・平價燒肉晚餐後逛唐吉訶德「先買當晚零食＋看貨比價」：</strong>20:30 吃完平價燒肉饗宴，沿著國際通散步前往 24H 唐吉訶德。<strong>省錢戰略分工：</strong>今晚先在 1F/B1 買「今晚與明天路上要吃的零食飲料」（走一般收銀台，可直接在沖繩吃喝），並讓群祐在 3F 看好寶可夢卡牌、唯唯看好三麗鷗盲盒；<strong>大宗伴手禮與藥妝集中留到明天 Day 4 週日一次買齊，輕鬆湊滿 33,000 円直接解鎖「最高 7% 折扣＋退稅」！</strong></p>
+            <p><strong>第 1 步・20:30 回房：</strong>整理收據，唐吉訶德集中在 Day 4 一次採買登記。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・今晚只買急用品就走一般櫃檯（免排免稅長龍）：</strong>若今晚僅買當晚宵夜、飲品與隔天急用品，直接走 1F 一般收銀台秒結帳，不用在夜間免稅櫃檯大排長龍；若當晚已達 11,000 円以上想先退稅，才上 2F 免稅櫃檯出示護照辦理 <strong>2026/11 新制退稅登記</strong>（先付含稅全額、不強制密封袋）。</p>
+            <p><strong>第 2 步・分類：</strong>易碎品用衣物包好，免稅商品放在方便開箱查驗的位置。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・21:40 門口攔計程車 7 分鐘直抵飯店大門：</strong>走出唐吉訶德大門，隨手攔一輛排班計程車。司機按鈕開啟後車廂協助放入所有大免稅袋，全家入座吹冷氣，車程僅 7 分鐘（車資約 900 円）直達 NEST NAHA 正門，體力零消耗！</p>
+            <p><strong>第 3 步・隨身行李：</strong>一般隨身液體、凝膠及噴霧每個容器容量須在 100ml 以下，全部裝入每人 1 個容量不超過 1 公升的透明可重封袋。超大容器即使未裝滿也不能隨身帶，先確認可否托運。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
-            <p><strong>第 4 步・1 個大行李箱防呆分配 ＋ 1F 借行李秤實測防超重：</strong>回房攤開 1 個大行李箱：液體類（如泡盛、果醬、化妝水）<strong>100% 置入託運行李箱底層</strong>；未拆封的免稅商品與收據集中擺放（方便隔天機場 3F 若遇抽查可快速核對）；易碎品用乾淨毛巾夾在中間。至 1F 櫃檯向人員出示字卡借用手提行李秤，實測每箱維持在 18~19.5kg 安全範圍。全家放鬆泡澡洗漱，23:00 安穩入眠，從容迎接明天退房與週日步行者天國！</p>
+            <p><strong>第 4 步・借秤確認重量：</strong>若回程托運上限為 20kg，今晚整箱控制在 14～15kg。明天採買後重新秤重，必要時提早加購額度。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong>依 2026/11 新制，免稅商品雖已不強制裝入透明密封袋，但離境前仍<strong>嚴禁在沖繩拆封食用或使用</strong>（同一張收據採「全退或全不退」原則）；所有液體、噴霧、果凍類物品<strong>嚴禁放入隨身登機背包</strong>，務必全部裝入託運大行李箱！
+            <strong>免稅提醒｜</strong>新制取消強制特殊包裝。免稅消耗品不可在日本境內消耗，所有商品須完整攜出並可供查驗。
           </div>
         </div>
 
@@ -3846,7 +3864,7 @@
         <div class="p-5 sm:p-8 space-y-3.5">
           <div class="flex flex-wrap items-center gap-2">
             <span class="font-handwriting text-xs text-[#8A6A4B] bg-[#F5EFE6] px-2.5 py-0.5 rounded-full border border-[#E6DDD0]">第四天・2026年12月20日 (週日)</span>
-            <span class="text-xs text-[#B85A45] bg-[#F9EFEA] px-2.5 py-0.5 rounded-full border border-[#EAD4CA]">虎航 IT289（19:40 那霸起飛 ➔ 20:30 抵高雄）</span>
+            <span class="text-xs text-[#B85A45] bg-[#F9EFEA] px-2.5 py-0.5 rounded-full border border-[#EAD4CA]">⚠️ 出發前核對虎航 IT289 訂單與異動通知：12/20 那霸起飛是 19:40 或 21:30？以下按較早的 19:40 規劃，登機、抵高雄及返家時間依實際航班調整。</span>
           </div>
           <h2 class="font-handwriting text-2xl sm:text-3xl font-bold text-[#2C4356] leading-snug">
             滿載而歸｜本部和牛午宴、週日封街散步與機場新制退稅
@@ -3855,7 +3873,7 @@
             「退房後先把大行李安心寄放在飯店。最後一個白天，我們不緊不慢地在封街的國際通挑伴手禮、吃頓犒賞全家的本部和牛，下午搭單軌到機場先掃退稅機台再掛行李回家。」
           </p>
           <div class="pt-3 border-t border-dashed border-[#E6DDD0] text-xs text-[#6A625B]">
-            <strong class="text-[#2F2A26]">今日路線：</strong>退房寄行李 ➔ 晨間伴手禮巡禮 ➔ 燒肉本部牧場午宴 ➔ 週日步行者天國 ➔ 回宿取行李搭單軌 ➔ 那霸 3F 先退稅再托運
+            <strong>今日路線：</strong>寄行李 ➔ 國際通 ➔ 本部牧場 ➔ 14:45 唐吉結帳 ➔ 15:15 叫車 ➔ 15:35–15:55 取箱秤重 ➔ 16:00 前往旭橋 ➔ 16:40–16:50 那霸機場 3F ➔ KIOSK 核驗 ➔ 虎航托運、安檢 ➔ 19:00 登機門
           </div>
         </div>
       </div>
@@ -3941,10 +3959,12 @@
             <img loading="lazy" decoding="async" src="images/nest_hotel_entrance.jpg" alt="飯店接待大廳" class="w-full h-40 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🏨 NEST NAHA 櫃檯與寄存區</div>
           </div>
-          <div onclick="openImgModal('images/diagram_hotel_facilities.svg', 'NEST NAHA 1F 櫃檯退房與大件行李安全免費寄存區圖解')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">THE NEST 那覇寄物，15:35 取件<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_hotel_facilities.svg', '舊圖資料已過期｜THE NEST 那覇寄物，15:35 取件')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900">
             <img loading="lazy" decoding="async" src="images/diagram_hotel_facilities.svg" alt="行李分裝圖解" class="w-full h-40 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🧳 行李打包與寄存防呆圖解</div>
           </div>
+          </details>
         </div>
 
         <div class="space-y-3 text-xs sm:text-sm text-[#242120]">
@@ -3962,14 +3982,14 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・辦理免費行李寄存領取號碼手環：</strong>出示手機字卡「荷物を預かっていただけますか？（請問能幫忙寄放行李到下午嗎？）」，櫃檯人員會遞給您塑膠號碼手環，並將 1 個大行李箱扣上相同編號號碼牌推進後方保管室。</p>
+            <p><strong>第 3 步・寄放 1 個大行李箱：</strong>先確認能否寄放至 15:35 及費用，收好取件憑證。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
             <p><strong>第 4 步・隨身輕裝出發國際通：</strong>確認護照、錢包、手機與行動電源放入隨身小斜背包，全家兩手空空、一身輕鬆走出大門叫計程車！</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong>行李保管手環牌請由爸爸統一放皮夾收好，回程取行李時憑此號碼牌對號提領；寄存完全免費，最晚可寄放到當晚 24:00！
+            <strong>取件提醒｜</strong>保管好寄物憑證，預計 15:35 回飯店取箱。
           </div>
         </div>
 
@@ -3981,7 +4001,7 @@
               <span>旅途隨身小紙條（拿給對方看就好）</span>
               <span class="text-xs bg-[#F5EFE6] text-[#8A6A4B] border border-[#DFD5C5] font-medium px-2 py-0.5 rounded-full">出示手機即可</span>
             </div>
-            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="チェックアウトをお願いします。荷物を今日の午後4時半まで預かっていただけますか？" data-zh="我們想辦理退房。請問能將行李寄存在這裡到今天下午 4:30 嗎？" data-ctx="櫃檯辦理退房與寄放行李到下午" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="チェックアウトをお願いします。荷物を今日の午後4時半まで預かっていただけますか？" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
+            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="チェックアウトをお願いします。荷物を今日の15時35分まで預かっていただけますか？" data-zh="我們想辦理退房。請問能將行李寄存在這裡到今天 15:35 嗎？" data-ctx="櫃檯辦理退房與寄放行李到下午" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="チェックアウトをお願いします。荷物を今日の15時35分まで預かっていただけますか？" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
               <i class="fa-solid fa-copy"></i>
               <span>一鍵複製日文</span>
             </button></div>
@@ -3990,17 +4010,17 @@
             <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] px-2 py-0.5 rounded-full text-[11px] font-medium">情境</span>
             <span>櫃檯辦理退房與寄放行李到下午</span>
           </div>
-          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="チェックアウトをお願いします。荷物を今日の午後4時半まで預かっていただけますか？" data-zh="我們想辦理退房。請問能將行李寄存在這裡到今天下午 4:30 嗎？" data-ctx="櫃檯辦理退房與寄放行李到下午" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
+          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="チェックアウトをお願いします。荷物を今日の15時35分まで預かっていただけますか？" data-zh="我們想辦理退房。請問能將行李寄存在這裡到今天 15:35 嗎？" data-ctx="櫃檯辦理退房與寄放行李到下午" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
             <div class="flex items-center justify-between gap-2">
               <span class="inline-flex items-center gap-1 bg-[#B85A45] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-xs">
                 <i class="fa-solid fa-magnifying-glass-plus"></i><span>👆 點字卡放大給店員看</span>
               </span>
               <i class="fa-solid fa-expand text-[#B85A45] text-sm"></i>
             </div>
-            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「チェックアウトをお願いします。荷物を今日の午後4時半まで預かっていただけますか？」</p>
+            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「チェックアウトをお願いします。荷物を今日の15時35分まで預かっていただけますか？」</p>
           </div>
           <p class="text-xs text-[#78716C] font-medium leading-relaxed">
-            <strong class="text-[#242120]">💡 中文含義：</strong>我們想辦理退房。請問能將行李寄存在這裡到今天下午 4:30 嗎？
+            <strong class="text-[#242120]">💡 中文含義：</strong>我們想辦理退房。請問能將行李寄存在這裡到今天 15:35 嗎？
           </p>
         </div>
       
@@ -4009,7 +4029,7 @@
             <i class="fa-solid fa-location-arrow"></i>
             <span>一鍵 Google Maps 導航</span>
           </a>
-          <button type="button" onclick="openCueModal(this)" data-jp="チェックアウトをお願いします。荷物を今日の午後4時半まで預かっていただけますか？" data-zh="我們想辦理退房。請問能將行李寄存在這裡到今天下午 4:30 嗎？" data-ctx="櫃檯辦理退房與寄放行李到下午" class="action-btn-cue">
+          <button type="button" onclick="openCueModal(this)" data-jp="チェックアウトをお願いします。荷物を今日の15時35分まで預かっていただけますか？" data-zh="我們想辦理退房。請問能將行李寄存在這裡到今天 15:35 嗎？" data-ctx="櫃檯辦理退房與寄放行李到下午" class="action-btn-cue">
             <i class="fa-solid fa-comment-dots"></i>
             <span>給店員看・特大日文卡</span>
           </button>
@@ -4068,7 +4088,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・御菓子御殿挑選元祖紅芋塔：</strong>步行 1 分鐘至首里城紅瓦造型的【御菓子御殿】。拿取雙層手提籃，狂掃獲獎的「元祖紅芋塔禮盒」、黑糖酥與石垣牛仙貝，店內滿 5,500 円可出示護照於專用退稅櫃檯辦理 2026/11 新制退稅登記（先付含稅價，離境機場核驗後退還消費稅）！</p>
+            <p><strong>第 3 步・御菓子御殿：</strong>選購紅芋塔、黑糖酥。免稅請先向店家確認並出示護照，先付含稅價。同店同日未稅 ¥5,000 起（全為 10% 商品含稅 ¥5,500，全為 8% 商品含稅 ¥5,400）。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
@@ -4076,7 +4096,7 @@
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
             <strong>🚶 國際通親子順路微路線（晴雨皆宜・步行 3 分鐘支線）：</strong>若時間充裕或遇上陣雨，從御菓子御殿旁轉入有頂棚遮雨的<strong>「平和通／市場本通商店街」</strong>，順路可買孩子超愛的<strong>「福助厚切玉子燒」</strong>或<strong>「豬肉蛋飯糰（PO-TAMA）」</strong>當早茶點心，並走進全新整修明亮、設有電梯推車友善的<strong>「第一牧志公設市場」</strong>逛 1F 海鮮攤＆上 2F 食堂參觀體驗！<br>
-            <strong>⚠️旅人小叮嚀｜</strong>上午 10:00~11:20 國際通遊客極少，不用排隊、拍照完全沒有路人遮擋；買好的年輪蛋糕與紅芋塔可先裝入大紙袋由爸爸提著，準備 11:30 步行 1 分鐘進燒肉店！
+            <strong>預留回程｜</strong>若逛到牧志市場，至少提前 20 分鐘折返，預留時間到久茂地搭電梯。
           </div>
         </div>
 
@@ -4212,12 +4232,12 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">11:30 - 12:45 免排隊頂級燒肉盛宴</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">11:30 - 12:45 本部牧場午餐</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 3 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 本部和牛・饗宴 〕</span>
           </div>
-          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">【燒肉本部牧場 那霸店】（焼肉もとぶ牧場）獲獎本部和牛午間盛宴（預約免排隊）</h3>
+          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">【燒肉本部牧場 那霸店】（焼肉もとぶ牧場）獲獎本部和牛午間盛宴（請確認訂位信）</h3>
             <div class="pt-2">
               <a href="https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E8%82%89%E3%82%82%E3%81%A8%E3%81%B6%E7%89%A7%E5%A0%B4+%E9%82%A3%E8%A6%87%E5%BA%97+%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E4%B9%85%E8%8C%82%E5%9C%B02-1-3" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#1E3A5F] hover:bg-[#142842] active:scale-95 transition text-white border border-[#142842] text-xs font-bold px-3 py-1.5 rounded-xl shadow-sm">
                 <i class="fa-solid fa-map-location-dot text-[#8A6A4B]"></i>
@@ -4255,7 +4275,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・櫃檯報出預約大名直奔獨立家庭包廂：</strong><strong>向店員出示手機預約信並說「Yoyaku no LIN desu（預約的林先生）」</strong>。店員核對預約名單後，立刻鞠躬熱情引導全家進入獨立包廂木門卡座，完全零等待、免排隊！</p>
+            <p><strong>第 2 步・確認訂位：</strong>出示 11:30 訂位信並報上姓名 LIN，座位、包廂與等候時間依訂位內容及現場安排。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
@@ -4318,12 +4338,12 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">12:45 - 16:30 封街大採購狂歡</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">12:45–14:45 國際通採買 ➔ 15:15 搭車</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 4 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 封街盛典・步行街 〕</span>
           </div>
-          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">國際通「週日步行者天國」（全街封路漫遊無車干擾）最後大採購狂歡</h3>
+          <h3 class="font-serif text-lg sm:text-xl font-bold text-[#2C4356] tracking-tight leading-snug">國際通週日步行者天國與唐吉訶德採買</h3>
             <div class="pt-2">
               <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86+%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A%E5%BA%97" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#1E3A5F] hover:bg-[#142842] active:scale-95 transition text-white border border-[#142842] text-xs font-bold px-3 py-1.5 rounded-xl shadow-sm">
                 <i class="fa-solid fa-map-location-dot text-[#8A6A4B]"></i>
@@ -4336,7 +4356,7 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 my-2">
-          <div onclick="openImgModal('images/event_kokusai_transit_mall.jpg', '國際通週日步行者天國（Transit Mall）：全街 1.6 公里禁止汽車通行，無車干擾自由漫步')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
+          <div onclick="openImgModal('images/event_kokusai_transit_mall.jpg', '國際通週日步行者天國（Transit Mall）：仍有特定公車通行，請留意車流')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
             <img loading="lazy" decoding="async" src="images/event_kokusai_transit_mall.jpg" alt="步行者天國封街" class="w-full h-40 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🚶 週日步行者天國封街大道</div>
           </div>
@@ -4357,7 +4377,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・12:45 吃飽步出大樓，無縫踏上無車封街大道：</strong>吃完燒肉結帳搭梯下樓，正好迎來中午 12:00 準時啟動的<strong>「國際通週日步行者天國（Transit Mall）」</strong>！整整 1.6 公里的大馬路兩端拉起安全路障，全面禁止汽車與公車通行，全家牽著手走在大馬路正中央散步，拍照完全不用顧慮車流！</p>
+            <p><strong>第 1 步・12:45 午餐後散步：</strong>國際通週日步行者天國（Transit Mall）可能臨時取消。管制時仍有特定公車通行，牽好孩子，留在人行區，過路口先看車。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
@@ -4365,7 +4385,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・2F 免稅櫃檯結帳：先刷「即時聯網動態優惠券」折 5%～7%，再辦 2026/11 新制退稅：</strong>結帳前務必用手機連網開啟官方電子優惠券連結出示<strong>即時動態條碼</strong>（<strong>嚴禁截圖/PDF</strong>，且不可事後補刷），現場立刻折抵 5% 或 7%！接著出示護照正本辦理 <strong>2026/11 先付後退登記</strong>（唐吉配合 J-TaxRefund 等系統<strong>免收退款手續費</strong>，先付含稅額，離境前於那霸機場 3F 機台核驗後自動退稅至信用卡，已取消強制密封袋）。</p>
+            <p><strong>第 3 步・14:45 唐吉訶德結帳：</strong>排隊人多就提前結帳。付款前出示連網優惠券與護照，確認折扣、免稅登記及退款方式。先付含稅價，保留明細。同店同日未稅 ¥5,000 起（全為 10% 商品含稅 ¥5,500，全為 8% 商品含稅 ¥5,400）。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
@@ -4378,7 +4398,7 @@
               <div class="font-handwriting font-bold text-[#2C4356] text-base sm:text-lg flex items-center gap-2">
                 <span>🐧 唐吉訶德國際通店｜2026 優惠券＆5 層樓採買終極攻略</span>
               </div>
-              <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] text-[11px] font-bold px-2.5 py-0.5 rounded-full">最高 7% 折扣 ＋ 10% 退稅（免手續費）</span>
+              <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] text-[11px] font-bold px-2.5 py-0.5 rounded-full">優惠券最高折 7%｜退款方式與費用依店家規定</span>
             </div>
 
             <!-- 2-Tier Discount Table -->
@@ -4410,7 +4430,7 @@
                   <li><strong>必須手機連網開即時網頁：</strong>點擊官方優惠券連結出示動態條碼，<strong>嚴禁截圖、照片或 PDF</strong>。</li>
                   <li><strong>付款前主動出示：</strong>結完帳才拿出來恕不受理補折。</li>
                   <li><strong>不可併用：</strong>無法與 majica 會員卡或其他優惠券疊加。</li>
-                  <li><strong>離境前勿拆封：</strong>同一張退稅收據採「全退或全不退」原則。</li>
+                  <li><strong>離境前：</strong>新制取消強制特殊包裝。免稅消耗品不可在日本境內消耗，所有商品須完整攜出並可供查驗。</li>
                 </ul>
               </div>
               <div class="bg-[#FFFEFC] p-3.5 rounded-xl border border-[#EAD4CA] space-y-1.5">
@@ -4445,7 +4465,7 @@
           </div>
 
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong>週日步行者天國封街時段（12:00~18:00）國際通主街「禁止任何車輛進入」，但主街所有垂直交叉的「小巷口」隨時有排班計程車；採買完畢只需步行 30 公尺進小巷即可輕鬆搭上計程車！
+            <strong>15:15 離開國際通｜</strong>走到管制區外可停車處叫計程車，預計 15:35 回到飯店。
           </div>
         </div>
 
@@ -4497,7 +4517,7 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">16:30 - 17:15 取行李 ➔ 單軌直送機場</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">15:35 取行李 ➔ 16:00 前往旭橋站 ➔ 16:40–16:50 機場 3F</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 5 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 提行李搭車・動線 〕</span>
@@ -4515,10 +4535,12 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-2">
-          <div onclick="openImgModal('images/diagram_airport_return.svg', '那霸機場 3F 國際線報到櫃檯、安檢與免稅店返台動線圖解')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">旭橋搭單軌，16:40–16:50 到國際線 3F<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_airport_return.svg', '舊圖資料已過期｜旭橋搭單軌，16:40–16:50 到國際線 3F')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900 shadow-sm">
             <img loading="lazy" decoding="async" src="images/diagram_airport_return.svg" alt="機場動線圖解" class="w-full h-44 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🗺️ 機場 3F 報到返台動線圖解</div>
           </div>
+          </details>
           <div onclick="openImgModal('images/naha_airport_2f_shops.jpg', '那霸機場站與航廈 2F 室內連通空橋實景：推車直接推入航廈')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition shadow-sm">
             <img loading="lazy" decoding="async" src="images/naha_airport_2f_shops.jpg" alt="那霸機場 2F 連通道" class="w-full h-44 object-cover">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🚶 機場 2F 室內連通道實景</div>
@@ -4532,22 +4554,22 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・16:30 返回 NEST NAHA 取行李並整裝封箱：</strong>在國際通小巷口搭計程車 7 分鐘（約 800 円）回到飯店大廳。出示號碼牌手環領回 1 個大行李箱，在沙發區將今日採買的伴手禮與未拆封免稅品裝妥封箱（提醒：護照與電子退稅收據放隨身包，抵達機場 3F 需先過海關機台核驗才能去托運行李！）。</p>
+            <p><strong>第 1 步・15:35–15:55 取箱、裝箱與秤重：</strong>憑寄物單取回 1 個大行李箱，放入今天的採買，重新秤重並對照虎航訂單額度。護照和收據隨身帶。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・推行李沿西町平坦步道漫步 10 分鐘至「旭橋站」：</strong>爸爸媽媽各推一咖大行李箱，群祐與唯唯背隨身小包輕鬆走，沿著來時寬敞平坦的西町人行道往旭橋站方向漫步約 850 公尺（約 10~11 分鐘）。路面平坦無坑洞，唯唯也能輕鬆推著自己的小行李箱。</p>
+            <p><strong>第 2 步・16:00 出發：</strong>一位大人推 1 個大行李箱，另一位牽孩子，步行約 10 分鐘至旭橋站。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
-            <p><strong>第 3 步・搭旭橋站電梯上 2F 買票，搭單軌直達終點「那霸機場站」：</strong>進站搭電梯上 2F 閘門，大人可直接嗶同一張感應信用卡/Apple Pay（單日最高封頂 800 円）或 Suica/ICOCA，孩子於售票機購買「那霸機場站」兒童票。搭電梯至 1 號月台（往那霸機場方向），列車行駛 11 分鐘準時抵達終點站「那霸機場站」，完全避開週日傍晚市區與公路的塞車大塞塞！</p>
+            <p><strong>第 3 步・搭單軌到那霸機場站：</strong>可在售票機買 4 張紙票。成人 ¥290、小學生 ¥150，兩大兩小共 ¥880。若群祐已升國中則買成人票，全家共 ¥1,020。使用感應信用卡時，1 張感應卡限 1 人使用，進出站用同一張卡，不可共用。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">4</span>
-            <p><strong>第 4 步・經 2F 室內連通空橋直通 3F 國際線出發大廳：</strong>出站後刷卡出閘門，推著行李車直接走過 2F 室內空橋進入機場航廈，搭乘中央大型景觀透明電梯直上 3F 國際線出發大廳，直抵台灣虎航 IT289 報到櫃檯！</p>
+            <p><strong>第 4 步・16:40–16:50 抵達那霸機場國際線 3F：</strong>由車站經 2F 空橋進航廈，搭電梯上樓，帶著商品先去海關核驗。</p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
-            <strong>⚠️旅人小叮嚀｜</strong>週日傍晚（16:30~18:00）那霸市區往機場的國道 58 號與快速道路經常發生下班與觀光客車流擁堵，搭乘單軌電車擁有「專屬高架軌道、100% 準時不塞車」的絕對保證，起飛前 2 小時 25 分從容抵達航廈報到！
+            <strong>留意時間｜</strong>預留等車、轉乘及查驗時間。依虎航訂單確認報到截止時間。
           </div>
         </div>
 
@@ -4602,7 +4624,7 @@
             <div class="inline-flex items-center gap-1.5 bg-[#B85A45] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-md shadow-xs mb-1">
               <i class="fa-solid fa-triangle-exclamation"></i> 2026 退稅新制：切勿先去托運！先機台核驗再交行李
             </div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">17:00 機台核驗 ➔ 17:25 虎航托運 ➔ 19:40 起飛</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">16:40–16:50 抵達 3F ➔ KIOSK 核驗 ➔ 虎航托運 ➔ 19:00 到登機門</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 6 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 機場新退稅・返高 〕</span>
@@ -4631,17 +4653,17 @@
               <span>【⚠️ 2026 日本退稅新制最高危鐵律】：抵達 3F 切勿直接去虎航排隊！先掃 KIOSK 再托運</span>
             </div>
             <p class="text-xs text-red-900 leading-relaxed font-medium">
-              自 2026 年 11 月起，日本全面實施「先付後退」出境退稅制。<strong>所有免稅商品都在行李箱內，若直接把行李箱拿去虎航櫃檯托運，萬一海關機台判定需抽查，您無法拿出商品，海關會直接沒收退稅款並追徵 10% 現金消費稅！</strong>因此抵達 3F 第一步，務必推著 1 個大行李箱先去機台掃描護照！
+              2026 年 11 月起先付含稅價。若無法向海關出示商品，可能無法退款。請先完成核驗再交運行李。
             </p>
           </div>
 
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・17:00 抵達 3F 直奔海關退稅機台（KIOSK）掃描護照：</strong>推著 1 個大行李箱，先在 3F 國際線大廳找到「免稅手續自助終端機（KIOSK）」。切換為繁體中文，依序翻開全家 4 本護照照片頁掃描。螢幕若顯示 <strong>🟢 綠燈（Completed 查驗完成）</strong>，代表免查驗直接通過！若顯示 <strong>🔴 紅燈（抽查）</strong>，推著行李箱至旁邊海關櫃檯讓官員過目免稅品蓋章即可。</p>
+            <p><strong>第 1 步・國際線 3F 海關核驗：</strong>實際辦理免稅購物者各自用本人護照操作 KIOSK，或依現場指定 Wi-Fi 與 VJW 指示核驗。若顯示未完成，帶商品與護照到海關櫃檯查驗。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
-            <p><strong>第 2 步・17:20 前往台灣虎航櫃檯辦理報到與行李托運：</strong>機台核驗通過後，全家安心推著 1 個大行李箱前往台灣虎航報到櫃檯。出示護照與購票代碼，將行李放上磅秤托運（昨夜在飯店已預秤每箱 18~19.5kg 安全無虞），地勤列印 4 張登機證，全家兩手空空超輕鬆！</p>
+            <p><strong>第 2 步・完成核驗後到虎航櫃檯：</strong>依開櫃時間出示全家護照和購票代碼，托運 1 個大行李箱，核對登機證。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">3</span>
@@ -4653,7 +4675,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">5</span>
-            <p><strong>第 5 步・19:00 登機門候機 ➔ 19:40 準時起飛：</strong>帶孩子前往指定登機門長椅休息，19:00 地勤廣播開始登機，全家出示登機證與護照登機。飛機於 19:40 準時起飛，台灣時間 20:30 平安抵達高雄小港機場！<strong>【返家叫車省 50 元撇步】</strong>約 21:20 領完 1 個大行李箱出關後（非夜間加成時段），若用 Uber / LINE GO / yoxi / 55688 直接用 Uber 叫 1 台樂聚優步（UberXL）或菁英優步，請走至<strong>「捷運 2 號出口旁・網約計程車等候區」</strong>上車即可<strong>免收 50 元機場停留服務費</strong>！ <button type="button" onclick="switchPage('d1'); setTimeout(() => jumpToSection('jump-d1-taxi'), 120);" class="inline-flex items-center gap-1 bg-[#2C4356] text-white font-bold px-2.5 py-0.5 rounded-full ml-1 mt-1 active:scale-95 transition">🚕 看鳳山叫車比價表</button></p>
+<p><strong>第 5 步・19:00 前到登機門：</strong>以 19:40 起飛估算，實際登機時間依虎航登機證及機場公告。若訂單為 21:30，請同步調整接送及停車預算。抵高雄取完行李再叫車。<button type="button" onclick="switchPage('d1'); setTimeout(() => jumpToSection('jump-d1-taxi'), 120);" class="inline-flex items-center gap-1 bg-[#2C4356] text-white font-bold px-2.5 py-0.5 rounded-full ml-1 mt-1 active:scale-95 transition">🚕 看鳳山叫車比價表</button></p>
           </div>
           <div class="bg-[#F5EFE6] border-l-4 border-[#8A6A4B] p-3.5 rounded-r-xl text-xs text-[#4A3B2C] leading-relaxed">
             <strong>⚠️旅人小叮嚀｜</strong>日本管制區免稅店購買的生巧克力與液體酒類，店員會用透明免稅袋密封，在飛行途中切勿拆封；登機門附近冷氣較強，登機前先幫唯唯披上薄防風外套。
@@ -4668,7 +4690,7 @@
               <span>旅途隨身小紙條（拿給對方看就好）</span>
               <span class="text-xs bg-[#F5EFE6] text-[#8A6A4B] border border-[#DFD5C5] font-medium px-2 py-0.5 rounded-full">出示手機即可</span>
             </div>
-            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="高雄行きのタイガーエアIT289便のチェックインをお願いします。家族4人分のパスポートです。受託手荷物は○個です。" data-zh="請幫我們辦理飛往高雄的台灣虎航 IT289 班機登機手續，這是全家 4 人的護照，托運行李有○件。" data-ctx="機場虎航櫃檯辦理登機與行李托運" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="高雄行きのタイガーエアIT289便のチェックインをお願いします。家族4人分のパスポートです。受託手荷物は○個です。" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
+            <div class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="openCueModal(this)" data-jp="高雄行きのタイガーエアIT289便のチェックインをお願いします。家族4人分のパスポートです。受託手荷物はスーツケース1個です。" data-zh="請幫我們辦理飛往高雄的台灣虎航 IT289 班機登機手續，這是全家 4 人的護照，托運 1 個大行李箱。" data-ctx="機場虎航櫃檯辦理登機與行李托運" class="text-xs bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 text-[#B85A45] border border-[#D9B8A6] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大給店員看</span></button><button onclick="copyDirectText(this)" data-copy="高雄行きのタイガーエアIT289便のチェックインをお願いします。家族4人分のパスポートです。受託手荷物はスーツケース1個です。" class="text-xs bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white font-bold px-2.5 py-1 rounded-lg transition shadow-sm flex items-center gap-1">
               <i class="fa-solid fa-copy"></i>
               <span>一鍵複製日文</span>
             </button></div>
@@ -4677,17 +4699,17 @@
             <span class="bg-[#F9EFEA] text-[#B85A45] border border-[#EAD4CA] px-2 py-0.5 rounded-full text-[11px] font-medium">情境</span>
             <span>機場虎航櫃檯辦理登機與行李托運</span>
           </div>
-          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="高雄行きのタイガーエアIT289便のチェックインをお願いします。家族4人分のパスポートです。受託手荷物は○個です。" data-zh="請幫我們辦理飛往高雄的台灣虎航 IT289 班機登機手續，這是全家 4 人的護照，托運行李有○件。" data-ctx="機場虎航櫃檯辦理登機與行李托運" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
+          <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="高雄行きのタイガーエアIT289便のチェックインをお願いします。家族4人分のパスポートです。受託手荷物はスーツケース1個です。" data-zh="請幫我們辦理飛往高雄的台灣虎航 IT289 班機登機手續，這是全家 4 人的護照，托運 1 個大行李箱。" data-ctx="機場虎航櫃檯辦理登機與行李托運" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-2">
             <div class="flex items-center justify-between gap-2">
               <span class="inline-flex items-center gap-1 bg-[#B85A45] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-xs">
                 <i class="fa-solid fa-magnifying-glass-plus"></i><span>👆 點字卡放大給店員看</span>
               </span>
               <i class="fa-solid fa-expand text-[#B85A45] text-sm"></i>
             </div>
-            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「高雄行きのタイガーエアIT289便のチェックインをお願いします。家族4人分のパスポートです。受託手荷物は○個です。」</p>
+            <p class="text-base sm:text-lg font-bold text-[#2C4356] tracking-wide leading-relaxed">「高雄行きのタイガーエアIT289便のチェックインをお願いします。家族4人分のパスポートです。受託手荷物はスーツケース1個です。」</p>
           </div>
           <p class="text-xs text-[#78716C] font-medium leading-relaxed">
-            <strong class="text-[#242120]">💡 中文含義：</strong>請幫我們辦理飛往高雄的台灣虎航 IT289 班機登機手續，這是全家 4 人的護照，托運行李有○件。
+            <strong class="text-[#242120]">💡 中文含義：</strong>請幫我們辦理飛往高雄的台灣虎航 IT289 班機登機手續，這是全家 4 人的護照，托運 1 個大行李箱。
           </p>
         </div>
       </div>
@@ -4785,7 +4807,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
           <div class="bg-[#FAF6F0] p-3.5 rounded-xl border border-[#E6DDD0] space-y-1.5">
             <div class="font-bold text-[#2C4356] text-sm">🌧️ 狀況 1｜遇到下雨或強風怎麼辦？</div>
-            <p class="text-[#4A433D] leading-relaxed">• <strong>Day 2 北島一日遊：</strong>照常出發！美麗海水族館為全室內，只在萬座毛/古宇利備摺疊傘＋防風外套。<br>• <strong>Day 3 順遊：</strong>略過波上宮海灘 ➔ <strong>泊港魚市場（室內）</strong> ➔ <strong>PARCO CITY（全室內吹暖氣逛整天）</strong>！<br>• <strong>Day 4 國際通：</strong>轉入有頂棚遮雨的<strong>「平和通／市場本通＋第一牧志公設市場」</strong>。</p>
+            <p class="text-[#4A433D] leading-relaxed">• <strong>Day 2 北島一日遊：</strong>美麗海主館可避雨，海豚劇場、館外動線、萬座毛和古宇利仍需備摺疊傘＋防風外套。<br>• <strong>Day 3 順遊：</strong>略過波上宮海灘 ➔ <strong>泊港魚市場（室內）</strong> ➔ <strong>PARCO CITY（全室內吹暖氣逛整天）</strong>！<br>• <strong>Day 4 國際通：</strong>轉入有頂棚遮雨的<strong>「平和通／市場本通＋第一牧志公設市場」</strong>。</p>
           </div>
           <div class="bg-[#FAF6F0] p-3.5 rounded-xl border border-[#EAD4CA] space-y-1.5">
             <div class="font-bold text-[#B85A45] text-sm">🤒 狀況 2｜孩子暈車、發燒或腸胃不適</div>
@@ -4797,7 +4819,7 @@
           </div>
           <div class="bg-[#FAF6F0] p-3.5 rounded-xl border border-[#E6DDD0] space-y-1.5">
             <div class="font-bold text-[#2C4356] text-sm">🛂 狀況 4｜護照遺失或班機延誤</div>
-            <p class="text-[#4A433D] leading-relaxed">• <strong>台北駐日經濟文化代表處那霸分處：</strong><code>098-862-7008</code>（急難救助專線備用）。<br>• <strong>防呆：</strong>出發前把全家 4 本護照照片頁、VJW QR、保險單與機票代碼拍在手機「我的最愛」相簿。</p>
+            <p class="text-[#4A433D] leading-relaxed">• <strong>台北駐日經濟文化代表處那霸分處：</strong><code>098-862-7008</code>（一般聯絡）。急難救助：日本當地 080-8056-0122，台灣手機漫遊 +81-80-8056-0122。<br>• <strong>防呆：</strong>出發前把全家 4 本護照照片頁、VJW QR、保險單與機票代碼拍在手機「我的最愛」相簿。</p>
           </div>
         </div>
         <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="すみません、子供が体調不良（熱・腹痛）です。近くの小児科か薬局を教えていただけますか？" data-zh="不好意思，小朋友身體不太舒服（發燒／肚子痛），請問可以告訴我們附近的小兒科或藥局在哪裡嗎？" data-ctx="突發狀況：向飯店或店員詢問附近小兒科／藥局" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3.5 rounded-xl border-2 border-[#D9B8A6] shadow-xs transition space-y-1.5">
@@ -4846,7 +4868,7 @@
             </div>
             <div class="text-xs sm:text-sm text-[#4A433D] space-y-2 leading-relaxed">
               <p><strong class="text-[#B85A45]">1. 行動電源絕對不可托運：</strong>所有行動電源、相機備用電池、無線捲髮器電池都必須放在<strong>隨身背包</strong>帶上飛機，機身要有清楚容量標示（一般 100Wh 以下皆可）。</p>
-              <p><strong class="text-[#2C4356]">2. 液體 100ml 限制：</strong>超過 100ml 的化妝水、防曬、果凍布丁、酒類一律放進大行李箱托運！隨身小水壺過安檢前要先倒空，進候機室都有免費飲水機可以裝水。</p>
+              <p><strong>2. 安檢液體：</strong>一般隨身液體、凝膠及噴霧每個容器容量須在 100ml 以下，全部裝入每人 1 個容量不超過 1 公升的透明可重封袋。超大容器即使未裝滿也不能隨身帶，先確認可否托運。</p>
               <p><strong class="text-[#2C4356]">3. 虎航手提與託運重量：</strong>每人手提＋隨身小包合計限 10kg 以內；去程大行李盡量只裝半滿，留一半空間裝戰利品，才不會回程超重慌張。</p>
             </div>
           </div>
@@ -4858,7 +4880,7 @@
             </div>
             <div class="text-xs sm:text-sm text-[#4A433D] space-y-2 leading-relaxed">
               <p><strong class="text-[#B85A45]">1. 計程車後門會自己開關：</strong>在日本搭計程車，左後方車門是由司機控制全自動開關！上下車請站在門旁稍等一秒，<strong>千萬不要自己伸手去硬拉或推關車門</strong>。</p>
-              <p><strong class="text-[#2C4356]">2. 那霸單軌大人可直接「嗶信用卡」：</strong>2025 年起全線可用 <strong>Visa / Mastercard / JCB 感應信用卡或手機 Apple Pay</strong> 直接感應進站（單日最高封頂 800 円）；群祐與唯唯只要在售票機點「繁體中文」買半價兒童票，刷閘門時把 <strong>QR Code 朝上平貼感應窗</strong>！</p>
+              <p><strong>2. 那霸單軌：</strong>可在售票機買 4 張紙票。成人 ¥290、小學生 ¥150，兩大兩小共 ¥880。若群祐已升國中則買成人票，全家共 ¥1,020。使用感應信用卡時，1 張感應卡限 1 人使用，進出站用同一張卡，不可共用。</p>
               <p><strong class="text-[#2C4356]">3. 日常小文化：</strong>日本餐廳冬天也習慣端加冰塊的水，想喝溫熱水可輕聲詢問；超市塑膠袋需付約 5 円，隨身帶個折疊環保袋最順手。</p>
             </div>
           </div>
@@ -5017,9 +5039,9 @@
           <div class="space-y-2.5">
             <div class="flex items-center justify-between gap-2">
               <span class="bg-[#F5EFE6]0 text-white text-xs font-bold px-2.5 py-1 rounded-lg">近距首選・車程 4 分鐘</span>
-              <span class="text-[#8A6A4B] text-xs font-bold">12/19(六) 正式海開首航！</span>
+              <span class="text-[#8A6A4B] text-xs font-bold">冬季出航日期依業者公告</span>
             </div>
-            <h4 class="text-base sm:text-lg font-bold text-[#2C4356] font-serif font-bold">🐋 那霸三重城港・2026 野生座頭鯨賞鯨季首航</h4>
+            <h4 class="text-base sm:text-lg font-bold text-[#2C4356] font-serif font-bold">🐋 那霸三重城港・冬季賞鯨備案</h4>
             
             <div onclick="openImgModal('images/event_whale_watching.jpg', '那霸三重城港出發：野生座頭鯨冬日洄游沖繩慶良間海域，壯麗破浪跳躍實景（12/19 正式海開）')" class="rounded-xl overflow-hidden border border-[#D8CEC0] cursor-pointer active:scale-98 transition shadow-sm">
               <img loading="lazy" decoding="async" src="images/event_whale_watching.jpg" alt="野生座頭鯨破浪跳躍" class="w-full h-44 object-cover">
@@ -5028,8 +5050,8 @@
 
             <ul class="text-xs text-[#57534E] space-y-1.5 leading-relaxed pt-1">
               <li>• <strong>地點距離：</strong>那霸三重城港（那霸市西 3-20），距離 NEST NAHA 僅 1.3 公里（計程車約 4 分鐘，車資約 600~700 円）。</li>
-              <li>• <strong>活動亮點：</strong>每年冬季野生座頭鯨南下交配育幼，12/19 正好為全沖繩首航日！若不上船，下午去港邊長堤吹風、看探鯨船隊集結出港亦是非常壯闊的海景體驗。</li>
-              <li>• <strong>孩子亮點：</strong>群祐（12歲）能近距離觀測巨型鯨魚噴水甩尾；唯唯（7歲）穿兒童救生衣搭平穩大船探險。</li>
+              <li>• <strong>出航資訊：</strong>冬季有機會看到座頭鯨，日期與海況請先向業者確認。</li>
+              <li>• <strong>親子提醒：</strong>確認年齡限制及救生衣尺寸，觀賞距離依海況而定。</li>
             </ul>
           </div>
 
@@ -5201,17 +5223,17 @@
             <div class="flex justify-between items-center gap-2">
               <span class="text-xs font-bold text-[#8A6A4B]">🚖 計程車：前往飯店</span>
               <div class="flex items-center gap-1.5">
-                <button type="button" onclick="openCueModal(this)" data-jp="ネストホテル那覇西（沖縄県那覇市西1-6-1）までお願いします。荷物が1個あります。" data-zh="請載我們到 THE NEST NAHA（那霸市西1-6-1）" data-ctx="🚖 計程車：前往飯店" class="text-xs bg-[#B85A45] text-white font-bold px-2.5 py-1 rounded-md active:scale-95 transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大</span></button>
+                <button type="button" onclick="openCueModal(this)" data-jp="THE NEST 那覇（ザ・ネスト那覇、沖縄県那覇市西1-6-1）までお願いします。スーツケースが1個あります。" data-zh="請載我們到 THE NEST NAHA（那霸市西1-6-1）" data-ctx="🚖 計程車：前往飯店" class="text-xs bg-[#B85A45] text-white font-bold px-2.5 py-1 rounded-md active:scale-95 transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大</span></button>
                 <button onclick="copyText('card1-jp', this)" class="text-xs bg-[#2C4356] text-white font-bold px-2.5 py-1 rounded-md active:scale-95 transition">複製</button>
               </div>
             </div>
             <p class="text-xs text-[#57534E]">請載我們到 THE NEST NAHA（那霸市西1-6-1）：</p>
-            <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="ネストホテル那覇西（沖縄県那覇市西1-6-1）までお願いします。荷物が1個あります。" data-zh="請載我們到 THE NEST NAHA（那霸市西1-6-1）" data-ctx="🚖 計程車：前往飯店" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3 rounded-xl border-2 border-[#D9B8A6] transition space-y-1.5">
+            <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="THE NEST 那覇（ザ・ネスト那覇、沖縄県那覇市西1-6-1）までお願いします。スーツケースが1個あります。" data-zh="請載我們到 THE NEST NAHA（那霸市西1-6-1）" data-ctx="🚖 計程車：前往飯店" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3 rounded-xl border-2 border-[#D9B8A6] transition space-y-1.5">
               <div class="flex items-center justify-between">
                 <span class="inline-flex items-center gap-1 bg-[#B85A45] text-white text-[10px] font-bold px-2 py-0.5 rounded-full">👆 點字卡放大給店員看</span>
                 <i class="fa-solid fa-expand text-[#B85A45] text-xs"></i>
               </div>
-              <p id="card1-jp" class="text-sm sm:text-base font-bold text-[#2C4356] leading-relaxed">ネストホテル那覇西（沖縄県那覇市西1-6-1）までお願いします。荷物が1個あります。</p>
+              <p id="card1-jp" class="text-sm sm:text-base font-bold text-[#2C4356] leading-relaxed">THE NEST 那覇（ザ・ネスト那覇、沖縄県那覇市西1-6-1）までお願いします。スーツケースが1個あります。</p>
             </div>
           </div>
 
@@ -5277,17 +5299,17 @@
             <div class="flex justify-between items-center gap-2">
               <span class="text-xs font-bold text-[#8A6A4B]">🏨 飯店櫃檯：寄放行李</span>
               <div class="flex items-center gap-1.5">
-                <button type="button" onclick="openCueModal(this)" data-jp="チェックアウトしましたが、荷物を夕方18:00まで預かっていただけますか？" data-zh="我們已退房，請協助寄放 4 件行李至傍晚 18:00" data-ctx="🏨 飯店櫃檯：寄放行李" class="text-xs bg-[#B85A45] text-white font-bold px-2.5 py-1 rounded-md active:scale-95 transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大</span></button>
+                <button type="button" onclick="openCueModal(this)" data-jp="チェックアウトしましたが、荷物を15時35分まで預かっていただけますか？" data-zh="我們已退房，請協助寄放 1 個大行李箱至 15:35" data-ctx="🏨 飯店櫃檯：寄放行李" class="text-xs bg-[#B85A45] text-white font-bold px-2.5 py-1 rounded-md active:scale-95 transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大</span></button>
                 <button onclick="copyText('card5-jp', this)" class="text-xs bg-[#2C4356] text-white font-bold px-2.5 py-1 rounded-md active:scale-95 transition">複製</button>
               </div>
             </div>
-            <p class="text-xs text-[#57534E]">我們已退房，請協助寄放 1 個大行李箱至傍晚 18:00：</p>
-            <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="チェックアウトしましたが、荷物を夕方18:00まで預かっていただけますか？" data-zh="我們已退房，請協助寄放 4 件行李至傍晚 18:00" data-ctx="🏨 飯店櫃檯：寄放行李" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3 rounded-xl border-2 border-[#D9B8A6] transition space-y-1.5">
+            <p class="text-xs text-[#57534E]">我們已退房，請協助寄放 1 個大行李箱至 15:35：</p>
+            <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="チェックアウトしましたが、荷物を15時35分まで預かっていただけますか？" data-zh="我們已退房，請協助寄放 1 個大行李箱至 15:35" data-ctx="🏨 飯店櫃檯：寄放行李" class="cursor-pointer bg-[#FFFEFC] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3 rounded-xl border-2 border-[#D9B8A6] transition space-y-1.5">
               <div class="flex items-center justify-between">
                 <span class="inline-flex items-center gap-1 bg-[#B85A45] text-white text-[10px] font-bold px-2 py-0.5 rounded-full">👆 點字卡放大給店員看</span>
                 <i class="fa-solid fa-expand text-[#B85A45] text-xs"></i>
               </div>
-              <p id="card5-jp" class="text-sm sm:text-base font-bold text-[#2C4356] leading-relaxed">チェックアウトしましたが、荷物を夕方18:00まで預かっていただけますか？</p>
+              <p id="card5-jp" class="text-sm sm:text-base font-bold text-[#2C4356] leading-relaxed">チェックアウトしましたが、荷物を15時35分まで預かっていただけますか？</p>
             </div>
           </div>
 
@@ -5331,7 +5353,7 @@
             </div>
             <div class="flex flex-wrap gap-1.5 pt-1">
               <button onclick="setCalcJpy(1000)" class="text-xs bg-[#F5EFE6] hover:bg-slate-200 font-bold px-2.5 py-1 rounded-md">¥1,000</button>
-              <button onclick="setCalcJpy(5000)" class="text-xs bg-[#F5EFE6] hover:bg-slate-200 font-bold px-2.5 py-1 rounded-md">¥5,000 (免稅門檻)</button>
+              <button onclick="setCalcJpy(5000)" class="text-xs bg-[#F5EFE6] hover:bg-slate-200 font-bold px-2.5 py-1 rounded-md">¥5,000 (含稅試算範例)</button>
               <button onclick="setCalcJpy(10000)" class="text-xs bg-[#F5EFE6] hover:bg-slate-200 font-bold px-2.5 py-1 rounded-md">¥10,000</button>
               <button onclick="setCalcJpy(33572)" class="text-xs bg-[#F5EFE6] hover:bg-slate-200 font-bold px-2.5 py-1 rounded-md">¥33,572 (房費)</button>
             </div>
@@ -5343,11 +5365,11 @@
               <span id="calc-twd" class="text-base font-bold text-[#2C4356]">約 NT$ 1,183</span>
             </div>
             <div class="border-t border-[#E6DDD0] pt-2 flex justify-between items-center text-xs">
-              <span class="text-[#78716C]">服飾雜貨 10% 免稅後：</span>
+              <span class="text-[#78716C]">服飾雜貨 10% 估算（未扣手續費）：</span>
               <span id="calc-tax10" class="font-bold text-[#46604E]">¥5,000 (約 NT$ 1,075)</span>
             </div>
             <div class="flex justify-between items-center text-xs">
-              <span class="text-[#78716C]">零食伴手禮 8% 輕減稅率後：</span>
+              <span class="text-[#78716C]">零食伴手禮 8% 估算（未扣手續費）：</span>
               <span id="calc-tax8" class="font-bold text-[#46604E]">¥5,093 (約 NT$ 1,095)</span>
             </div>
           </div>
@@ -5355,7 +5377,7 @@
       </div>
 
       
-            <!-- Credit Card Relay Order (uniopen -> Richart) -->
+<!-- Credit card payment order -->
       <div class="bg-[#FFFEFC] rounded-3xl p-5 sm:p-6 editorial-card border border-[#D8CEC0] space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-[#E6DDD0] pb-2.5">
           <div class="font-handwriting text-lg sm:text-xl font-bold text-[#2C4356] flex items-center gap-2">
@@ -5393,7 +5415,7 @@
               <span>🎌 2026 最新日本退稅新手全攻略（先付後退 ＆ 機場核驗全解密）</span>
             </h3>
             <p class="text-xs sm:text-sm text-[#78716C] font-medium mt-1">
-              日本免稅制度迎來重大變革！告別舊時代現場免稅，全面走向「先付含稅價、機場出境核驗後刷退信用卡」。新手必讀四大實戰模組，零失誤保證拿到退稅款！
+              2026 年 11 月起先付含稅價，出境核驗後依店家或退稅業者指示領取退款。
             </p>
           </div>
           <span class="bg-red-50 text-red-800 text-xs font-bold px-3 py-1.5 rounded-xl border border-[#E6DDD0]">新手避坑必讀</span>
@@ -5401,20 +5423,24 @@
 
         <!-- 2 Visual SVG Diagrams -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-          <div onclick="openImgModal('images/diagram_tax_free_2026_diff.svg', '【日本退稅新舊制 5 大核心差異對照】舊制現場直接扣稅 vs 2026 新制先付後退、取消分類限制、取消 50 萬上限')" class="rounded-2xl overflow-hidden border border-[#E8E4DC] cursor-pointer active:scale-98 transition bg-slate-950 shadow-md">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">先付含稅價，退款方式與費用依店家規定<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_tax_free_2026_diff.svg', '舊圖資料已過期｜先付含稅價，退款方式與費用依店家規定')" class="rounded-2xl overflow-hidden border border-[#E8E4DC] cursor-pointer active:scale-98 transition bg-slate-950 shadow-md">
             <img loading="lazy" decoding="async" src="images/diagram_tax_free_2026_diff.svg" alt="退稅新舊制差異對照" class="w-full h-56 sm:h-64 object-contain mx-auto">
             <div class="p-2.5 bg-slate-900 text-white text-xs font-bold text-center flex items-center justify-center gap-1.5">
               <i class="fa-solid fa-table-columns text-amber-400"></i>
               <span>📊 舊制 vs 2026 新制 5 大核心差異對照圖（點擊放大）</span>
             </div>
           </div>
-          <div onclick="openImgModal('images/diagram_airport_tax_refund_flow.svg', '【那霸機場 3F 出境退稅四大步】先機台核驗 🟢/🔴 ➔ 再前往虎航托運 ➔ 通過安檢 ➔ 信用卡退款')" class="rounded-2xl overflow-hidden border border-[#E8E4DC] cursor-pointer active:scale-98 transition bg-slate-950 shadow-md">
+          </details>
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">購物者持本人護照核驗，完成後再托運 1 箱<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_airport_tax_refund_flow.svg', '舊圖資料已過期｜購物者持本人護照核驗，完成後再托運 1 箱')" class="rounded-2xl overflow-hidden border border-[#E8E4DC] cursor-pointer active:scale-98 transition bg-slate-950 shadow-md">
             <img loading="lazy" decoding="async" src="images/diagram_airport_tax_refund_flow.svg" alt="那霸機場出境退稅流程" class="w-full h-56 sm:h-64 object-contain mx-auto">
             <div class="p-2.5 bg-slate-900 text-white text-xs font-bold text-center flex items-center justify-center gap-1.5">
               <i class="fa-solid fa-route text-sky-400"></i>
               <span>🛫 那霸機場 3F 出境「先核驗、再托運」四大步流程圖（點擊放大）</span>
             </div>
           </div>
+          </details>
         </div>
 
         <details class="stationery-accordion">
@@ -5440,11 +5466,11 @@
               <h4 class="font-bold text-[#242120] text-sm sm:text-base">模組一：市區門市購物結帳防呆（PARCO CITY / 唐吉訶德 / 藥妝專櫃）</h4>
             </div>
             <div class="text-xs sm:text-sm text-[#57534E] space-y-1.5 pl-8 leading-relaxed">
-              <p>• <strong>消費門檻：</strong>同一家店、同一個營業日，累積未稅消費滿 <strong>5,000 日圓以上</strong>（含稅 5,500 日圓）。</p>
+              <p>• <strong>法定門檻：</strong>同店同日未稅 ¥5,000 起（全為 10% 商品含稅 ¥5,500，全為 8% 商品含稅 ¥5,400）。</p>
               <p>• <strong>取消分類，自由合算：</strong>2026 新制已<strong>全面廢除「一般物品」與「消耗品」的分類壁壘</strong>！衣服、鞋子、包包可與零食、保養品、藥妝合併加總計算，輕鬆湊滿 5,000 日圓！</p>
-              <p>• <strong>取消 50 萬上限與取消防拆袋：</strong>廢除每人每日 50 萬日圓上限，更<strong>取消防拆特殊紅膠帶塑膠袋</strong>，不再將商品包成巨大硬塊，收納行李箱極度輕鬆（⚠️但請注意：出境前商品在境內仍不可消耗拆用）。</p>
-              <p>• <strong>⚠️ 鐵律：信用卡與護照必須同名同一人！</strong> 勝穩結帳必須刷勝穩本人的信用卡，老婆結帳必須刷老婆本人的信用卡，<strong>日本海關與店家嚴禁代刷或同行者混刷</strong>，名字不符會直接拒絕退稅！</p>
-              <p>• <strong>結帳流程：</strong>結帳時主動出示護照，店員會刷取護照條碼並將免稅紀錄上傳日本國稅廳雲端，您<strong>先支付含稅金額</strong>，並領取附有退稅條碼的專用明細收據。</p>
+              <p>• <strong>打包：</strong>新制取消強制特殊包裝。免稅消耗品不可在日本境內消耗，所有商品須完整攜出並可供查驗。</p>
+              <p>• <strong>付款前：</strong>先確認店家接受的付款方式、持卡人及退款帳戶要求。</p>
+              <p>• <strong>結帳：</strong>購物者出示護照登記，先付含稅價。保存收據及退款指示，按需登記退款資料。</p>
             </div>
           </div>
 
@@ -5455,7 +5481,7 @@
               <h4 class="font-bold text-[#242120] text-sm sm:text-base">模組二：飯店打包與液體歸納（Day 3 晚上行李箱配置鐵律）</h4>
             </div>
             <div class="text-xs sm:text-sm text-[#57534E] space-y-1.5 pl-8 leading-relaxed">
-              <p>• <strong>液體免稅品 100% 裝入托運行李箱：</strong>沖繩泡盛酒、化妝水、精華乳液、果醬、布丁等單瓶超過 100ml 之液體，依國際航空保安法規<strong>嚴禁隨身手提登機，必須裝入 28 吋大托運行李箱底層</strong>。</p>
+              <p>• <strong>隨身液體：</strong>一般隨身液體、凝膠及噴霧每個容器容量須在 100ml 以下，全部裝入每人 1 個容量不超過 1 公升的透明可重封袋。超大容器即使未裝滿也不能隨身帶，先確認可否托運。</p>
               <p>• <strong>易查驗擺放法：</strong>將免稅購買的藥妝盒、伴手禮整齊擺在行李箱拉鍊最上層，若機場海關抽查，開箱 10 秒內即可讓官員過目，避免翻箱倒櫃手忙腳亂。</p>
               <p>• <strong>廢除另行寄送（別送品）：</strong>日本自 2025 年起已廢除郵寄別送退稅，<strong>所有免稅商品必須由本人隨身或托運攜帶出境</strong>，切勿使用郵局海運寄回台灣。</p>
             </div>
@@ -5470,11 +5496,11 @@
             <div class="text-xs sm:text-sm text-[#57534E] space-y-1.5 pl-8 leading-relaxed">
               <p>• <strong>提前 2.5 至 3 小時抵達機場：</strong>因新制增加了機台掃描與海關抽查環節，回程當天務必提早抵達那霸機場 3F 國際線出發大廳。</p>
               <p>• <strong>⚠️ 最高危核心鐵律：絕對不能先去虎航櫃檯托運行李！</strong><br>
-                許多新手一到機場就習慣先排隊把行李箱交給地勤托運，<strong>在新制下這會直接導致退稅失敗！</strong>因為一旦機台判定需要抽查，行李已經進了輸送帶，您無法出示實物，海關會當場判定逃稅並向您追繳 10% 現金消費稅！</p>
+若先交運，抽查時無法出示商品，可能無法退款。</p>
               <p>• <strong>推行李至退稅機台（KIOSK）：</strong>先推著 1 個大行李箱，前往國際線 3F 出發大廳的海關退稅機台專區（或使用 Visit Japan Web 專屬 Wi-Fi 線上登錄）。</p>
-              <p>• <strong>機台掃描操作：</strong>螢幕點選「繁體中文」，將全家 4 本護照的照片資料頁依序翻開放入掃描口讀取。</p>
+              <p>• <strong>掃描護照：</strong>以實際辦理免稅購物者本人的護照逐人核驗。</p>
               <p>• <strong>判定結果燈號：</strong><br>
-                🟢 <strong>綠燈【Completed 查驗完成】：</strong>恭喜！90% 以上正常旅客均為綠燈，代表海關系統審核通過，無須實物檢查。<strong>此時便可推著行李箱前往台灣虎航櫃檯辦理登機與托運！</strong><br>
+                🟢 <strong>Completed：</strong>完成核驗後再往虎航櫃檯托運。<br>
                 🔴 <strong>紅燈【Not Completed 抽查受檢】：</strong>若被系統隨機抽中紅燈，請推著行李箱至機台旁邊的「海關人工查驗櫃檯」，向海關出示護照與箱內免稅商品，官員掃描確認無誤並在系統蓋章放行後，<strong>再去虎航櫃檯托運行李</strong>。
               </p>
             </div>
@@ -5484,12 +5510,12 @@
           <div class="bg-[#FAF6F0] rounded-2xl p-4 border border-[#E6DDD0] space-y-2">
             <div class="flex items-center gap-2">
               <span class="bg-[#55715E] text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">4</span>
-              <h4 class="font-bold text-[#242120] text-sm sm:text-base">模組四：消費稅退款入帳核對（信用卡退款追蹤）</h4>
+              <h4 class="font-bold text-[#242120] text-sm sm:text-base">模組四：退款方式與進度查詢</h4>
             </div>
             <div class="text-xs sm:text-sm text-[#57534E] space-y-1.5 pl-8 leading-relaxed">
-              <p>• <strong>退款管道：</strong>海關出境系統確認放行後，原先購物的消費稅（10% 或 8%）會經由退稅系統<strong>自動退款刷退回您原本結帳的那張信用卡</strong>。</p>
-              <p>• <strong>入帳時程：</strong>通常於出境後 <strong>7 至 21 個工作天</strong>（約 1～3 週）入帳。回台灣後檢視次月信用卡電子帳單，會有一筆負項退款紀錄（標註為 TAX REFUND 或退稅機構名義）。</p>
-              <p>• <strong>保留單據：</strong>在信用卡退款正式入帳前，請妥善保留購物時店家開立的退稅明細收據照片，以備不時之需。</p>
+              <p>• <strong>退款管道：</strong>核驗完成後，依商店或退稅業者指定方式領取退款，可能需要另行登記。</p>
+              <p>• <strong>時程及手續費：</strong>依各店家或業者規定，逾期未收到請憑收據查詢。</p>
+              <p>• <strong>保留單據：</strong>收到退款前保留明細與登記紀錄。</p>
             </div>
           </div>
         </div>
@@ -5533,14 +5559,14 @@
             <div class="flex flex-wrap justify-between items-center gap-2 text-xs font-bold text-[#242120]">
               <span class="flex items-center gap-1.5">
                 <span class="bg-[#2C4356] text-white px-2 py-0.5 rounded text-[11px]">情境 2</span>
-                <span>那霸機場 3F：詢問海關免稅退稅自助機台（KIOSK）位置</span>
+                <span>那霸機場 3F：詢問海關退稅自助機台（KIOSK）位置</span>
               </span>
               <div class="flex items-center gap-1.5">
-                <button type="button" onclick="openCueModal(this)" data-jp="すみません、税関の免税手続き端末（KIOSK）はどこにありますか？" data-zh="不好意思，請問海關的免稅手續自助終端機（KIOSK）在哪個方向？" data-ctx="情境 2：那霸機場 3F：詢問海關免稅退稅自助機台（KIOSK）位置" class="bg-[#B85A45] hover:bg-[#9D4937] active:scale-95 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大字卡</span></button>
+                <button type="button" onclick="openCueModal(this)" data-jp="すみません、税関の免税手続き端末（KIOSK）はどこにありますか？" data-zh="不好意思，請問海關的免稅手續自助終端機（KIOSK）在哪個方向？" data-ctx="情境 2：那霸機場 3F：詢問海關退稅自助機台（KIOSK）位置" class="bg-[#B85A45] hover:bg-[#9D4937] active:scale-95 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg transition flex items-center gap-1"><i class="fa-solid fa-expand"></i><span>放大字卡</span></button>
                 <button onclick="copyDirectText(this)" data-copy="すみません、税関の免税手続き端末（KIOSK）はどこにありますか？" class="bg-[#2C4356] hover:bg-[#1E3040] active:scale-95 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg transition shadow-xs flex items-center gap-1"><i class="fa-solid fa-copy"></i><span>複製</span></button>
               </div>
             </div>
-            <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="すみません、税関の免税手続き端末（KIOSK）はどこにありますか？" data-zh="不好意思，請問海關的免稅手續自助終端機（KIOSK）在哪個方向？" data-ctx="情境 2：那霸機場 3F：詢問海關免稅退稅自助機台（KIOSK）位置" class="cursor-pointer bg-[#FAF6F0] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3 rounded-xl border-2 border-[#D9B8A6] transition space-y-1.5">
+            <div role="button" tabindex="0" onclick="openCueModal(this)" data-jp="すみません、税関の免税手続き端末（KIOSK）はどこにありますか？" data-zh="不好意思，請問海關的免稅手續自助終端機（KIOSK）在哪個方向？" data-ctx="情境 2：那霸機場 3F：詢問海關退稅自助機台（KIOSK）位置" class="cursor-pointer bg-[#FAF6F0] hover:bg-[#F9EFEA]/50 active:scale-[0.99] p-3 rounded-xl border-2 border-[#D9B8A6] transition space-y-1.5">
               <div class="flex items-center justify-between">
                 <span class="inline-flex items-center gap-1 bg-[#B85A45] text-white text-[10px] font-bold px-2 py-0.5 rounded-full">👆 點字卡放大給店員看</span>
                 <i class="fa-solid fa-expand text-[#B85A45] text-xs"></i>
@@ -5602,7 +5628,7 @@
             </div>
             <div class="flex justify-between items-center py-1 border-b border-slate-50">
               <span class="font-medium">那霸辦事處緊急求助電話</span>
-              <a href="tel:090-1942-1107" class="font-bold text-rose-600 hover:underline">090-1942-1107</a>
+              <a href="tel:080-8056-0122" class="font-bold text-rose-600 hover:underline">080-8056-0122</a>（日本當地）<br>台灣手機漫遊 <a href="tel:+81-80-8056-0122" class="font-bold text-rose-600">+81-80-8056-0122</a>
             </div>
             <div class="flex justify-between items-center py-1 border-b border-slate-50">
               <span class="font-medium">日本警察局報案專線</span>
@@ -5621,7 +5647,7 @@
           </h3>
           <div class="space-y-1.5 text-xs sm:text-sm text-[#57534E]">
             <div class="flex justify-between py-1 border-b border-slate-50">
-              <span>NEST NAHA 住宿（3 晚 4 床）</span>
+              <span>NEST NAHA 住宿（3 晚，床型待確認）</span>
               <span class="font-bold text-[#2C4356]">33,572 円（已預付）</span>
             </div>
             <div class="flex justify-between py-1 border-b border-slate-50">
@@ -5725,7 +5751,7 @@
             <i class="fa-solid fa-location-arrow"></i>
             <span>一鍵 Google Maps 導航</span>
           </a>
-          <button type="button" onclick="openCueModal(this)" data-jp="高雄行きのタイガーエアIT289便のチェックインをお願いします。家族4人分のパスポートです。受託手荷物は○個です。" data-zh="請幫我們辦理飛往高雄的台灣虎航 IT289 班機登機手續，這是全家 4 人的護照，托運行李有○件。" data-ctx="機場虎航櫃檯辦理登機與行李托運" class="action-btn-cue">
+          <button type="button" onclick="openCueModal(this)" data-jp="高雄行きのタイガーエアIT289便のチェックインをお願いします。家族4人分のパスポートです。受託手荷物はスーツケース1個です。" data-zh="請幫我們辦理飛往高雄的台灣虎航 IT289 班機登機手續，這是全家 4 人的護照，托運 1 個大行李箱。" data-ctx="機場虎航櫃檯辦理登機與行李托運" class="action-btn-cue">
             <i class="fa-solid fa-comment-dots"></i>
             <span>給店員看・特大日文卡</span>
           </button>
