@@ -316,7 +316,7 @@
           <span id="countdown-badge"><i class="fa-regular fa-clock"></i> 虎航 IT728 倒數中...</span>
         </div>
         <button type="button" onclick="forceReloadLatest()" title="強制抓取最新行程版本（自動維持原網址）" class="text-[11px] text-[#B85A45] bg-[#F9EFEA] hover:bg-[#F2DFD5] active:scale-95 px-2.5 py-1 rounded-full font-bold border border-[#EAD4CA] flex items-center gap-1 transition">
-          <span>v12.16</span>
+          <span>v12.17</span>
           <i class="fa-solid fa-rotate"></i>
           <span class="hidden sm:inline">抓新版</span>
         </button>
@@ -1600,7 +1600,7 @@
 
             <div class="quick-jump-bar hide-scrollbar" aria-label="頁內快速跳轉">
         <button onclick="jumpToSection('jump-d1-stop1')" class="quick-jump-pill">🛫 小港起飛</button>
-        <button onclick="jumpToSection('jump-d1-taxi')" class="quick-jump-pill">🚕 機場叫車＆開車比價</button>
+        <button onclick="jumpToSection('jump-d1-taxi')" class="quick-jump-pill">🚕 去程 Uber 預約＆交通比價</button>
         <button onclick="jumpToSection('jump-d1-stop2')" class="quick-jump-pill">🛬 那霸通關</button>
         <button onclick="jumpToSection('jump-d1-stop3')" class="quick-jump-pill">🚝 單軌旭橋</button>
         <button onclick="jumpToSection('jump-d1-stop4')" class="quick-jump-pill">🏨 入住＆超市</button>
@@ -1623,7 +1623,7 @@
       <div class="bg-white rounded-2xl p-5 card-shadow border border-[#E8E4DC] space-y-4">
         <div class="border-b border-[#E8E4DC] pb-3 flex flex-wrap justify-between items-center gap-2">
           <div>
-            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">14:30 鳳山出發 ➔ 15:00 報到 ➔ 17:30 起飛</span>
+            <span class="bg-[#F5EFE6] text-[#2C4356] border border-[#DFD5C5] text-xs font-handwriting font-bold px-3 py-0.5 rounded-full inline-block mb-1">14:00 鳳山出發 ➔ 約 14:25–14:30 抵達小港 ➔ 15:00 報到 ➔ 17:30 起飛</span>
             <div class="flex items-center gap-2 mb-1.5 pt-1">
             <span class="font-handwriting text-sm font-bold text-[#B85A45]">手札第 1 站</span>
             <span class="text-[11px] font-medium text-[#78716C] border border-[#E5E0D6] px-2 py-0.5 rounded-full bg-[#FAF8F5]">〔 啟程出發・航空 〕</span>
@@ -1661,8 +1661,8 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-2">
-          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">14:30 鳳山出門 ➔ 15:00 小港報到<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
-          <div onclick="openImgModal('images/diagram_khh_checkin.svg', '舊圖資料已過期｜14:30 鳳山出門 ➔ 15:00 小港報到')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900">
+          <details class="rounded-xl border border-[#DFD5C5] bg-[#FFFEFC] p-3 text-sm"><summary class="cursor-pointer font-bold">14:00 鳳山出門 ➔ 15:00 小港報到<small class="block mt-1 text-[#B85A45]">舊版圖解已過期，僅留存參考</small></summary>
+          <div onclick="openImgModal('images/diagram_khh_checkin.svg', '舊圖資料已過期｜14:00 鳳山出門 ➔ 15:00 小港報到')" class="rounded-xl overflow-hidden border border-[#E6DDD0] cursor-pointer active:scale-98 transition bg-slate-900">
             <img loading="lazy" decoding="async" src="images/diagram_khh_checkin.svg" alt="小港報到圖解" class="w-full h-44 object-contain mx-auto">
             <div class="p-2 bg-white text-xs font-bold text-[#242120] truncate">🗺️ 新手出發＆安檢防呆圖解</div>
           </div>
@@ -1680,7 +1680,7 @@
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">1</span>
-            <p><strong>第 1 步・14:30 高雄鳳山出發直送小港機場：</strong>預約大計程車（如 55688 指定七人座休旅車或 UberXL）或由家人接送，車程僅約 20～25 分鐘，直達小港機場國際線出境大廳 3F 正門，免去拖著 1 個大行李箱轉乘捷運之苦。</p>
+            <p><strong>第 1 步・14:00 從鳳山搭預約好的 Uber 出發：</strong>預計 14:25–14:30 抵達小港機場（KHH）國際航廈 3F 出境大廳。</p>
           </div>
           <div class="flex items-start gap-3">
             <span class="step-badge">2</span>
@@ -1702,6 +1702,14 @@
 
         <!-- Kaohsiung Fengshan <-> KHH Airport Ride Comparison & Uber 6-Step Guide (2026 / 1 Big Suitcase) -->
         <div id="jump-d1-taxi" class="jump-target"></div>
+        <aside class="my-3 rounded-xl border-2 border-emerald-600 bg-emerald-50 p-4 text-sm leading-relaxed text-emerald-950 space-y-2">
+          <h4 class="text-base font-bold text-emerald-800">✅ 去程 Uber 已預約確認（12/17 14:00 出發）</h4>
+          <p>時間：<strong>12/17（四）14:00</strong> 準時上車（駕駛提早抵達，最晚等到 <strong>14:05</strong>）</p>
+          <p>駕駛：<strong>丞亞（4.95★）</strong> ｜ 目的地：高雄國際航空站（國際航廈）</p>
+          <p>車資：<strong>NT$ 405</strong>（台新玫瑰卡）</p>
+          <p>車款提示：目前預約單尚未顯示車型與車牌，<strong>接近 14:00 上車前打開 Uber App 即可看到是否為特斯拉（Tesla）與車牌號碼</strong>！</p>
+          <p class="text-xs">如需免費取消，請至少提前 1 小時辦理（12/17 13:00 前）。</p>
+        </aside>
         <div class="bg-[#FAF6F0] border-2 border-[#D9B8A6] rounded-2xl p-4 sm:p-5 space-y-4 mt-3">
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-[#DFD5C5] pb-2.5">
             <div class="font-handwriting font-bold text-[#2C4356] text-base sm:text-lg flex items-center gap-2">
@@ -1720,7 +1728,7 @@
             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dashed border-[#E6DDD0] pb-2">
               <div class="font-handwriting font-bold text-[#2C4356] text-base flex items-center gap-1.5">
                 <i class="fa-solid fa-mobile-screen-button text-[#B85A45]"></i>
-                <span>📱 Uber 新手保母級 6 步驟叫車教學（去程鳳山 ＋ 回程小港機場）</span>
+                <span>📱 Uber 新手保母級 6 步驟叫車教學（去程已預約，無須再叫車｜備用及回程參考）</span>
               </div>
               <span class="bg-[#2C4356] text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">提早 10 分鐘現場即時叫最省</span>
             </div>
@@ -1732,7 +1740,7 @@
               </div>
               <div class="flex items-start gap-2.5">
                 <span class="step-badge">2</span>
-                <p><strong>14:20 首頁點「要去哪裡？」輸入目的地：</strong>輸入 <strong><code>高雄國際機場 國際線航廈</code></strong>（或「小港機場國際線出境大廳」）。</p>
+                <p><strong>臨時叫車時，在首頁點「要去哪裡？」輸入目的地：</strong>輸入 <strong><code>高雄國際機場 國際線航廈</code></strong>（或「小港機場國際線出境大廳」）。</p>
               </div>
               <div class="flex items-start gap-2.5">
                 <span class="step-badge">3</span>
@@ -1740,7 +1748,7 @@
               </div>
               <div class="flex items-start gap-2.5">
                 <span class="step-badge">4</span>
-                <p><strong>滑動選擇車型（關鍵一步！）：</strong><strong>想坐看看特斯拉：</strong>選 <strong>「減碳優步（Uber Green）」</strong>（約 NT$ 260～360，高雄純電車隊最常派到 <strong>Tesla Model 3 / Model Y</strong>，也可能派到 Luxgen n7 / MG4 / EV6 等純電車，非 100% 保證特斯拉但機率最高，1 個大箱完全放得下！）；若求最快派車可選 <strong>「菁英優步（UberX）」</strong>（約 NT$ 250～350）。<em>※ 鳳山 14:20 車源足，直接「現場即時叫車」即可！</em></p>
+                <p><strong>滑動選擇車型（關鍵一步！）：</strong><strong>想坐看看特斯拉：</strong>選 <strong>「減碳優步（Uber Green）」</strong>（約 NT$ 260～360，高雄純電車隊最常派到 <strong>Tesla Model 3 / Model Y</strong>，也可能派到 Luxgen n7 / MG4 / EV6 等純電車，非 100% 保證特斯拉但機率最高，1 個大箱完全放得下！）；若求最快派車可選 <strong>「菁英優步（UberX）」</strong>（約 NT$ 250～350）。</p>
               </div>
               <div class="flex items-start gap-2.5">
                 <span class="step-badge">5</span>
@@ -1857,7 +1865,7 @@
 
         <div class="bg-[#FAF6F0] p-4 rounded-xl border border-[#E6DDD0] text-xs sm:text-sm text-[#57534E] space-y-1">
           <p><strong>💡【攻略與小秘訣】：</strong>虎航機上無免費餐飲且禁帶外食上機吃，建議過安檢後在候機室先讓兩個小孩吃個麵包或飯糰墊肚子。</p>
-          <p><strong>⏰【出發時間建議】：</strong>IT728 為 17:30 起飛，建議 <strong>14:30 前從鳳山出發</strong>，約 15:00 抵達小港機場國際線 3F 出境大廳，從容報到不趕場。</p>
+          <p><strong>⏰ 去程時間：</strong>14:00 從鳳山搭 Uber 出發，約 14:25–14:30 抵達小港機場，15:00 報到，IT728 預計 17:30 起飛。</p>
         </div>
       </div>
 
